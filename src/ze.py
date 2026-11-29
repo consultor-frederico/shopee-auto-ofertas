@@ -95,7 +95,7 @@ FICHA_TATU = (
     "• Ponto fraco: gente que olha nota e vendas antes de comprar"
 )
 PEDIDO_TATU = "🛡️ Não caia no Tatu! Comenta o que você quer comprar que o Zé garimpa e te manda no direct 👇"
-HASHTAGS_TATU = "#tatucarao #zegarimpo #garimpovip #blackfriday #achadinhos"
+HASHTAGS_TATU = "#tatucarao #zegarimpo #garimpovip #achadinhos #promocao"
 
 
 def legenda_tatu(video):
@@ -328,9 +328,13 @@ TEMPORADA = {
 }
 
 
-def videos():
+def videos(dados=None):
     mes = _agora().month
-    return sorted(v for v in PASTA.glob(f"{PREFIXO}*.mp4") if mes in TEMPORADA.get(v.name, (mes,)))
+    lista = sorted(v for v in PASTA.glob(f"{PREFIXO}*.mp4") if mes in TEMPORADA.get(v.name, (mes,)))
+    if dados is not None:   # 29/11/2026 (Fred): o Tatu Carão se despede. Cada vídeo dele sai só uma vez e nunca volta ao rodízio.
+        ja = {p["video"] for p in dados.get("posts", [])}
+        lista = [v for v in lista if not (e_tatu(v.name) and v.name in ja)]
+    return lista
 
 
 def video_da_vez(dados):
@@ -352,7 +356,7 @@ def video_da_vez(dados):
     ultimo_uso = {}
     for p in dados["posts"]:
         ultimo_uso[p["video"]] = max(ultimo_uso.get(p["video"], ""), p["postado_em"])
-    lista = videos()
+    lista = videos(dados)
     if not lista:
         return None
     novos = [v for v in lista if v.name not in ultimo_uso]
