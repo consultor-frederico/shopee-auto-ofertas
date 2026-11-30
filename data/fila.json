@@ -39163,7 +39163,13 @@
       "status": "pendente",
       "criado_em": "2026-11-30 18:11:15",
       "postado_em": "",
-      "id_post": ""
+      "id_post": "",
+      "whatsapp_analise": {
+        "status": "REPROVADO",
+        "justificativa": "Máscara facial com ouro 24K é estratégia de marketing comum, sem evidência de funcionalidade inovadora.",
+        "diferencial": ""
+      },
+      "whatsapp": "reprovado"
     },
     "ae1005012258577341": {
       "id": "ae1005012258577341",
@@ -39238,7 +39244,13 @@
       "status": "pendente",
       "criado_em": "2026-11-30 18:11:18",
       "postado_em": "",
-      "id_post": ""
+      "id_post": "",
+      "whatsapp_analise": {
+        "status": "PENDENTE",
+        "justificativa": "Esmaltes magnéticos são novidade limitada, mas a descrição não comprova originalidade ou efeito surpresa distinto.",
+        "diferencial": ""
+      },
+      "whatsapp": "pendente_analise"
     },
     "la42205909474": {
       "id": "la42205909474",
@@ -39320,7 +39332,16 @@
       "status": "pendente",
       "criado_em": "2026-11-30 18:11:20",
       "postado_em": "",
-      "id_post": ""
+      "id_post": "",
+      "whatsapp_analise": {
+        "status": "PENDENTE",
+        "justificativa": "Nome indica máquina de corte de cabelo comum; falta informação sobre inovação ou diferencial real.",
+        "diferencial": ""
+      },
+      "whatsapp": "ok",
+      "whatsapp_conhecido": true,
+      "preco_conferido_em": "30/11 às 18:11",
+      "whatsapp_em": "2026-11-30 18:11:58"
     }
   },
   "ultimo_garimpo": "2026-11-30 18:11:20"
