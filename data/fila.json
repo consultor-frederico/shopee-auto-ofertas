@@ -38628,7 +38628,13 @@
       "status": "pendente",
       "criado_em": "2026-12-02 18:08:34",
       "postado_em": "",
-      "id_post": ""
+      "id_post": "",
+      "whatsapp_analise": {
+        "status": "PENDENTE",
+        "justificativa": "A descrição não deixa claro se há tecnologia real de brilho e respiração ou se é apenas efeito decorativo; falta evidência de diferencial inovador.",
+        "diferencial": ""
+      },
+      "whatsapp": "pendente_analise"
     },
     "ae1005012287211594": {
       "id": "ae1005012287211594",
@@ -38704,7 +38710,13 @@
       "status": "pendente",
       "criado_em": "2026-12-02 18:08:50",
       "postado_em": "",
-      "id_post": ""
+      "id_post": "",
+      "whatsapp_analise": {
+        "status": "REPROVADO",
+        "justificativa": "Sanduicheira convencional de uso doméstico, sem características únicas ou efeito surpresa.",
+        "diferencial": ""
+      },
+      "whatsapp": "reprovado"
     },
     "22994158629": {
       "id": "22994158629",
@@ -38745,7 +38757,16 @@
       "status": "pendente",
       "criado_em": "2026-12-02 18:09:04",
       "postado_em": "",
-      "id_post": ""
+      "id_post": "",
+      "whatsapp_analise": {
+        "status": "REPROVADO",
+        "justificativa": "É um receptor de TV satélite padrão com gravador, sem inovação ou diferencial além das funcionalidades comuns de aparelhos de TV.",
+        "diferencial": ""
+      },
+      "whatsapp": "ok",
+      "whatsapp_conhecido": true,
+      "preco_conferido_em": "02/12 às 18:09",
+      "whatsapp_em": "2026-12-02 18:09:51"
     }
   },
   "ultimo_garimpo": "2026-12-02 18:09:04"
