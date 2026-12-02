@@ -57,7 +57,7 @@ jobs:
           SHOPEE_APP_SECRET: ${{ secrets.SHOPEE_APP_SECRET }}
           AWIN_FEED_URL: ${{ secrets.AWIN_FEED_URL }}
           AWIN_ATIVO: ${{ vars.AWIN_ATIVO || '1' }}
-          ZE_VITRINE: ${{ vars.ZE_VITRINE || '1' }}
+          ZE_VITRINE: '0'   # 02/12/2026 (Fred): Reels do Zé sem produtos por cima (com produtos o alcance caiu para 3-7). Religar: '1'
           CAMADAS: ${{ vars.CAMADAS || '1' }}   # ⭐ com as camadas ligadas, o Reels só mostra especiais (src/camadas.py)
         run: python -m src.ze preparar
       - if: steps.prep.outputs.tem_post == 'true'
