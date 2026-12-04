@@ -49,7 +49,7 @@ jobs:
           elif [ -n "$ML_CODIGO" ]; then
             python -m src.mercadolivre conectar
           else
-            if [ "$TERMO" = "sonda" ]; then python -m src.mercadolivre sonda "garrafa termica"; else python -m src.mercadolivre busca "$TERMO"; fi
+            if [ "$TERMO" = "sonda" ]; then python -m src.mercadolivre sonda "garrafa termica"; elif [ "$TERMO" = "sonda3" ]; then python -m src.mercadolivre sonda3; else python -m src.mercadolivre busca "$TERMO"; fi
           fi
       - name: Guardar a prévia
         if: inputs.previa
