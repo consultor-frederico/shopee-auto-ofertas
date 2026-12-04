@@ -497,53 +497,10 @@ def _sonda2(termo):
                 print(f"❌ página {url}: {e}")
 
 
-def _sonda3():
-    """04/12/2026: rodada 2 — outros caminhos para preço."""
-    tok = access_token()
-    def tenta(nome, caminho, **params):
-        r = requests.get(f"{API}{caminho}", params=params, timeout=30,
-                         headers={"Authorization": f"Bearer {tok}", "Accept": "application/json"})
-        print(f"{'✅' if r.status_code == 200 else '❌'} {nome}: {r.status_code} · {r.text[:350]}")
-        try:
-            return r.json() if r.status_code == 200 else {}
-        except Exception:
-            return {}
-    h = tenta("mais vendidos", "/highlights/MLB/category/MLB1574")
-    itens = [c["id"] for c in h.get("content", []) if c.get("type") == "ITEM"][:2]
-    ups = [c["id"] for c in h.get("content", []) if c.get("type") == "USER_PRODUCT"][:1]
-    prods = [c["id"] for c in h.get("content", []) if c.get("type") == "PRODUCT"][:1]
-    for i in itens:
-        tenta("item", f"/items/{i}")
-        tenta("item só preço", f"/items/{i}", attributes="price,title")
-        tenta("multiget", "/items", ids=i, attributes="id,price,title")
-        tenta("preços do item", f"/items/{i}/prices")
-        tenta("preço de venda", f"/items/{i}/sale_price", context="channel_marketplace")
-        tenta("visitas", f"/items/{i}/visits")
-    for u in ups:
-        tenta("user product", f"/user-products/{u}")
-        tenta("itens do user product", f"/user-products/{u}/items")
-    for pid in prods:
-        tenta("produto c/ include", f"/products/{pid}", include_attributes="all")
-        tenta("ofertas ativas", f"/products/{pid}/items", status="active")
-        tenta("ofertas v2", f"/products/{pid}/items", limit=1, offset=0, sort="price")
-        tenta("reviews do produto", f"/reviews/product/{pid}")
-    me = tenta("eu", "/users/me")
-    uid = me.get("id")
-    if uid:
-        tenta("afiliado", f"/users/{uid}/affiliates")
-        tenta("afiliados genérico", "/affiliates/users/me")
-    tenta("ofertas relâmpago", "/sites/MLB/search", promotion_type="lightning")
-    tenta("deals", "/sites/MLB/deals")
-    tenta("busca por categoria", "/sites/MLB/search", category="MLB1574", limit=2)
-    tenta("catálogo com preço?", "/products/search", status="active", site_id="MLB", q="garrafa termica", limit=1, include="price")
-
-
 if __name__ == "__main__":
     acao = sys.argv[1] if len(sys.argv) > 1 else "status"
     if acao == "conectar":
         _conectar()
-    elif acao == "sonda3":
-        _sonda3()
     elif acao == "sonda":
         _sonda2(" ".join(sys.argv[2:]) or "garrafa termica")
     elif acao == "previa":
