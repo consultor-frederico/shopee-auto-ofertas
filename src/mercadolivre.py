@@ -438,10 +438,71 @@ def _previa(pasta="previa_ml"):
     print(f"Nota por anúncio (/reviews/item): {r.status_code} · {r.text[:200]}")
 
 
+def _sonda2(termo):
+    """04/12/2026: por que o ML sumiu (403/404)? Testa cada caminho com o token da conta E com Client Credentials,
+    e a página pública do produto. Só lê; não posta nada."""
+    import json as _json
+    tok_conta = access_token() if _env("ML_REFRESH_TOKEN") else None
+    try:
+        tok_cc = _token({"grant_type": "client_credentials"})["access_token"]
+    except Exception as e:
+        tok_cc = None
+        print(f"❌ Client Credentials: {e}")
+
+    def tenta(nome, caminho, tok, **params):
+        h = {"Accept": "application/json"}
+        if tok:
+            h["Authorization"] = f"Bearer {tok}"
+        r = requests.get(f"{API}{caminho}", params=params, timeout=30, headers=h)
+        print(f"{'✅' if r.status_code == 200 else '❌'} {nome} [{ {tok_conta: 'conta', tok_cc: 'cc', None: 'sem token'}.get(tok, '?') }]: "
+              f"{r.status_code} · {r.text[:300]}")
+        try:
+            return r.json() if r.status_code == 200 else {}
+        except Exception:
+            return {}
+    toks = [t for t in (tok_conta, tok_cc, None) if t is not None] + [None]
+    toks = list(dict.fromkeys(toks))
+    d = {}
+    for t in toks:
+        d = tenta("catálogo", "/products/search", t, status="active", site_id="MLB", q=termo, limit=3) or d
+    pid = ((d.get("results") or [{}])[0]).get("id")
+    if pid:
+        for t in toks:
+            p = tenta("produto", f"/products/{pid}", t)
+            if p:
+                print("   buy_box_winner:", _json.dumps(p.get("buy_box_winner"))[:300])
+                print("   chaves:", sorted(p.keys()))
+            tenta("ofertas do produto", f"/products/{pid}/items", t, limit=3)
+    for cat in ("MLB1574", "MLB1246", "MLB1000", "MLB1051"):
+        for t in toks:
+            h = tenta(f"mais vendidos {cat}", f"/highlights/MLB/category/{cat}", t)
+            for c in (h.get("content") or [])[:3]:
+                print("   ", c)
+    for t in toks:
+        tenta("busca aberta", "/sites/MLB/search", t, q=termo, limit=2)
+        tenta("tendências", "/trends/MLB/MLB1574", t)
+    # página pública do produto (preço no HTML)
+    if pid:
+        for url in (f"https://www.mercadolivre.com.br/p/{pid}",
+                    f"https://www.mercadolivre.com.br/p/{pid}/s"):
+            try:
+                r = requests.get(url, timeout=30, headers={
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+                    "Accept-Language": "pt-BR,pt;q=0.9"})
+                precos = re.findall(r'"price"\s*:\s*([0-9.]+)', r.text)[:5]
+                ld = re.findall(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', r.text, re.S)
+                print(f"{'✅' if r.status_code == 200 else '❌'} página {url}: {r.status_code} · {len(r.text)} bytes · "
+                      f"final {r.url[:120]} · preços {precos} · ld+json {[x[:300] for x in ld[:2]]}")
+            except Exception as e:
+                print(f"❌ página {url}: {e}")
+
+
 if __name__ == "__main__":
     acao = sys.argv[1] if len(sys.argv) > 1 else "status"
     if acao == "conectar":
         _conectar()
+    elif acao == "sonda":
+        _sonda2(" ".join(sys.argv[2:]) or "garrafa termica")
     elif acao == "previa":
         _previa()
     elif acao == "busca":
