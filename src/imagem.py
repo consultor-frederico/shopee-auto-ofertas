@@ -308,9 +308,13 @@ def gerar(oferta: dict, destino, foto: Image.Image = None, moldura=True):
         w = d.textlength(de, font=f_de)
         d.line([x - 4, y + 56, x + w + 4, y + 56], fill=CINZA, width=4)
         x += w + 26
-    d.text((x, y + 30), "R$", font=f_rs, fill=DOURADO)
-    x += d.textlength("R$", font=f_rs) + 10
-    d.text((x, y - 18), oferta["preco_fmt"], font=f_preco, fill=LARANJA)
+    if oferta.get("sem_preco"):   # 09/12/2026: Mercado Livre sem preço na API
+        f_sp = _fonte(62, "Black")
+        d.text((x, y + 12), "Confira o preço no link", font=f_sp, fill=LARANJA)
+    else:
+        d.text((x, y + 30), "R$", font=f_rs, fill=DOURADO)
+        x += d.textlength("R$", font=f_rs) + 10
+        d.text((x, y - 18), oferta["preco_fmt"], font=f_preco, fill=LARANJA)
 
     f_info = _fonte(34, "SemiBold")
     vendas = f"{oferta['vendas']:,}".replace(",", ".")

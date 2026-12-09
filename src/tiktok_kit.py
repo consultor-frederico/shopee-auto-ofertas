@@ -45,6 +45,10 @@ def linha_busca(ofertas, tema=None):
         if nome not in lojas:
             lojas.append(nome)
     teto = max(_preco(o) for o in ofertas)
+    if not teto:   # 09/12/2026: só Mercado Livre sem preço na API
+        nomes = [o.get("titulo") or o.get("nome", "") for o in ofertas]
+        assunto = f"{tema.lower()}" if tema else ", ".join(nomes[:2]) + (" e mais" if len(nomes) > 2 else "")
+        return f"Mais vendidos {' e '.join(lojas)}: {assunto}"
     nomes = [o.get("titulo") or o.get("nome", "") for o in ofertas]
     assunto = f"{tema.lower()}" if tema else ", ".join(nomes[:2]) + (" e mais" if len(nomes) > 2 else "")
     lojas_txt = ", ".join(lojas[:-1]) + " e " + lojas[-1] if len(lojas) > 1 else lojas[0]
@@ -58,7 +62,7 @@ def legenda(ofertas, tema=None):
     for o in ofertas:
         # sem "#" no número: no TikTok "#142" vira hashtag e conta no limite de 5
         nome = (o.get("titulo") or o.get("nome") or "").replace("#", "")
-        linhas.append(f"Nº {o.get('num', '?')} {nome} — R$ {o.get('preco_fmt')}")
+        linhas.append(f"Nº {o.get('num', '?')} {nome} — {'preço no link' if o.get('sem_preco') else 'R$ ' + str(o.get('preco_fmt'))}")
     linhas += ["", f"👉 Gostou? Digite o número (Nº) do achado no link do perfil ({config.PAGINA_BIO}) e abre direto na loja.",
                CANAIS, "Preços do dia do post, podem mudar na loja. Links de afiliado: você paga o mesmo.", ""]
     cats = []

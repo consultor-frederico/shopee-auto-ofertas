@@ -344,7 +344,8 @@ def _dm_item_top(api, minha, cid, it, n):
             if config.PAGINA_BIO:
                 botoes.append(("🔗 Achados de hoje", f"https://{config.PAGINA_BIO}"))
             api.resposta_privada_cartao(minha["user_id"], cid, f"{n}. {it.get('titulo') or titulo}",
-                                        CARTAO_SUB.format(preco=it.get("preco_fmt", ""), loja=loja), it["imagem"], botoes)
+                                        (CARTAO_SUB.format(preco=it["preco_fmt"], loja=loja) if it.get("preco_fmt")
+                                         else f"Preço do dia no link ({loja}) • link de afiliado: você paga o mesmo"), it["imagem"], botoes)
             return "cartao"
         except Exception as e:
             print(f"   (cartão recusado: {e}; enviando com botão)")
@@ -385,7 +386,7 @@ def responder_top(api, minha, tops, respondidos):
                 if n:
                     reg["formato"] = _dm_item_top(api, minha, cid, itens[n - 1], n)
                 else:   # só "QUERO": uma resposta privada por comentário → manda a lista com os 5 links
-                    lista = "\n\n".join(f"{num[i]} {it['nome'][:50]} — R$ {it['preco_fmt']}\n{vendas.do_canal(it, 'igtop')}"
+                    lista = "\n\n".join(f"{num[i]} {it['nome'][:50]} — {('R$ ' + it['preco_fmt']) if it.get('preco_fmt') else 'preço no link'}\n{vendas.do_canal(it, 'igtop')}"
                                          for i, it in enumerate(itens))
                     titulo = info.get("titulo") or ("Top 5 da semana" if info.get("tipo") == "semana" else "Top 5 do mês"
                               if info.get("tipo") == "mes" else "carrossel de achados")
@@ -498,7 +499,7 @@ def responder_facebook_top(tops, respondidos):
                         facebook.resposta_privada(c["id"], DM.format(titulo=titulo, link=vendas.do_canal(it, "fbdm")))
                         reg["formato"] = "texto"
                 else:
-                    lista = "\n\n".join(f"{num[i]} {it['nome'][:50]} — R$ {it['preco_fmt']}\n{vendas.do_canal(it, 'fbdm')}"
+                    lista = "\n\n".join(f"{num[i]} {it['nome'][:50]} — {('R$ ' + it['preco_fmt']) if it.get('preco_fmt') else 'preço no link'}\n{vendas.do_canal(it, 'fbdm')}"
                                          for i, it in enumerate(itens))
                     facebook.resposta_privada(c["id"], DM_TOP_TODOS.format(titulo="carrossel de achados", lista=lista))
                     reg["formato"] = "lista"

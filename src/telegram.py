@@ -38,7 +38,7 @@ def legenda(oferta):
     linhas = []
     for linha in (oferta.get("legenda") or "").splitlines():
         t = linha.strip()
-        if (not t or t.startswith(("#", "📲", "🔖", "🕒", "🏬")) or "QUERO" in t.upper() or "R$" in t):
+        if (not t or t.startswith(("#", "📲", "🔖", "🕒", "🏬", "💰", "🏆")) or "QUERO" in t.upper() or "R$" in t):
             continue
         linhas.append(html.escape(t))
     linhas = linhas[:3]
@@ -48,6 +48,8 @@ def legenda(oferta):
         preco = f"💰 de <s>R$ {_brl(oferta['preco_de'])}</s> por {apartir}<b>R$ {oferta['preco_fmt']}</b>"
         if oferta.get("desconto"):
             preco += f"  (-{oferta['desconto']}%)"
+    if oferta.get("sem_preco"):   # 09/12/2026: Mercado Livre sem preço na API
+        preco = "💰 <b>Confira o preço do dia no link</b>"
     nota = (f"{oferta['avaliacao_pct']:.0f}% avaliações positivas" if oferta.get("avaliacao_pct")
             else f"{oferta.get('nota', 0):.1f}".replace(".", ","))
     vendas = f"{oferta.get('vendas', 0):,}".replace(",", ".")

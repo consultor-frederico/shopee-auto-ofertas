@@ -226,13 +226,14 @@ def preparar(video, saida):
             s.unlink(missing_ok=True)
     for i, it in enumerate(itens, 1):
         print(f"🛍️  {i}. {it['oferta']['titulo'][:60]} — R$ {it['oferta']['preco_fmt']}")
-    return [{k: it["oferta"].get(k) for k in ("id", "nome", "titulo", "preco_fmt", "link_afiliado", "plataforma",
+    return [{k: it["oferta"].get(k) for k in ("id", "nome", "titulo", "preco_fmt", "sem_preco", "link_afiliado", "plataforma",
                                                "imagem", "num")} for it in itens]
 
 
 def legenda(itens, abertura):
     linhas = [abertura, "", f"🛍️ Os {len(itens)} achados do Zé de hoje:"]
-    linhas += [f"{NUM[i]} {achados_curto(it)} — R$ {it['preco_fmt']}" for i, it in enumerate(itens)]
+    linhas += [f"{NUM[i]} {achados_curto(it)} — {'preço no link' if it.get('sem_preco') else 'R$ ' + str(it['preco_fmt'])}"
+               for i, it in enumerate(itens)]
     linhas += ["", "👇 Comenta QUERO + o número (ex.: QUERO 2) que o Zé te manda o link no direct!",
                config.chamada_busca()]
     if config.compartilhar(len(abertura)):

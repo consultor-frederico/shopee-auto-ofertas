@@ -109,7 +109,7 @@ def texto_whatsapp(o):
     gancho = []
     for linha in (o.get("legenda") or "").splitlines():
         t = linha.strip()
-        if not t or t.startswith(("#", "📲", "🔖", "🕒", "🏬")) or "QUERO" in t.upper() or "R$" in t:
+        if not t or t.startswith(("#", "📲", "🔖", "🕒", "🏬", "💰", "🏆")) or "QUERO" in t.upper() or "R$" in t:
             continue
         gancho.append(t.replace("*", ""))
     gancho = gancho[:2]
@@ -120,6 +120,8 @@ def texto_whatsapp(o):
         preco = f"💰 de ~R$ {telegram._brl(o['preco_de'])}~ {ligacao}{apartir}*R$ {o['preco_fmt']}*"
         if o.get("desconto"):
             preco += f" (-{o['desconto']}%)"
+    if o.get("sem_preco"):   # 09/12/2026: Mercado Livre sem preço na API
+        preco = "💰 *Confira o preço do dia no link*"
     nota = (f"{o['avaliacao_pct']:.0f}% avaliações positivas" if o.get("avaliacao_pct")
             else f"nota {o.get('nota', 0):.1f}".replace(".", ","))
     vendidos = f"{o.get('vendas', 0):,}".replace(",", ".")   # não chamar de "vendas": apaga o módulo vendas

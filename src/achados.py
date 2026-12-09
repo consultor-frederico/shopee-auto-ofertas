@@ -23,6 +23,7 @@ from datetime import timedelta
 from PIL import Image, ImageDraw
 
 from . import achados_artes as artes, aliexpress, config, imagem, instagram, linhas, marcas, numeros, tiktok_kit, vitrine
+from .mercadolivre import preco_txt as _preco_txt
 from .garimpar import FMT, agora, carregar_fila, salvar_fila
 
 ANA = config.PERFIL == "ana"
@@ -117,7 +118,7 @@ def escolher(fila, conferir=True, so_especiais=False):
         shark = shark or marcas.eh_marca(o)
         vagas_ae -= o.get("plataforma") == "aliexpress"
         vagas_ml -= o.get("plataforma") == "mercadolivre"
-        print(f"🛍️  {len(itens)}. {o['titulo'][:60]} — R$ {o['preco_fmt']} ({o.get('categoria')})")
+        print(f"🛍️  {len(itens)}. {o['titulo'][:60]} — {_preco_txt(o)} ({o.get('categoria')})")
 
     # 🗂️ dia temático (src/linhas.py): primeiro só a linha do dia; se não fechar, completa com as outras
     grupos = [lista]
@@ -312,11 +313,13 @@ def gerar_short(pasta, arquivos, destino):
 
 def titulo_short(itens):
     maior = max(float(str(it.get("preco_fmt", "0")).replace(".", "").replace(",", ".") or 0) for it in itens)
+    if not maior:   # 09/12/2026: carrossel só do Mercado Livre, sem preço na API
+        return f"{len(itens)} mais vendidos do Mercado Livre que o Zé garimpou 🤠⛏️ #shorts"
     return f"{len(itens)} achados do Zé até R$ {maior:.0f} 🤠⛏️ #shorts".replace(".", ",")
 
 
 def descricao_short(itens, legenda_ig):
-    lista = "\n".join(f"{NUM[i]} {_curto(it.get('titulo') or it['nome'])} — R$ {it['preco_fmt']}"
+    lista = "\n".join(f"{NUM[i]} {_curto(it.get('titulo') or it['nome'])} — {_preco_txt(it)}"
                       + (f" (achado #{it['num']})" if it.get("num") else "")
                       for i, it in enumerate(itens))
     tags = " ".join(t for t in legenda_ig.split() if t.startswith("#"))
@@ -344,7 +347,7 @@ def legenda(itens):
             linhas.insert(1, tema)
     for i, it in enumerate(itens):
         o = it["oferta"]
-        linhas.append(f"{NUM[i]} {_curto(o['titulo'])} — R$ {o['preco_fmt']}")
+        linhas.append(f"{NUM[i]} {_curto(o['titulo'])} — {_preco_txt(o)}")
     if ANA:
         linhas += ["", "👇 Comenta QUERO + o número (ex.: QUERO 2) que eu te mando o link no direct! 💚",
                    "💬 Quer outra coisa? Comenta o que você procura que eu busco pra você."]
@@ -423,7 +426,7 @@ def gerar(itens, pasta):
     tiktok = slides_tiktok(itens, pasta, f"achados-{marca}", v, arqs[0] if capa else None)
     return {"arquivos": arqs, "clipe": clipe, "story": story, "short": short, "tiktok": tiktok,
             "legenda_tiktok": tiktok_kit.legenda([it["oferta"] for it in itens]) if tiktok else "",
-            "itens": [{k: it["oferta"].get(k) for k in ("id", "nome", "titulo", "preco_fmt", "link_afiliado", "plataforma", "imagem", "num")}
+            "itens": [{k: it["oferta"].get(k) for k in ("id", "nome", "titulo", "preco_fmt", "link_afiliado", "plataforma", "imagem", "num", "sem_preco")}
                       for it in itens]}
 
 
@@ -436,6 +439,9 @@ def preparar():
     itens = escolher(fila)
     from . import jogos   # 🎲 segunda "Esse ou esse?", quinta "Adivinha o preço" (src/jogos.py)
     jogo = jogos.modo_de_hoje() if capa_de_produto() else None
+    if jogo and any(it["oferta"].get("sem_preco") for it in itens):   # 09/12/2026: brincadeira precisa de preço
+        print("🎲 Brincadeira pulada hoje: tem produto do Mercado Livre sem preço.")
+        jogo = None
     if jogo:
         itens = itens[:jogos.QTD[jogo]]
     if len(itens) >= (jogos.QTD[jogo] if jogo else MINIMO):

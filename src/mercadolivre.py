@@ -184,8 +184,27 @@ def _brl(v):
     return f"{v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
 
 
-def produto(pid, categoria, posicao, nome_cat, pct=10.0):
-    """Produto do catálogo → oferta no formato do robô (o mesmo da Shopee/AliExpress)."""
+# 09/12/2026 (Fred: "faça o 2 por enquanto"): o ML fechou o preço para apps de fora (403 em
+# /products/{id}/items desde ~21/11). Sem saída grátis, o garimpo posta os mais vendidos do ML SEM preço:
+# nome, foto e posição no ranking, com "confira o preço no link". Não dá para checar teto de R$ 500 nem
+# comissão. ML_SEM_PRECO=0 volta a exigir preço (o ML some de novo enquanto a API não liberar).
+SEM_PRECO = os.getenv("ML_SEM_PRECO", "1") != "0"
+TXT_SEM_PRECO = "Confira o preço no link"
+
+
+def sem_preco(o):
+    """Oferta do ML que saiu sem preço (a API não dá mais o preço)."""
+    return bool((o or {}).get("sem_preco"))
+
+
+def preco_txt(o, prefixo="R$ ", vazio=TXT_SEM_PRECO):
+    """'R$ 49,90' ou, para o ML sem preço, o texto `vazio`."""
+    return vazio if sem_preco(o) else f"{prefixo}{o.get('preco_fmt', '')}"
+
+
+def produto(pid, categoria, posicao, nome_cat, pct=10.0, aceita_sem_preco=False):
+    """Produto do catálogo → oferta no formato do robô (o mesmo da Shopee/AliExpress).
+    `aceita_sem_preco`: devolve a oferta mesmo sem preço (sem_preco=True, preco=0)."""
     r = _get(f"/products/{pid}")
     if r.status_code != 200:
         print(f"⚠️  ML {pid}: produto respondeu {r.status_code}")
@@ -202,6 +221,17 @@ def produto(pid, categoria, posicao, nome_cat, pct=10.0):
             itens = [bb]
         elif categoria == "busca":   # sem preço na API: fica o nome para quem for responder à mão
             print(f"⚠️  ML {pid} sem preço na API: {p.get('name', '')[:80]} → {link_afiliado(f'https://www.mercadolivre.com.br/p/{pid}')}")
+    fotos = [f.get("url") for f in p.get("pictures") or [] if f.get("url")]
+    if not itens and aceita_sem_preco and SEM_PRECO and r2.status_code == 403 and fotos and p.get("name"):
+        return {
+            "id": f"ml{pid}", "nome": p.get("name", ""), "titulo": p.get("name", "")[:60],
+            "categoria": categoria, "preco": 0.0, "preco_fmt": "", "preco_de": None, "desconto": 0,
+            "comissao": 0.0, "comissao_pct": pct, "vendas": 0, "nota": 0.0, "posicao": posicao,
+            "info_txt": f"Top {posicao} mais vendidos em {nome_cat}",
+            "loja": "Mercado Livre", "plataforma": "mercadolivre", "imagem": fotos[0],
+            "link_afiliado": link_afiliado(f"https://www.mercadolivre.com.br/p/{pid}"),
+            "frete_gratis": False, "full": False, "vendedores": 0, "sem_preco": True,
+        }
     if not itens:
         if categoria == "busca" and r2.status_code != 403:   # diagnóstico da Busca do Zé (26/11/2026)
             print(f"⚠️  ML {pid}: sem anúncio novo (itens respondeu {r2.status_code}: {r2.text[:120]})")
@@ -210,7 +240,6 @@ def produto(pid, categoria, posicao, nome_cat, pct=10.0):
     preco = float(melhor["price"])
     de = melhor.get("original_price")
     desconto = round((1 - preco / de) * 100) if de and de > preco else 0
-    fotos = [f.get("url") for f in p.get("pictures") or [] if f.get("url")]
     return {
         "id": f"ml{pid}",
         "nome": p.get("name", ""),
@@ -248,8 +277,8 @@ def mais_vendidos(cat, quantos=5, preco_max=500, pular=None, info=None):
             continue
         if pular and pular(f"ml{c['id']}"):
             continue
-        o = produto(c["id"], categoria, c.get("position"), nome_cat, pct)
-        if o and o["preco"] <= preco_max and o["imagem"]:
+        o = produto(c["id"], categoria, c.get("position"), nome_cat, pct, aceita_sem_preco=True)
+        if o and (o.get("sem_preco") or o["preco"] <= preco_max) and o["imagem"]:
             saida.append(o)
         if len(saida) >= quantos:
             break
@@ -394,13 +423,14 @@ def candidatos(fila, ja_usado, julgar=None, palavras=None):
         diversos.append(o)
     escolhidas = []
     for o in diversos[:POR_GARIMPO]:
-        ouro = o["uau"] >= config.NIVEIS["ouro"]["uau"] and o["comissao"] >= config.NIVEIS["ouro"]["comissao_rs"]
+        ouro = o["uau"] >= config.NIVEIS["ouro"]["uau"] and (o["comissao"] >= config.NIVEIS["ouro"]["comissao_rs"]
+                                                          or o.get("sem_preco"))   # sem preço: vale só o uau
         o.update({"nivel": "ouro" if ouro else "prata", "origem_busca": "mercadolivre", "so_telegram": False,
                   "palavra": f"mercadolivre {o['info_txt']}",
                   "pontos": config.SHARK_PONTOS + (o["uau"] - config.SHARK_UAU) * config.PESO_UAU})
         escolhidas.append(o)
     for o in comuns[:8]:
-        print(f"   🟡 comum (uau {o.get('uau', 0):.0f}): {o['nome'][:60]} · R$ {o['preco_fmt']}")
+        print(f"   🟡 comum (uau {o.get('uau', 0):.0f}): {o['nome'][:60]} · {preco_txt(o)}")
     print(f"🟡 Mercado Livre: {len(ofs) + len(comuns)} mais vendidos avaliados, {len(comuns)} comuns, "
           f"recusados {recusas}, entram {len(escolhidas)}: {[o['nome'][:35] for o in escolhidas]}")
     return escolhidas
@@ -427,7 +457,7 @@ def _previa(pasta="previa_ml"):
             imagem.gerar(o, f"{pasta}/{n}-{o['categoria']}.jpg")
         except Exception as e:
             print(f"⚠️  Arte de {o['nome']}: {e}")
-        linhas.append(f"{n}. {o['nome']} · R$ {o['preco_fmt']}" + (f" (de R$ {_brl(o['preco_de'])}, -{o['desconto']}%)" if o["preco_de"] else "")
+        linhas.append(f"{n}. {o['nome']} · {preco_txt(o)}" + (f" (de R$ {_brl(o['preco_de'])}, -{o['desconto']}%)" if o["preco_de"] else "")
                       + f" · Top {o['posicao']} em {CATEGORIAS[cat][0]} · comissão R$ {o['comissao']:.2f} · {o['vendedores']} vendedores"
                       + (" · frete grátis" if o["frete_gratis"] else "") + f"\n   {o['link_afiliado']}")
     texto = "\n".join(linhas)

@@ -90,6 +90,8 @@ def _consultar(o, antigo):
 
 
 def aviso(o):
+    if o.get("sem_preco"):   # 09/12/2026: Mercado Livre sem preço na API
+        return "🕒 Preço do dia na página do Mercado Livre. O preço pode mudar a qualquer momento."
     loja = {"aliexpress": "AliExpress", "mercadolivre": "Mercado Livre"}.get(o.get("plataforma")) or (
         marcas.nome(o) if marcas.eh_marca(o) else "Shopee")
     quando = o.get("preco_conferido_em") or agora().strftime("%d/%m às %H:%M")

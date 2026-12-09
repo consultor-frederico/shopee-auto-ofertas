@@ -151,6 +151,18 @@ def _prompt_ml():
 
 PROMPT_ML = _prompt_ml()
 
+
+def _prompt_ml_sem_preco():
+    """09/12/2026: o ML não dá mais o preço para apps de fora. Legenda sem valor: manda conferir no link."""
+    p = PROMPT_ML.replace("Preço: R$ {preco}{desconto}", "Preço: a API não informa o preço.")
+    velho = "Use a posição no ranking de mais vendidos do Mercado Livre e o preço. Mencione o preço uma vez."
+    assert velho in p and "Preço: a API" in p, "prompt do ML mudou"
+    return p.replace(velho, "Use a posição no ranking de mais vendidos do Mercado Livre. NUNCA escreva valor em R$ "
+                            "nem invente preço ou desconto: diga para conferir o preço do dia no link.")
+
+
+PROMPT_ML_SEM_PRECO = _prompt_ml_sem_preco()
+
 # A Ana tem as palavras dela: "garimpo/garimpar" é do Zé (Garimpo VIP) e nunca aparece na Ana.
 PROIBIDO_ANA = '\n  NUNCA use as palavras "garimpo", "garimpar", "garimpei" nem "garimpado".'
 
@@ -286,8 +298,9 @@ def _legenda_padrao(oferta):
              else f"⭐ Nota {nota} e mais de {vendas} vendidos")
     return (f"{abre} {oferta['titulo']}\n"
             f"{prova}\n"
-            f"💰 Por R$ {oferta['preco_fmt']}{desconto}\n"
-            f"{CTA}")
+            + ("💰 Confira o preço do dia no link\n" if oferta.get("sem_preco")
+               else f"💰 Por R$ {oferta['preco_fmt']}{desconto}\n")
+            + f"{CTA}")
 
 
 # A página só garimpa (não testa os produtos): legenda da IA que falar como quem usou é descartada,
@@ -349,6 +362,7 @@ def gerar(oferta: dict) -> dict:
     else:
         desconto = f" ({oferta['desconto']}% OFF)" if oferta.get("desconto") else ""
         modelo = (PROMPT_OFICIAL if marcas.eh_marca(oferta)
+                  else PROMPT_ML_SEM_PRECO if oferta.get("sem_preco")
                   else PROMPT_ML if oferta.get("plataforma") == "mercadolivre" else PROMPT)
         prompt = modelo.format(cta=CTA, marca=config.NOME_MARCA, publico=config.PUBLICO, tom=config.TOM,
                                proibido=PROIBIDO_ANA if config.PERFIL == "ana" else "",
@@ -362,6 +376,9 @@ def gerar(oferta: dict) -> dict:
             dados = json.loads(re.search(r"\{.*\}", bruto, re.S).group(0))
             t = str(dados.get("titulo", "")).strip()[:40]
             leg = str(dados.get("legenda", "")).strip()
+            if leg and oferta.get("sem_preco") and re.search(r"R\$\s*\d", leg):
+                print("⚠️  Legenda da IA inventou preço para o ML sem preço; usando legenda padrão.")
+                leg = ""
             if leg and fala_como_quem_usou(leg):
                 print("⚠️  Legenda da IA falou como quem usou o produto; usando legenda padrão.")
                 leg = ""
