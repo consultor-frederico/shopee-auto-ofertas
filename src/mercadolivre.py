@@ -119,9 +119,9 @@ def _status():
         return
     r = _get("/users/me")
     if r.status_code != 200:
-        sys.exit(f"❌ /users/me respondeu {r.status_code}: {r.text[:300]}")
-    u = r.json()
-    print(f"✅ Token ok. Conta: {u.get('nickname')} (id {u.get('id')}).")
+        sys.exit(f"❌ /users/me respondeu {r.status_code}.")
+    # Não imprimir nada da conta: o log das Actions é público (repo público).
+    print("✅ Token ok.")
 
 
 def _busca(termo):
