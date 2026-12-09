@@ -36,7 +36,7 @@ MARCAS = {
     # aprovada em 25/10/2026, ligada em 08/11/2026 (ok do Fred). Só linhas próprias, sem sets de licença.
     "lego": {"nome": "Lego", "loja": "Lego BR", "cor": "#D01012", "prefixo": "lg",
              "anunciante": ("lego",), "hashtag": "#lego", "conferir_site": False,
-             "categoria": "brinquedos", "preco_max": 500, "sem_licencas": True, "awin_id": 30511,
+             "categoria": "brinquedos", "preco_max": 1000, "sem_licencas": True, "awin_id": 30511,
              "linhas_proprias": ("city", "friends", "duplo", "creator", "creator 3 em 1", "classic", "technic",
                                  "ninjago", "dreamzzz", "botanicos", "colecao botanica", "icons"),
              "bloquear": ("aloy", "horizon", "olivia rodrigo", "editions", "brickheadz", "velozes", "filme", "f1", "ferrari", "mclaren",

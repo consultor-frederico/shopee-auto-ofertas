@@ -195,7 +195,7 @@ TEMAS = {
               "embaralhar": True,
               "hashtags": "#gamer #setupgamer #achadinhosgamer"},
     # 08/11/2026: pedido do Fred (post extra). Só Lego oficial (linhas próprias, até R$500). No rodízio desde 08/11 (ok do Fred).
-    "lego": {"titulo": "KIT LEGO", "teto": 500, "meses": [], "so_marcas": True,
+    "lego": {"titulo": "KIT LEGO", "teto": 1000, "meses": [], "so_marcas": True,
              "mesma_familia": True,   # todos são "blocos de montar": a regra de família barraria o 2º set
              "gancho": "Kit Lego: {n} sets da loja oficial pra montar (e dar de presente) 🧱",
              "termos": ["lego city", "lego friends", "lego creator", "lego duplo", "lego technic",
