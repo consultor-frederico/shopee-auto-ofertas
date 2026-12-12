@@ -310,7 +310,7 @@ def gerar(oferta: dict, destino, foto: Image.Image = None, moldura=True):
         x += w + 26
     if oferta.get("sem_preco"):   # 09/12/2026: Mercado Livre sem preço na API
         f_sp = _fonte(62, "Black")
-        d.text((x, y + 12), "Confira o preço no link", font=f_sp, fill=LARANJA)
+        d.text((x, y + 12), "Consulte o preço no app", font=f_sp, fill=LARANJA)
     else:
         d.text((x, y + 30), "R$", font=f_rs, fill=DOURADO)
         x += d.textlength("R$", font=f_rs) + 10

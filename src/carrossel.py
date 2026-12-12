@@ -52,7 +52,7 @@ def _motivos(oferta):
         return [marcas.texto_oficial(oferta), "Preço conferido hoje", preco]
     if oferta.get("sem_preco"):   # 09/12/2026: Mercado Livre sem preço na API
         return [oferta.get("info_txt") or "Mais vendido do Mercado Livre", "Loja: Mercado Livre",
-                "Confira o preço no link"]
+                "Consulte o preço no app"]
     if oferta.get("info_txt") and not oferta.get("nota"):   # Mercado Livre: ranking no lugar de nota/vendas
         return [oferta["info_txt"], "Preço conferido hoje", preco]
     return [nota, f"Mais de {vendas} vendidos", preco]

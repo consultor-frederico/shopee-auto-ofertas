@@ -62,7 +62,7 @@ def legenda(ofertas, tema=None):
     for o in ofertas:
         # sem "#" no número: no TikTok "#142" vira hashtag e conta no limite de 5
         nome = (o.get("titulo") or o.get("nome") or "").replace("#", "")
-        linhas.append(f"Nº {o.get('num', '?')} {nome} — {'preço no link' if o.get('sem_preco') else 'R$ ' + str(o.get('preco_fmt'))}")
+        linhas.append(f"Nº {o.get('num', '?')} {nome} — {'consulte o preço no app' if o.get('sem_preco') else 'R$ ' + str(o.get('preco_fmt'))}")
     linhas += ["", f"👉 Gostou? Digite o número (Nº) do achado no link do perfil ({config.PAGINA_BIO}) e abre direto na loja.",
                CANAIS, "Preços do dia do post, podem mudar na loja. Links de afiliado: você paga o mesmo.", ""]
     cats = []

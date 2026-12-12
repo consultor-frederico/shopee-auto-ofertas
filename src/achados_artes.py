@@ -24,7 +24,7 @@ N_PRODUTO, N_FINAL_GARIMPO, N_FINAL_ANA, N_TITULO = 3, 2, 3, 3
 
 def _brl_linha(o):
     if o.get("sem_preco"):   # 09/12/2026: Mercado Livre sem preço na API
-        return "Preço no link"
+        return "Preço no app"
     return f"R$ {o['preco_fmt']}"
 
 
@@ -207,7 +207,7 @@ def _mina(o, foto, pos, num=None):
         top._ctext(d, y, ln, f(40), top.BR)
         y += 52
     variacoes = o.get("preco_max") and o["preco_max"] > o["preco"] * 1.02
-    top._ctext(d, y + 12, "confira o" if o.get("sem_preco") else "a partir de" if variacoes else "por", f(30), top.BEGE)
+    top._ctext(d, y + 12, "consulte o" if o.get("sem_preco") else "a partir de" if variacoes else "por", f(30), top.BEGE)
     top._ctext(d, y + 44, _brl_linha(o), f(80), top.AM, 4, borda)
     top._ctext(d, y + 150, _info(o), f(32), top.BR)
     t = f"Digite  #{num}  no link do perfil" if num else f"Comenta  QUERO {pos}  que o Zé te manda o link"

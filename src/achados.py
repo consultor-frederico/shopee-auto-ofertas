@@ -57,6 +57,20 @@ def _da_loja(o, loja):
     return (o.get("plataforma") or "shopee") == loja
 
 
+def _reserva_ml(fila, ja):
+    """12/12/2026: ofertas do ML pendentes que não chegaram ao uau do Instagram, mas passam na régua do Telegram
+    (uau do Telegram, foto aprovada quando o Gemini olhou, nicho do perfil, sem repetir família da semana)."""
+    from . import postar, variedade
+    semana = variedade.familias_recentes(fila, "postado_em", horas=config.DIAS_FAMILIA_INSTAGRAM * 24)
+    reserva = [o for o in postar._validos(fila)
+               if o.get("plataforma") == "mercadolivre" and o["id"] not in ja
+               and not o.get("video_manual") and not o.get("pedido") and not o.get("so_telegram")
+               and o.get("categoria") in config.NICHO and "gancho" in o
+               and (o.get("foto_nota") is None or o["foto_nota"] >= config.FOTO_MINIMA)
+               and variedade.diferenciado(o) and variedade.familia(o) not in semana]
+    return sorted(reserva, key=lambda o: o.get("pontos", 0), reverse=True)
+
+
 def escolher(fila, conferir=True, so_especiais=False):
     """QTD ofertas de tipos diferentes (nada de dois espelhos no mesmo carrossel), com foto e preço conferidos.
     Primeiro tenta uma de cada categoria; se faltar, completa com a mesma categoria.
@@ -68,6 +82,13 @@ def escolher(fila, conferir=True, so_especiais=False):
     if loja:   # 🏪 carrossel de uma loja só (08/11/2026, pedido do Fred): 1 por dia de cada loja + 1 geral
         lista = [o for o in lista if _da_loja(o, loja)]
         print(f"🏪 Carrossel só {NOMES_LOJA[loja]}: {len(lista)} candidatos na fila")
+        if len(lista) < MINIMO and loja == "mercadolivre":
+            # 12/12/2026 (Fred): no dia do Mercado Livre o carrossel sai com o ML, mesmo sem preço na API
+            # ("Consulte o preço no app"). Se faltar achado com uau de Instagram, completa com os do ML que já
+            # passaram na régua do Telegram, antes de virar carrossel misturado.
+            extra = _reserva_ml(fila, {o["id"] for o in lista})
+            lista += extra
+            print(f"🛒 Completei com {len(extra)} do Mercado Livre na régua do Telegram: {len(lista)} candidatos")
         if len(lista) < MINIMO:   # 27/11/2026: com o ML parado (API 403) o dia dele ficava sem post nenhum (IG e TikTok)
             os.environ["ACHADOS_LOJA"] = ""   # vira carrossel geral (postar.candidatos_ordenados também lê a variável)
             nome, loja = NOMES_LOJA[loja], ""

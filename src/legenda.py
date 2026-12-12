@@ -153,12 +153,12 @@ PROMPT_ML = _prompt_ml()
 
 
 def _prompt_ml_sem_preco():
-    """09/12/2026: o ML não dá mais o preço para apps de fora. Legenda sem valor: manda conferir no link."""
+    """09/12/2026: o ML não dá mais o preço para apps de fora. Legenda sem valor: manda consultar o preço no app (12/12/2026, Fred)."""
     p = PROMPT_ML.replace("Preço: R$ {preco}{desconto}", "Preço: a API não informa o preço.")
     velho = "Use a posição no ranking de mais vendidos do Mercado Livre e o preço. Mencione o preço uma vez."
     assert velho in p and "Preço: a API" in p, "prompt do ML mudou"
     return p.replace(velho, "Use a posição no ranking de mais vendidos do Mercado Livre. NUNCA escreva valor em R$ "
-                            "nem invente preço ou desconto: diga para conferir o preço do dia no link.")
+                            "nem invente preço ou desconto: diga para consultar o preço direto no app do Mercado Livre.")
 
 
 PROMPT_ML_SEM_PRECO = _prompt_ml_sem_preco()
@@ -298,7 +298,7 @@ def _legenda_padrao(oferta):
              else f"⭐ Nota {nota} e mais de {vendas} vendidos")
     return (f"{abre} {oferta['titulo']}\n"
             f"{prova}\n"
-            + ("💰 Confira o preço do dia no link\n" if oferta.get("sem_preco")
+            + ("💰 Consulte o preço no app do Mercado Livre\n" if oferta.get("sem_preco")
                else f"💰 Por R$ {oferta['preco_fmt']}{desconto}\n")
             + f"{CTA}")
 
