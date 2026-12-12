@@ -36293,7 +36293,13 @@
       "linha": "bebe",
       "preco_conferido_em": "12/12 às 08:15",
       "telegram": "ok",
-      "telegram_em": "2026-12-12 08:15:34"
+      "telegram_em": "2026-12-12 08:15:34",
+      "whatsapp_analise": {
+        "status": "PENDENTE",
+        "justificativa": "O nome e a descrição não fornecem detalhes suficientes sobre características únicas ou inovação das miçangas, impedindo avaliação clara de originalidade e diferencial.",
+        "diferencial": ""
+      },
+      "whatsapp": "pendente_analise"
     },
     "23398161997": {
       "id": "23398161997",
@@ -36334,7 +36340,16 @@
       "status": "pendente",
       "criado_em": "2026-12-12 07:13:13",
       "postado_em": "",
-      "id_post": ""
+      "id_post": "",
+      "whatsapp_analise": {
+        "status": "REPROVADO",
+        "justificativa": "Produto é um detergente comum para extratoras, sem inovação ou diferencial significativo além da formulação de baixa espuma, o que não caracteriza originalidade ou efeito surpresa.",
+        "diferencial": ""
+      },
+      "whatsapp": "ok",
+      "whatsapp_conhecido": true,
+      "preco_conferido_em": "12/12 às 09:00",
+      "whatsapp_em": "2026-12-12 09:00:46"
     },
     "mlMLB48883369": {
       "id": "mlMLB48883369",
