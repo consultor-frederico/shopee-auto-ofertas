@@ -186,10 +186,10 @@ def _brl(v):
 
 # 09/12/2026 (Fred: "faça o 2 por enquanto"): o ML fechou o preço para apps de fora (403 em
 # /products/{id}/items desde ~21/11). Sem saída grátis, o garimpo posta os mais vendidos do ML SEM preço:
-# nome, foto e posição no ranking, com "confira o preço no link". Não dá para checar teto de R$ 500 nem
+# nome, foto e posição no ranking, com "consulte o preço no app". Não dá para checar teto de R$ 500 nem
 # comissão. ML_SEM_PRECO=0 volta a exigir preço (o ML some de novo enquanto a API não liberar).
 SEM_PRECO = os.getenv("ML_SEM_PRECO", "1") != "0"
-TXT_SEM_PRECO = "Confira o preço no link"
+TXT_SEM_PRECO = "Consulte o preço no app"   # 12/12/2026 (Fred): antes "Confira o preço no link"
 
 
 def sem_preco(o):

@@ -210,7 +210,7 @@ def _quadro(t, base, foto, oferta, e=None):
             d.line([x - 4, y2 + 77 + dy, x + w + 4, y2 + 77 + dy], fill=_mix(F, e["info"], k), width=5)
             x += w + 30
         if oferta.get("sem_preco"):   # 09/12/2026: Mercado Livre sem preço na API
-            d.text((x, y2 + 30 + dy), "Preço no link", font=_fonte(int(84 * esc), "Black"), fill=_mix(F, e["preco"], k))
+            d.text((x, y2 + 30 + dy), "Preço no app", font=_fonte(int(84 * esc), "Black"), fill=_mix(F, e["preco"], k))
         else:
             d.text((x, y2 + 44 + dy), "R$", font=f_rs, fill=_mix(F, e["rs"], k))
             x += d.textlength("R$", font=f_rs) + 12

@@ -49,7 +49,7 @@ def legenda(oferta):
         if oferta.get("desconto"):
             preco += f"  (-{oferta['desconto']}%)"
     if oferta.get("sem_preco"):   # 09/12/2026: Mercado Livre sem preço na API
-        preco = "💰 <b>Confira o preço do dia no link</b>"
+        preco = "💰 <b>Consulte o preço no app do Mercado Livre</b>"
     nota = (f"{oferta['avaliacao_pct']:.0f}% avaliações positivas" if oferta.get("avaliacao_pct")
             else f"{oferta.get('nota', 0):.1f}".replace(".", ","))
     vendas = f"{oferta.get('vendas', 0):,}".replace(",", ".")

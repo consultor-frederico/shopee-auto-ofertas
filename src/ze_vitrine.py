@@ -232,7 +232,7 @@ def preparar(video, saida):
 
 def legenda(itens, abertura):
     linhas = [abertura, "", f"🛍️ Os {len(itens)} achados do Zé de hoje:"]
-    linhas += [f"{NUM[i]} {achados_curto(it)} — {'preço no link' if it.get('sem_preco') else 'R$ ' + str(it['preco_fmt'])}"
+    linhas += [f"{NUM[i]} {achados_curto(it)} — {'consulte o preço no app' if it.get('sem_preco') else 'R$ ' + str(it['preco_fmt'])}"
                for i, it in enumerate(itens)]
     linhas += ["", "👇 Comenta QUERO + o número (ex.: QUERO 2) que o Zé te manda o link no direct!",
                config.chamada_busca()]
