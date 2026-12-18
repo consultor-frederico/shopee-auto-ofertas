@@ -28,6 +28,10 @@ ACHADOS = 3
 # 04/11/2026 (Fred): o Zé procura em todas as lojas do Garimpo e junta os 3 melhores. A Ana segue só na Shopee.
 LOJAS = [l.strip() for l in __import__("os").getenv(
     "BUSCA_LOJAS", "shopee" if ANA else "shopee,mercadolivre,aliexpress,marcas").split(",") if l.strip()]
+# 18/12/2026 (Fred): Mercado Livre desligado (o programa de afiliados não paga link gerado por robô)
+from . import mercadolivre as _ml
+if not _ml.ativo():
+    LOJAS = [l for l in LOJAS if l != "mercadolivre"]
 MAX_POR_LOJA = 2   # dos 3 achados, no máximo 2 da mesma loja (a pessoa vê opções de lugares diferentes)
 NOME_LOJA = {"shopee": "Shopee", "aliexpress": "AliExpress", "mercadolivre": "Mercado Livre"}
 
@@ -45,6 +49,15 @@ def _onde(lojas=None):
 PEDE_LOJA = (("mercadolivre", r"mercado\s*livre|mercadolivre|\b(?:no|do|pelo|pela|via|em|na|da)\s+(?:ml|meli)\b"),
              ("shopee", r"\bshop+e+\b|\bxopi\b"),
              ("aliexpress", r"\bali\s*express\b|\baliexpres+\b|\baliex\b"))
+
+
+AVISO_SEM_ML = ("Oi! 🤠 No Mercado Livre eu não garimpo mais, mas procurei {onde} pra você 👇")
+
+
+def pediu_ml_desligado(texto):
+    """A pessoa citou o Mercado Livre, mas o ML está desligado (18/12/2026): busca nas outras lojas e avisa."""
+    import re
+    return not _ml.ativo() and bool(re.search(PEDE_LOJA[0][1], _norm(texto)))
 
 
 def loja_pedida(texto):
@@ -1263,11 +1276,14 @@ def rodar_dms(api, minha):
         # 26/11/2026 (Fred/Herica): "procura no mercado livre" → busca só na loja pedida; sem produto na
         # mensagem, é o mesmo pedido de antes nessa loja
         loja = loja_pedida(texto_todo)
-        texto_busca = _sem_loja(texto_todo) if loja else texto_todo
+        sem_ml = not loja and pediu_ml_desligado(texto_todo)   # 18/12/2026: ML desligado → outras lojas + aviso
+        texto_busca = _sem_loja(texto_todo) if (loja or sem_ml) else texto_todo
         lojas = [loja] if loja else (_lojas_recentes(feitos_ids, autor, agora, janela) if anterior_t else None)
+        if lojas:
+            lojas = [l for l in lojas if l in LOJAS] or None
         t = ((termo(texto_busca, anterior_t) if texto_busca else "")
              if (acabou_de_perguntar or config.GROQ_API_KEY) else pedidos._termo(texto_busca))
-        if loja and not t and anterior_t:
+        if (loja or sem_ml) and not t and anterior_t:
             t = anterior_t
         if not t and anterior_t and config.GROQ_API_KEY and (pediu_detalhe or _so_detalhe(texto_todo)):
             # 18/11/2026 (Vanessa: "Robô aspirador mondial" e depois "Preto ou branco. Preço abaixo de 350,00"
@@ -1349,6 +1365,14 @@ def rodar_dms(api, minha):
             continue
         try:
             if ofs:
+                if sem_ml:
+                    try:
+                        a = api._req("POST", f"{ig_id}/messages", json={"recipient": {"id": autor},
+                                     "message": {"text": AVISO_SEM_ML.format(onde=_onde(lojas))}})
+                        if (a or {}).get("message_id"):
+                            enviados_robo.add(a["message_id"])
+                    except Exception as e:
+                        print(f"⚠️  Não mandei o aviso do Mercado Livre: {e}")
                 r = enviar_dm(api, ig_id, None, _com_teto(t, teto), ofs, destinatario=autor, lojas=lojas)
                 reg.update({"status": "entregue", "achados": [o["id"] for o in ofs], **_resumo(ofs)})
                 try:   # 2/11/2026 (Fred): o Zé confere se acertou; a resposta vira detalhe da mesma busca
@@ -1658,6 +1682,8 @@ if __name__ == "__main__":   # teste: python -m src.busca_ze "celular" "fone blu
         if not regs:
             sys.exit(f"::error::Não achei busca de @{cofre.oculto(usuario)} no direct. Nada foi enviado.")
         autor = max(regs, key=lambda v: v["em"])["autor"]
+        if t.lower().startswith("ml:") and not _ml.ativo():
+            raise SystemExit("🛑 Mercado Livre desligado em 18/12/2026: o robô não manda mais link do ML.")
         if t.lower().startswith("ml:"):   # 26/11/2026 (Herica): cartões do catálogo do ML sem preço (API não dá)
             from . import mercadolivre
             cards = []
@@ -1695,7 +1721,7 @@ if __name__ == "__main__":   # teste: python -m src.busca_ze "celular" "fone blu
             lojas = None
         else:
             lojas = [loja_pedida(t)] if loja_pedida(t) else None   # "iphone 17 no mercado livre" (26/11/2026)
-            t, teto = _sem_teto(_sem_loja(t) if lojas else t)
+            t, teto = _sem_teto(_sem_loja(t) if (lojas or pediu_ml_desligado(t)) else t)
             ofs = achados(t, lojas=lojas, preco_max=teto)
         if not ofs:
             sys.exit(f"::error::Nada bom para '{t}'. Nada foi enviado.")
@@ -1743,8 +1769,11 @@ if __name__ == "__main__":   # teste: python -m src.busca_ze "celular" "fone blu
         ant = (termo(ant.strip()) or ant.strip()) if ant else ""
         loja = loja_pedida(t)   # "iphone 17 > procura no mercado livre" (26/11/2026)
         lojas = [loja] if loja else None
-        busca, teto = _sem_teto(_sem_loja(t) if loja else t)
-        if loja and ant and not (termo(busca, ant) if busca else ""):
+        sem_ml = not loja and pediu_ml_desligado(t)
+        if sem_ml:
+            print(f"🛑 Pediu Mercado Livre (desligado): o Zé avisa e busca nas outras lojas → {AVISO_SEM_ML.format(onde=_onde())}")
+        busca, teto = _sem_teto(_sem_loja(t) if (loja or sem_ml) else t)
+        if (loja or sem_ml) and ant and not (termo(busca, ant) if busca else ""):
             busca = ant
         if " ou " not in busca:   # igual ao direct: detalhe sem produto ("preciso em 220 v") continua a busca anterior
             novo = termo(busca, ant)

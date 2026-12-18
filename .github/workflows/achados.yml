@@ -18,7 +18,7 @@ on:
       loja:
         description: 'Carrossel de uma loja só (geral = misturado)'
         type: choice
-        options: [geral, shopee, mercadolivre, aliexpress]
+        options: [geral, shopee, aliexpress]
         default: geral
       capa:
         description: 'Abertura do carrossel do Garimpo (auto = manhã vídeo do Zé, tarde capa de produto)'

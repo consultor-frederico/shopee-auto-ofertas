@@ -1,6 +1,6 @@
 """📸 Busca do Zé por FOTO — o seguidor manda no direct a foto de um produto (tirada por ele, print, foto de
 outra loja) e o Zé reconhece o que é e devolve os 3 achados parecidos, igual à Busca do Zé por texto
-(Shopee, Mercado Livre, AliExpress e lojas oficiais da Awin; no máximo 2 por loja; mesmos filtros).
+(Shopee, AliExpress e lojas oficiais da Awin; Mercado Livre desligado em 18/12/2026; no máximo 2 por loja; mesmos filtros).
 
 Pedido do Fred em 12/11/2026. Ligado no direct pelo src/busca_ze.rodar_dms (mensagem com imagem),
 só no Garimpo, com BUSCA_FOTO_ATIVO=1 (variável do workflow 3).
@@ -25,7 +25,7 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
                     "Chrome/124.0 Safari/537.36"}
 ATIVO = os.getenv("BUSCA_FOTO_ATIVO", "0") == "1"
 
-PROMPT = """Uma pessoa mandou esta foto no direct de uma página de achadinhos (Shopee, Mercado Livre, AliExpress)
+PROMPT = """Uma pessoa mandou esta foto no direct de uma página de achadinhos (Shopee, AliExpress, lojas oficiais)
 porque quer comprar esse produto ou um parecido.{texto}
 Descubra qual é o produto principal da foto (o que está em destaque; se for print de loja, o produto anunciado).
 Responda só com JSON:
@@ -47,8 +47,8 @@ DM_INTRO = ("Oi! 🤠 Aqui é o Zé Garimpo. Recebi sua foto! Pelo que eu vi, é
 DM_NAO_RECONHECI = ("Oi! 🤠 Aqui é o Zé Garimpo. Recebi sua foto, mas não consegui reconhecer o produto 😅 "
                     "Me manda uma foto mais de pertinho dele, ou escreve o nome (ex.: \"air fryer\", "
                     "\"tênis de corrida\"), que eu garimpo parecidos pra você! ⛏️")
-DM_NADA = ("Oi! 🤠 Aqui é o Zé Garimpo. Vi na sua foto {o}, garimpei parecidos na Shopee, no Mercado Livre e no "
-           "AliExpress, mas não achei de vendedor confiável 😅 Eu só mando produto bem avaliado e com muitas "
+DM_NADA = ("Oi! 🤠 Aqui é o Zé Garimpo. Vi na sua foto {o}, garimpei parecidos na Shopee, no AliExpress e "
+           "nas lojas oficiais, mas não achei de vendedor confiável 😅 Eu só mando produto bem avaliado e com muitas "
            "vendas, pra você não cair em furada.\n\n"
            # 20/11/2026 (Fred): oferece outros vendedores, sem garantia (a resposta SIM é tratada em busca_ze)
            "Se quiser, eu te mostro outros vendedores. Como eles não passam na avaliação que eu faço "

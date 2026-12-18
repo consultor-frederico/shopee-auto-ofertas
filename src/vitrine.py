@@ -13,7 +13,7 @@ Teste: python -m src.vitrine
 import json
 from datetime import timedelta
 
-from . import config, vendas
+from . import config, mercadolivre, vendas
 from .garimpar import FMT, agora, carregar_fila
 
 ARQ = config.RAIZ / "data" / "vitrine.json"
@@ -30,7 +30,8 @@ def escolher(fila):
     corte = (agora() - timedelta(days=DIAS)).strftime(FMT)
     postados = [o for o in fila["ofertas"].values()
                 if o.get("status") == "postado" and str(o.get("postado_em") or "") >= corte
-                and o.get("link_afiliado") and o.get("imagem") and o.get("titulo")]
+                and o.get("link_afiliado") and o.get("imagem") and o.get("titulo")
+                and not mercadolivre.fora(o)]   # 18/12/2026: ML desligado, link do ML sai da página
     return sorted(postados, key=lambda o: (o["postado_em"], o.get("postado_ts", 0)), reverse=True)[:MAX_ITENS]
 
 
@@ -40,7 +41,8 @@ def _numerados(fila, antigos):
     corte = (agora() - timedelta(days=DIAS_BUSCA)).strftime(FMT)
     lista = sorted((o for o in fila["ofertas"].values()
                     if o.get("num") and o.get("status") == "postado" and str(o.get("postado_em") or "") >= corte
-                    and o.get("link_afiliado") and o.get("imagem")), key=lambda o: -int(o["num"]))[:MAX_BUSCA]
+                    and o.get("link_afiliado") and o.get("imagem") and not mercadolivre.fora(o)),
+                   key=lambda o: -int(o["num"]))[:MAX_BUSCA]
     return [{"num": o["num"], "titulo": o.get("titulo") or o.get("nome", ""), "preco": o.get("preco_fmt"),
              "imagem": o["imagem"], "plataforma": o.get("plataforma") or "shopee",
              "link": antigos.get(str(o["num"])) or vendas.do_canal(o, "bio")} for o in lista]

@@ -43,7 +43,7 @@ def fase(hoje=None):
 
 TEXTOS = {
     "normal": [
-        "Conhece o Garimpo VIP? 🤠 O Zé garimpa achadinhos que valem a pena na Shopee, no Mercado Livre e em lojas "
+        "Conhece o Garimpo VIP? 🤠 O Zé garimpa achadinhos que valem a pena na Shopee, no AliExpress e em lojas "
         "oficiais: só entra o que tem nota alta e muita gente comprando.\n\n"
         "E o melhor: você comenta o que tá procurando e ele te manda as melhores opções no direct.\n\n"
         f"👉 {INSTAGRAM}",
@@ -382,7 +382,7 @@ def relatorio(agora_=None):
         _, sete = vendas.resumo(7, agora_)
         _, mes = vendas.resumo(agora_.day, agora_)
         vend = (f"• Vendas Shopee 7 dias: {sete['pedidos']} pedido(s), {vendas._brl(sete['comissao'])}\n"
-                f"• Vendas Shopee no mês: {mes['pedidos']} | meta 10 em novembro (somar Mercado Livre e Awin à mão)")
+                f"• Vendas Shopee no mês: {mes['pedidos']} | meta 10 em novembro (somar Awin à mão)")
     except Exception as e:
         vend = f"• Vendas: não consegui ler o relatório da Shopee ({str(e)[:80]})"
     texto = "\n".join([

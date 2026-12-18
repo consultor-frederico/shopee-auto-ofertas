@@ -50,6 +50,12 @@ NOMES_LOJA = {"shopee": "Shopee", "mercadolivre": "Mercado Livre", "aliexpress":
 def loja_do_carrossel():
     """ACHADOS_LOJA = shopee | mercadolivre | aliexpress → carrossel só daquela loja; vazio/geral = misturado."""
     loja = (os.getenv("ACHADOS_LOJA") or "").strip().lower()
+    if loja == "mercadolivre":
+        from . import mercadolivre
+        if not mercadolivre.ativo():   # 18/12/2026: ML desligado → o carrossel sai misturado (outras lojas)
+            print("🛑 Mercado Livre desligado: carrossel de hoje sai com as outras lojas.")
+            os.environ["ACHADOS_LOJA"] = ""
+            return ""
     return loja if loja in NOMES_LOJA else ""
 
 

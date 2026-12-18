@@ -97,6 +97,10 @@ def do_canal(o, canal):
     """Link de afiliado da oferta marcado com o canal. Fora da Shopee (Awin, AliExpress) ou se
     algo falhar, devolve o link de afiliado normal."""
     base = (o or {}).get("link_afiliado") or ""
+    if (o or {}).get("plataforma") == "mercadolivre" and "matt_" in base:
+        from . import mercadolivre
+        if not mercadolivre.ativo():   # 18/12/2026: ML desligado → endereço do produto sem etiqueta de afiliado
+            return base.split("?")[0]
     if not LIGADO or not base or (o.get("plataforma") or "shopee") != "shopee":
         return base
     url = _url_produto(o)

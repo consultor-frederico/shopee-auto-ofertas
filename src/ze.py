@@ -55,7 +55,7 @@ VOLUME_MUSICA = float(os.getenv("VOLUME_MUSICA", "0.35" if ANA else "0.6"))
 PEDIDO = config.chamada_busca() + " (ex.: \"fone bluetooth\", \"air fryer\") 👇"   # chamada única (05/11/2026)
 LEGENDAS = [
     "🤠 Você sabe quantos achados o Zé descartou hoje pra te mostrar só os que valem? "
-    "Ele peneira a Shopee, o Mercado Livre e o AliExpress todo dia. Segue o Zé pra ver o que sobrou de ouro! ⛏️💎",
+    "Ele peneira a Shopee, o AliExpress e as lojas oficiais todo dia. Segue o Zé pra ver o que sobrou de ouro! ⛏️💎",
     "💰 Achadinho bom é achadinho garimpado! O Zé confere preço, nota e vendas antes de mostrar "
     "qualquer coisa. Segue a página pra não perder nenhum. ✨",
     "⛏️ Mais um dia de garimpo! O Zé cava, você escolhe. Segue o @garimpovip4 pra receber os achados "

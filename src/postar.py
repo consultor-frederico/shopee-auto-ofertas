@@ -64,6 +64,10 @@ def candidatos_ordenados(fila):
     # 🏪 carrossel de uma loja só (ACHADOS_LOJA, 08/11/2026): só a loja da vez, sem a cota diária do carrossel geral
     loja = (os.getenv("ACHADOS_LOJA") or "").strip().lower()
     loja = loja if loja in ("shopee", "mercadolivre", "aliexpress") else ""
+    from . import mercadolivre
+    if loja == "mercadolivre" and not mercadolivre.ativo():
+        loja = ""   # 18/12/2026: ML desligado
+    resto = [o for o in resto if not mercadolivre.fora(o)]
     if loja:
         resto = [o for o in resto if (o.get("plataforma") or "shopee") == loja]
     # mesmo tipo de produto no Instagram nos últimos DIAS_FAMILIA_INSTAGRAM dias: fora (repetição é inaceitável)
@@ -78,7 +82,6 @@ def candidatos_ordenados(fila):
         resto = [o for o in resto if not (marcas.eh_marca(o) and (o.get("preco") or 0) > config.MARCA_CARA_RS)]
     if not loja and not aliexpress.vagas_hoje(fila, "postado_em", config.ALIEXPRESS_POR_DIA_INSTAGRAM, agora().strftime("%Y-%m-%d")):
         resto = [o for o in resto if o.get("plataforma") != "aliexpress"]   # 🌎 internacional: no máximo 2 por dia
-    from . import mercadolivre
     if not loja and not mercadolivre.vagas_hoje(fila, "postado_em", config.MERCADOLIVRE_POR_DIA_INSTAGRAM, agora().strftime("%Y-%m-%d")):
         resto = [o for o in resto if o.get("plataforma") != "mercadolivre"]
     # 🏷️ conhecidos (src/camadas.py) vão para o fim: só completam o carrossel, atrás dos especiais
@@ -353,7 +356,7 @@ def com_aviso(leg, oferta):
 
 LEMBRETES_BUSCA = [
     "🔎 Não era isso que você procurava? Comenta no post fixado que o Zé garimpa pra você!",
-    "🔎 Procurando outra coisa? Manda no direct que o Zé procura na Shopee, no Mercado Livre, na AliExpress e nas lojas oficiais e te traz os 3 melhores!",
+    "🔎 Procurando outra coisa? Manda no direct que o Zé procura na Shopee, na AliExpress e nas lojas oficiais e te traz os 3 melhores!",
     "🔎 Procurando outra coisa? Fala pro Zé no post fixado do perfil (ou aqui no direct) que ele acha!",
     "🔎 Quer algo diferente? Manda no direct o que você procura que o Zé te traz os melhores achados!",
 ]

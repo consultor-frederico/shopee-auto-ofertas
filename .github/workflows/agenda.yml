@@ -39,12 +39,14 @@ jobs:
           # + Kit de Natal 3x/semana às 20:00 (ter, qui, dom) = 10 posts. Reels do Zé segue todo dia 13:30.
           #   seg Mercado Livre ("Esse ou esse?") · ter Shopee · qua Kit do Zé · qui Mercado Livre ("Adivinha o preço")
           #   sex AliExpress · sáb Kit do Zé · dom geral (todas as lojas)
+          # 18/12/2026 (Fred): Mercado Livre desligado (programa de afiliados não paga link gerado por robô):
+          #   seg Shopee ("Esse ou esse?") · ter Shopee · qua Kit · qui geral ("Adivinha o preço") · sex AliExpress · sáb Kit · dom geral
           # Antes: 07:45 geral, 12:45 AliExpress, 16:30 Shopee, 18:45 ML (qua/sáb Kit e ML 21:30) e Natal todo dia 20:00.
           LOJA=""
           if [ "$HQ" = "18:45" ]; then
             case "$DOW" in
-              1|4) LOJA="mercadolivre" ;;
-              2) LOJA="shopee" ;;
+              1|2) LOJA="shopee" ;;
+              4) WFS="$WFS achados.yml" ;;   # 18/12/2026: ML desligado; quinta vira carrossel geral (todas as lojas)
               3|6) WFS="$WFS kits.yml" ;;
               5) LOJA="aliexpress" ;;
               7) WFS="$WFS achados.yml" ;;

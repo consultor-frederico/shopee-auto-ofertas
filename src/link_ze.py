@@ -53,8 +53,11 @@ INTRO = ("Oi! 🤠 Prontinho! Esse é o mesmo produto, na mesma loja, agora pelo
 INTRO_VARIOS = INTRO.replace("Esse é o mesmo produto", "Esses são os mesmos produtos")
 SO_LINK = ("Oi! 🤠 Prontinho! Aqui está o mesmo produto {loja} pelo link do Garimpo VIP 👇\n\n{link}\n\n"
            "(link de afiliado: você paga o mesmo e ajuda o Garimpo a continuar garimpando ⛏️)")
-LOJA_FORA = ("Oi! 🤠 Aqui é o Zé Garimpo. Na {loja} eu ainda não tenho link 😅 Eu garimpo na Shopee, no Mercado "
-             "Livre e na AliExpress. Se quiser, me manda o nome do produto que eu procuro pra você ⛏️")
+LOJA_FORA = ("Oi! 🤠 Aqui é o Zé Garimpo. Na {loja} eu ainda não tenho link 😅 Eu garimpo na Shopee, na "
+             "AliExpress e nas lojas oficiais. Se quiser, me manda o nome do produto que eu procuro pra você ⛏️")
+# 18/12/2026 (Fred): Mercado Livre desligado — o programa de afiliados não paga link gerado por robô
+ML_FORA = ("Oi! 🤠 Aqui é o Zé Garimpo. No Mercado Livre eu não tenho mais link 😅 Eu garimpo na Shopee, na "
+           "AliExpress e nas lojas oficiais. Se quiser, me manda o nome do produto que eu procuro pra você ⛏️")
 NAO_ABRIU = ("Oi! 🤠 Aqui é o Zé Garimpo. Não consegui abrir esse link {loja} 😕 Me manda o nome do produto "
              "que eu procuro lá pra você ⛏️")
 NOME_LOJA = {"shopee": "da Shopee", "mercadolivre": "do Mercado Livre", "aliexpress": "da AliExpress"}
@@ -311,6 +314,10 @@ def converter(url):
     if fora:
         return {"loja": fora, "fora": True}
     loja = loja_do_link(url)
+    if loja == "mercadolivre":
+        from . import mercadolivre
+        if not mercadolivre.ativo():
+            return {"loja": "Mercado Livre", "fora": True, "ml": True}
     try:
         r = FONTES.get(loja, _awin)(url)
     except Exception as e:
@@ -361,7 +368,8 @@ def responder(api, ig_id, autor, texto):
             ids.append(enviar({"text": SO_LINK.format(loja=NOME_LOJA.get(r["loja"], "da loja"), link=r["link"])}))
         status = "link_trocado"
     elif any(r.get("fora") for r in rs):
-        ids.append(enviar({"text": LOJA_FORA.format(loja=next(r["loja"] for r in rs if r.get("fora")))}))
+        f = next(r for r in rs if r.get("fora"))
+        ids.append(enviar({"text": ML_FORA if f.get("ml") else LOJA_FORA.format(loja=f["loja"])}))
         status = "loja_fora"
     else:
         ids.append(enviar({"text": NAO_ABRIU.format(loja=NOME_LOJA.get(rs[0]["loja"], "") if rs else "")
@@ -386,6 +394,6 @@ if __name__ == "__main__":   # teste: python -m src.link_ze URL [URL...] → mos
             elif r.get("link"):
                 print(f"::notice::{r['loja']}: só link → {r['link']}")
             elif r.get("fora"):
-                print(f"::notice::{r['loja']}: loja fora → {LOJA_FORA.format(loja=r['loja'])}")
+                print(f"::notice::{r['loja']}: loja fora → {ML_FORA if r.get('ml') else LOJA_FORA.format(loja=r['loja'])}")
             else:
                 print(f"::warning::{r['loja']}: não consegui converter → {NAO_ABRIU.format(loja=NOME_LOJA.get(r['loja'], ''))}")

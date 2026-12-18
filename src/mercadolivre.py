@@ -37,6 +37,18 @@ def _env(nome):
     return os.getenv(nome, "").strip()
 
 
+# 18/12/2026 (Fred: "tira o Mercado Livre, para de gerar link para eles, foca só nas outras lojas"): o programa de
+# afiliados do ML avisou por e-mail que só vale link criado no app/site oficial e que link distribuído por software,
+# API não oficial ou método automático não é pago. O robô inteiro para de usar o ML (garimpo, Telegram, carrossel,
+# Busca do Zé, link do Zé no direct, site). Para religar um dia (só se o ML liberar): variável ML_RELIGAR = 1.
+DESLIGADO = os.getenv("ML_RELIGAR", "0") != "1"
+
+
+def ativo():
+    """Pode usar o Mercado Livre? False desde 18/12/2026 (regra nova do programa de afiliados)."""
+    return not DESLIGADO
+
+
 def ligado():
     return all(_env(n) for n in ("ML_CLIENT_ID", "ML_CLIENT_SECRET"))
 
@@ -318,7 +330,7 @@ POR_GARIMPO = int(os.getenv("ML_POR_GARIMPO", "8"))
 
 
 def configurado():
-    return ligado() and os.getenv("ML_ATIVO", "1") != "0"
+    return ativo() and ligado() and os.getenv("ML_ATIVO", "1") != "0"
 
 
 def _categorias_da_vez():
@@ -354,6 +366,24 @@ def _categoria_da_palavra(palavra):
         raiz = (c.json().get("path_from_root") or [{}])[0].get("id")
         pct = CATEGORIAS.get(raiz, (None, None, 10.0))[2]
     return d["category_id"], d.get("category_name") or palavra, pct
+
+
+def retirar_da_fila(fila):
+    """ML desligado: as ofertas do ML que ainda esperam vez saem da fila (viram 'vencido'). Devolve quantas."""
+    if ativo():
+        return 0
+    n = 0
+    for o in fila.get("ofertas", {}).values():
+        if o.get("plataforma") == "mercadolivre" and o.get("status") == "pendente":
+            o["status"] = "vencido"
+            o["motivo"] = "Mercado Livre desligado em 18/12/2026 (regra do programa de afiliados)"
+            n += 1
+    return n
+
+
+def fora(o):
+    """True se a oferta é do ML e o ML está desligado (não pode sair em canal nenhum)."""
+    return not ativo() and (o.get("plataforma") == "mercadolivre")
 
 
 def candidatos(fila, ja_usado, julgar=None, palavras=None):
@@ -438,6 +468,8 @@ def candidatos(fila, ja_usado, julgar=None, palavras=None):
 
 def vagas_hoje(fila, campo, maximo, hoje):
     """Quantas ofertas do ML ainda cabem no dia no canal do `campo` ("postado_em" IG, "telegram_em" Telegram)."""
+    if not ativo():
+        return 0
     ja = sum(1 for o in fila["ofertas"].values()
              if o.get("plataforma") == "mercadolivre" and str(o.get(campo) or "").startswith(hoje))
     return max(0, maximo - ja)

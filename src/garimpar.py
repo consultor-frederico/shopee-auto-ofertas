@@ -19,7 +19,12 @@ def agora():
 
 def carregar_fila():
     if config.ARQ_FILA.exists():
-        return json.loads(config.ARQ_FILA.read_text(encoding="utf-8"))
+        fila = json.loads(config.ARQ_FILA.read_text(encoding="utf-8"))
+        # 18/12/2026: Mercado Livre desligado (regra do programa de afiliados) → as do ML que esperavam vez saem
+        n = mercadolivre.retirar_da_fila(fila)
+        if n:
+            print(f"🛑 Mercado Livre desligado: {n} oferta(s) do ML saíram da fila.")
+        return fila
     return {"ofertas": {}}
 
 

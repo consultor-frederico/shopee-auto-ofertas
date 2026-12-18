@@ -166,7 +166,7 @@ Diga para quem é a mensagem e o que ela deve dizer. Responda só com JSON:
  "instrucao": "o que a mensagem deve dizer, com todos os detalhes que ele deu"}}"""
 
 PROMPT_ZE = """Você é o Zé Garimpo, que responde o direct do Instagram {arroba}, uma página de achadinhos
-(indica produtos da Shopee, Mercado Livre, AliExpress e lojas oficiais com link de afiliado; a pessoa paga o mesmo preço).
+(indica produtos da Shopee, AliExpress e lojas oficiais com link de afiliado; a pessoa paga o mesmo preço).
 O dono da página pediu para você mandar esta mensagem para @{usuario}:
 "{instrucao}"
 
