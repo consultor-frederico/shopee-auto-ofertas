@@ -59,10 +59,10 @@
   "coleira peitoral": {
    "cat": "pet",
    "origem": "fixa",
-   "usos": 19,
+   "usos": 20,
    "achados": 1,
    "criado": "2026-10-09",
-   "ultimo_uso": "2026-12-18"
+   "ultimo_uso": "2026-12-19"
   },
   "luz ambiente carro": {
    "cat": "automotivo",
@@ -123,10 +123,10 @@
   "luminária led": {
    "cat": "lar",
    "origem": "fixa",
-   "usos": 54,
-   "achados": 160,
+   "usos": 55,
+   "achados": 164,
    "criado": "2026-10-13",
-   "ultimo_uso": "2026-12-18"
+   "ultimo_uso": "2026-12-19"
   },
   "luminaria decorativa": {
    "cat": "lar",
@@ -275,8 +275,8 @@
   "luminária infantil": {
    "cat": "brinquedos",
    "origem": "linha",
-   "usos": 9,
-   "achados": 4,
+   "usos": 10,
+   "achados": 5,
    "criado": "2026-11-06",
    "ultimo_uso": "2026-12-19"
   },
@@ -344,14 +344,6 @@
    "criado": "2026-11-08",
    "ultimo_uso": "2026-12-14"
   },
-  "prateleira adesiva": {
-   "cat": "lar",
-   "origem": "linha",
-   "usos": 12,
-   "achados": 0,
-   "criado": "2026-11-08",
-   "ultimo_uso": "2026-12-07"
-  },
   "organizador guarda roupa": {
    "cat": "lar",
    "origem": "linha",
@@ -359,14 +351,6 @@
    "achados": 0,
    "criado": "2026-11-09",
    "ultimo_uso": "2026-12-14"
-  },
-  "organizador multifuncional": {
-   "cat": "lar",
-   "origem": "linha",
-   "usos": 9,
-   "achados": 0,
-   "criado": "2026-11-09",
-   "ultimo_uso": "2026-12-07"
   },
   "cabideiro de chão": {
    "cat": "lar",
@@ -483,18 +467,10 @@
   "carro rc": {
    "cat": "brinquedos",
    "origem": "viral",
-   "usos": 26,
-   "achados": 45,
+   "usos": 27,
+   "achados": 49,
    "criado": "2026-11-15",
-   "ultimo_uso": "2026-12-17"
-  },
-  "veículo elétrico": {
-   "cat": "automotivo",
-   "origem": "viral",
-   "usos": 16,
-   "achados": 15,
-   "criado": "2026-11-15",
-   "ultimo_uso": "2026-12-07"
+   "ultimo_uso": "2026-12-19"
   },
   "mini projetor portátil": {
    "cat": "eletronicos",
@@ -619,18 +595,18 @@
   "arranhador gato": {
    "cat": "pet",
    "origem": "linha",
-   "usos": 6,
-   "achados": 0,
+   "usos": 7,
+   "achados": 1,
    "criado": "2026-11-27",
    "ultimo_uso": "2026-12-19"
   },
   "projetor estrelas": {
    "cat": "brinquedos",
    "origem": "linha",
-   "usos": 15,
-   "achados": 37,
+   "usos": 16,
+   "achados": 40,
    "criado": "2026-11-28",
-   "ultimo_uso": "2026-12-18"
+   "ultimo_uso": "2026-12-19"
   },
   "cubo mágico magnético": {
    "cat": "brinquedos",
@@ -731,10 +707,10 @@
   "blocos de montar": {
    "cat": "brinquedos",
    "origem": "linha",
-   "usos": 3,
-   "achados": 1,
+   "usos": 4,
+   "achados": 4,
    "criado": "2026-12-05",
-   "ultimo_uso": "2026-12-12"
+   "ultimo_uso": "2026-12-19"
   },
   "tapete de atividades bebê": {
    "cat": "brinquedos",
@@ -775,102 +751,6 @@
    "achados": 21,
    "criado": "2026-12-06",
    "ultimo_uso": "2026-12-19"
-  },
-  "mini pula pula infantil": {
-   "cat": "brinquedos",
-   "origem": "viral",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-12-06",
-   "ultimo_uso": "2026-12-06"
-  },
-  "pelúcia batimento": {
-   "cat": "pet",
-   "origem": "viral",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-12-06",
-   "ultimo_uso": "2026-12-06"
-  },
-  "cafe decorativo": {
-   "cat": "lar",
-   "origem": "viral",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-12-06",
-   "ultimo_uso": "2026-12-06"
-  },
-  "climatizador de ar": {
-   "cat": "eletronicos",
-   "origem": "viral",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-12-06",
-   "ultimo_uso": "2026-12-06"
-  },
-  "dispensador papel higiénico automático": {
-   "cat": "lar",
-   "origem": "ia",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-12-06",
-   "ultimo_uso": "2026-12-06"
-  },
-  "brinquedo interativo laser": {
-   "cat": "pet",
-   "origem": "ia",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-12-06",
-   "ultimo_uso": "2026-12-06"
-  },
-  "máscara sono aromática": {
-   "cat": "autocuidado",
-   "origem": "ia",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-12-06",
-   "ultimo_uso": "2026-12-06"
-  },
-  "luz led interior rgb": {
-   "cat": "automotivo",
-   "origem": "ia",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-12-06",
-   "ultimo_uso": "2026-12-06"
-  },
-  "capa protetora secador": {
-   "cat": "cabelo",
-   "origem": "ia",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-12-06",
-   "ultimo_uso": "2026-12-06"
-  },
-  "prateleira adesiva modular": {
-   "cat": "casa_fofa",
-   "origem": "ia",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-12-06",
-   "ultimo_uso": "2026-12-06"
-  },
-  "tênis caderno": {
-   "cat": "moda",
-   "origem": "viral",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-12-07",
-   "ultimo_uso": "2026-12-07"
-  },
-  "copo termico cerveja": {
-   "cat": "lar",
-   "origem": "viral",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-12-07",
-   "ultimo_uso": "2026-12-07"
   },
   "tinta efeito decorativo": {
    "cat": "lar",
@@ -963,10 +843,10 @@
   "mini impressora termica": {
    "cat": "eletronicos",
    "origem": "viral",
-   "usos": 10,
+   "usos": 11,
    "achados": 19,
    "criado": "2026-12-07",
-   "ultimo_uso": "2026-12-16"
+   "ultimo_uso": "2026-12-19"
   },
   "banheira pet portatil": {
    "cat": "pet",
@@ -4499,10 +4379,10 @@
   "caminha pet": {
    "cat": "pet",
    "origem": "linha",
-   "usos": 1,
+   "usos": 2,
    "achados": 0,
    "criado": "2026-12-18",
-   "ultimo_uso": "2026-12-18"
+   "ultimo_uso": "2026-12-19"
   },
   "tesoura multiplas laminas": {
    "cat": "lar",
@@ -4799,6 +4679,126 @@
    "achados": 0,
    "criado": "2026-12-19",
    "ultimo_uso": "2026-12-19"
+  },
+  "brinquedo interativo gato": {
+   "cat": "pet",
+   "origem": "linha",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-19",
+   "ultimo_uso": "2026-12-19"
+  },
+  "mordedor bebê": {
+   "cat": "brinquedos",
+   "origem": "linha",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-19",
+   "ultimo_uso": "2026-12-19"
+  },
+  "banco organizador sapatos": {
+   "cat": "lar",
+   "origem": "viral",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-19",
+   "ultimo_uso": "2026-12-19"
+  },
+  "porta talheres gaveta": {
+   "cat": "lar",
+   "origem": "viral",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-19",
+   "ultimo_uso": "2026-12-19"
+  },
+  "escova alisadora recarregável": {
+   "cat": "cabelo",
+   "origem": "viral",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-19",
+   "ultimo_uso": "2026-12-19"
+  },
+  "gel reparador orelha": {
+   "cat": "beleza",
+   "origem": "viral",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-19",
+   "ultimo_uso": "2026-12-19"
+  },
+  "lampada led farol": {
+   "cat": "automotivo",
+   "origem": "viral",
+   "usos": 1,
+   "achados": 1,
+   "criado": "2026-12-19",
+   "ultimo_uso": "2026-12-19"
+  },
+  "estatueta gato dedo": {
+   "cat": "casa_fofa",
+   "origem": "viral",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-19",
+   "ultimo_uso": "2026-12-19"
+  },
+  "puzzle magnético 3d": {
+   "cat": "brinquedos",
+   "origem": "ia",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-19",
+   "ultimo_uso": "2026-12-19"
+  },
+  "porta cartão rfid discreto": {
+   "cat": "masculino",
+   "origem": "ia",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-19",
+   "ultimo_uso": "2026-12-19"
+  },
+  "dispensador de papel higienico": {
+   "cat": "lar",
+   "origem": "ia",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-19",
+   "ultimo_uso": "2026-12-19"
+  },
+  "copo térmico silicone": {
+   "cat": "casa_fofa",
+   "origem": "ia",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-19",
+   "ultimo_uso": "2026-12-19"
+  },
+  "brinquedo dispensador de petisco": {
+   "cat": "pet",
+   "origem": "ia",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-19",
+   "ultimo_uso": "2026-12-19"
+  },
+  "cinto cinto iluminado": {
+   "cat": "moda",
+   "origem": "ia",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-19",
+   "ultimo_uso": "2026-12-19"
+  },
+  "almofada térmica cervical": {
+   "cat": "autocuidado",
+   "origem": "ia",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-19",
+   "ultimo_uso": "2026-12-19"
   }
  },
  "categorias": {
@@ -4806,9 +4806,9 @@
    "nivel": 0,
    "votos": {
     "masculino": 30063,
-    "lar": 7089,
-    "brinquedos": 1471,
-    "automotivo": 4491,
+    "lar": 7090,
+    "brinquedos": 1472,
+    "automotivo": 4535,
     "eletronicos": 13439,
     "pet": 1368,
     "autocuidado": 336,
@@ -4822,9 +4822,9 @@
    "nivel": 1,
    "votos": {
     "masculino": 25244,
-    "lar": 5563,
-    "brinquedos": 1302,
-    "automotivo": 3854,
+    "lar": 5564,
+    "brinquedos": 1303,
+    "automotivo": 3897,
     "eletronicos": 11117,
     "pet": 1325,
     "casa_fofa": 347,
@@ -4838,9 +4838,9 @@
    "nivel": 2,
    "votos": {
     "masculino": 22135,
-    "lar": 4791,
+    "lar": 4792,
     "brinquedos": 189,
-    "automotivo": 882,
+    "automotivo": 916,
     "eletronicos": 7636,
     "pet": 1147,
     "moda": 444,
@@ -4857,14 +4857,14 @@
    "nivel": 0,
    "votos": {
     "masculino": 73041,
-    "lar": 489279,
+    "lar": 490373,
     "automotivo": 20834,
-    "pet": 14512,
+    "pet": 14515,
     "eletronicos": 76417,
-    "brinquedos": 30208,
+    "brinquedos": 30950,
     "beleza": 17080,
-    "casa_fofa": 83172,
-    "autocuidado": 15629,
+    "casa_fofa": 83577,
+    "autocuidado": 15647,
     "moda": 7330,
     "cabelo": 3713
    }
@@ -4875,7 +4875,7 @@
     "masculino": 59929,
     "automotivo": 6829,
     "eletronicos": 6677,
-    "lar": 13487,
+    "lar": 13489,
     "pet": 248,
     "brinquedos": 878,
     "moda": 340,
@@ -4907,12 +4907,12 @@
   "100644": {
    "nivel": 0,
    "votos": {
-    "eletronicos": 89187,
+    "eletronicos": 89298,
     "lar": 1286,
     "automotivo": 774,
     "masculino": 364,
     "pet": 759,
-    "brinquedos": 1006,
+    "brinquedos": 1009,
     "casa_fofa": 495,
     "autocuidado": 40,
     "moda": 24,
@@ -4945,11 +4945,11 @@
   "100631": {
    "nivel": 0,
    "votos": {
-    "pet": 205165,
+    "pet": 207127,
     "masculino": 1119,
     "automotivo": 1927,
-    "brinquedos": 1401,
-    "lar": 6509,
+    "brinquedos": 1402,
+    "lar": 6510,
     "eletronicos": 767,
     "cabelo": 284,
     "moda": 291,
@@ -4961,12 +4961,12 @@
   "100668": {
    "nivel": 1,
    "votos": {
-    "pet": 161162,
+    "pet": 163089,
     "automotivo": 1921,
     "masculino": 86,
-    "brinquedos": 1377,
+    "brinquedos": 1378,
     "eletronicos": 687,
-    "lar": 1152,
+    "lar": 1153,
     "cabelo": 53,
     "moda": 162,
     "casa_fofa": 303,
@@ -4977,7 +4977,7 @@
   "100920": {
    "nivel": 2,
    "votos": {
-    "pet": 31955,
+    "pet": 32843,
     "lar": 302,
     "automotivo": 178,
     "brinquedos": 100,
@@ -4994,13 +4994,13 @@
   "100632": {
    "nivel": 0,
    "votos": {
-    "brinquedos": 202523,
+    "brinquedos": 203221,
     "masculino": 2819,
-    "lar": 7884,
-    "pet": 4395,
-    "eletronicos": 5927,
+    "lar": 7886,
+    "pet": 4400,
+    "eletronicos": 5928,
     "automotivo": 8925,
-    "casa_fofa": 2490,
+    "casa_fofa": 2577,
     "beleza": 858,
     "autocuidado": 1587,
     "moda": 552,
@@ -5010,11 +5010,11 @@
   "100684": {
    "nivel": 1,
    "votos": {
-    "brinquedos": 187589,
+    "brinquedos": 188242,
     "lar": 4501,
     "eletronicos": 4854,
     "masculino": 2061,
-    "pet": 3225,
+    "pet": 3229,
     "automotivo": 4030,
     "beleza": 354,
     "moda": 123,
@@ -5026,7 +5026,7 @@
   "101007": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 29539,
+    "brinquedos": 29774,
     "pet": 27,
     "eletronicos": 52,
     "lar": 63,
@@ -5036,19 +5036,19 @@
     "beleza": 1,
     "cabelo": 1
    },
-   "achados": 39,
-   "usos": 56,
-   "ultimo_uso": "2026-12-18"
+   "achados": 40,
+   "usos": 57,
+   "ultimo_uso": "2026-12-19"
   },
   "100638": {
    "nivel": 0,
    "votos": {
-    "brinquedos": 5718,
-    "pet": 800,
-    "lar": 2104,
+    "brinquedos": 5719,
+    "pet": 811,
+    "lar": 2106,
     "automotivo": 1779,
     "masculino": 846,
-    "eletronicos": 43960,
+    "eletronicos": 44156,
     "beleza": 277,
     "moda": 528,
     "autocuidado": 105,
@@ -5063,7 +5063,7 @@
     "pet": 218,
     "lar": 402,
     "masculino": 56,
-    "eletronicos": 32028,
+    "eletronicos": 32201,
     "automotivo": 368,
     "autocuidado": 32,
     "cabelo": 18,
@@ -5090,14 +5090,14 @@
   "100639": {
    "nivel": 0,
    "votos": {
-    "brinquedos": 54444,
+    "brinquedos": 54969,
     "masculino": 1938,
     "automotivo": 542,
-    "pet": 656,
+    "pet": 658,
     "eletronicos": 2147,
     "lar": 973,
     "beleza": 93,
-    "casa_fofa": 3077,
+    "casa_fofa": 3087,
     "moda": 395,
     "cabelo": 20,
     "autocuidado": 141
@@ -5106,7 +5106,7 @@
   "100739": {
    "nivel": 1,
    "votos": {
-    "brinquedos": 46300,
+    "brinquedos": 46819,
     "pet": 524,
     "masculino": 135,
     "automotivo": 246,
@@ -5121,7 +5121,7 @@
   "101409": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 2230,
+    "brinquedos": 2239,
     "automotivo": 19,
     "eletronicos": 92,
     "pet": 115,
@@ -5135,7 +5135,7 @@
   "101012": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 67350,
+    "brinquedos": 67370,
     "eletronicos": 1815,
     "lar": 61,
     "pet": 269,
@@ -5154,7 +5154,7 @@
   "101011": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 9297,
+    "brinquedos": 9300,
     "automotivo": 660,
     "pet": 1163,
     "eletronicos": 696,
@@ -5172,12 +5172,12 @@
   "100635": {
    "nivel": 0,
    "votos": {
-    "brinquedos": 1546,
-    "eletronicos": 60255,
+    "brinquedos": 1552,
+    "eletronicos": 60294,
     "automotivo": 922,
     "lar": 1900,
     "masculino": 379,
-    "pet": 513,
+    "pet": 515,
     "autocuidado": 74,
     "casa_fofa": 206,
     "moda": 82,
@@ -5188,12 +5188,12 @@
   "100703": {
    "nivel": 1,
    "votos": {
-    "brinquedos": 622,
-    "eletronicos": 26980,
+    "brinquedos": 626,
+    "eletronicos": 27015,
     "automotivo": 810,
     "lar": 1363,
     "masculino": 343,
-    "pet": 161,
+    "pet": 163,
     "autocuidado": 63,
     "casa_fofa": 173,
     "moda": 78,
@@ -5204,11 +5204,11 @@
   "101111": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 369,
+    "brinquedos": 371,
     "eletronicos": 2153,
     "automotivo": 79,
     "lar": 1258,
-    "pet": 149,
+    "pet": 151,
     "masculino": 63,
     "autocuidado": 50,
     "moda": 15,
@@ -5222,12 +5222,12 @@
    "votos": {
     "masculino": 43759,
     "brinquedos": 819,
-    "lar": 9381,
+    "lar": 9384,
     "automotivo": 890,
     "eletronicos": 8104,
     "pet": 253,
     "beleza": 146753,
-    "cabelo": 34630,
+    "cabelo": 34830,
     "autocuidado": 8631,
     "casa_fofa": 745,
     "moda": 770
@@ -5243,7 +5243,7 @@
     "pet": 81,
     "brinquedos": 117,
     "beleza": 69389,
-    "cabelo": 28780,
+    "cabelo": 28979,
     "autocuidado": 3445,
     "casa_fofa": 476,
     "moda": 657
@@ -5356,7 +5356,7 @@
     "pet": 14,
     "lar": 328,
     "beleza": 2547,
-    "cabelo": 4342,
+    "cabelo": 4343,
     "moda": 4,
     "casa_fofa": 86,
     "autocuidado": 31,
@@ -5411,7 +5411,7 @@
     "eletronicos": 11,
     "beleza": 1502,
     "moda": 1,
-    "cabelo": 1598,
+    "cabelo": 1599,
     "autocuidado": 1,
     "casa_fofa": 2
    },
@@ -5425,7 +5425,7 @@
     "lar": 240,
     "pet": 19,
     "eletronicos": 3890,
-    "cabelo": 28442,
+    "cabelo": 28641,
     "autocuidado": 1837,
     "beleza": 10259,
     "moda": 109,
@@ -5468,12 +5468,12 @@
    "votos": {
     "masculino": 994,
     "lar": 1071,
-    "brinquedos": 83,
+    "brinquedos": 84,
     "eletronicos": 835,
     "pet": 104,
     "automotivo": 174,
     "beleza": 1223,
-    "autocuidado": 7449,
+    "autocuidado": 7461,
     "moda": 60,
     "cabelo": 818,
     "casa_fofa": 61
@@ -5503,7 +5503,7 @@
    "votos": {
     "masculino": 283,
     "pet": 156,
-    "lar": 2242,
+    "lar": 2243,
     "automotivo": 61,
     "brinquedos": 101,
     "eletronicos": 631,
@@ -5531,7 +5531,7 @@
    "votos": {
     "masculino": 39,
     "lar": 383,
-    "brinquedos": 950,
+    "brinquedos": 981,
     "pet": 6,
     "eletronicos": 28,
     "automotivo": 11,
@@ -5539,7 +5539,7 @@
     "autocuidado": 316,
     "cabelo": 94,
     "beleza": 44,
-    "casa_fofa": 39
+    "casa_fofa": 125
    }
   },
   "100958": {
@@ -5547,23 +5547,23 @@
    "votos": {
     "masculino": 10,
     "moda": 15,
-    "brinquedos": 370,
+    "brinquedos": 381,
     "beleza": 13,
-    "casa_fofa": 2
+    "casa_fofa": 3
    }
   },
   "100711": {
    "nivel": 1,
    "votos": {
     "masculino": 274,
-    "lar": 36719,
-    "brinquedos": 1902,
+    "lar": 36749,
+    "brinquedos": 1934,
     "eletronicos": 4493,
     "automotivo": 1443,
-    "pet": 1852,
+    "pet": 1853,
     "casa_fofa": 18231,
     "beleza": 7111,
-    "autocuidado": 2152,
+    "autocuidado": 2154,
     "moda": 196,
     "cabelo": 235
    }
@@ -5573,8 +5573,8 @@
    "votos": {
     "masculino": 22,
     "eletronicos": 634,
-    "lar": 1890,
-    "brinquedos": 195,
+    "lar": 1892,
+    "brinquedos": 203,
     "automotivo": 255,
     "pet": 1012,
     "casa_fofa": 2424,
@@ -5588,7 +5588,7 @@
    "nivel": 1,
    "votos": {
     "masculino": 1417,
-    "lar": 2587,
+    "lar": 2590,
     "eletronicos": 1743,
     "pet": 52,
     "brinquedos": 478,
@@ -5604,7 +5604,7 @@
    "nivel": 2,
    "votos": {
     "masculino": 1409,
-    "lar": 2490,
+    "lar": 2493,
     "eletronicos": 1717,
     "pet": 52,
     "brinquedos": 478,
@@ -5624,7 +5624,7 @@
    "votos": {
     "masculino": 11,
     "pet": 31,
-    "lar": 232,
+    "lar": 233,
     "eletronicos": 167,
     "automotivo": 10,
     "moda": 27,
@@ -5669,13 +5669,13 @@
     "masculino": 12170,
     "eletronicos": 1211,
     "automotivo": 151,
-    "brinquedos": 153,
-    "lar": 621,
+    "brinquedos": 154,
+    "lar": 623,
     "pet": 69,
     "beleza": 394,
-    "moda": 19790,
+    "moda": 19791,
     "cabelo": 1504,
-    "autocuidado": 62,
+    "autocuidado": 64,
     "casa_fofa": 258
    }
   },
@@ -5741,8 +5741,8 @@
     "masculino": 10,
     "pet": 34,
     "lar": 676,
-    "brinquedos": 115,
-    "casa_fofa": 7,
+    "brinquedos": 116,
+    "casa_fofa": 8,
     "autocuidado": 26,
     "eletronicos": 89,
     "beleza": 12
@@ -5776,13 +5776,13 @@
    "nivel": 0,
    "votos": {
     "eletronicos": 145348,
-    "lar": 6899,
+    "lar": 6901,
     "masculino": 13003,
     "automotivo": 26990,
-    "brinquedos": 618,
+    "brinquedos": 638,
     "pet": 50,
     "moda": 3220,
-    "casa_fofa": 725,
+    "casa_fofa": 726,
     "beleza": 370,
     "autocuidado": 77,
     "cabelo": 298
@@ -5792,13 +5792,13 @@
    "nivel": 1,
    "votos": {
     "eletronicos": 122311,
-    "lar": 6817,
+    "lar": 6819,
     "masculino": 7094,
     "automotivo": 24937,
-    "brinquedos": 557,
+    "brinquedos": 575,
     "pet": 25,
     "moda": 837,
-    "casa_fofa": 725,
+    "casa_fofa": 726,
     "beleza": 368,
     "autocuidado": 42,
     "cabelo": 297
@@ -5824,13 +5824,13 @@
    "nivel": 0,
    "votos": {
     "eletronicos": 15434,
-    "lar": 9234,
-    "automotivo": 178704,
+    "lar": 9237,
+    "automotivo": 179525,
     "pet": 239,
     "masculino": 2148,
-    "brinquedos": 1216,
+    "brinquedos": 1221,
     "cabelo": 390,
-    "casa_fofa": 1194,
+    "casa_fofa": 1198,
     "autocuidado": 994,
     "moda": 1016,
     "beleza": 735
@@ -5841,13 +5841,13 @@
    "votos": {
     "eletronicos": 7169,
     "automotivo": 81524,
-    "lar": 2706,
+    "lar": 2708,
     "brinquedos": 159,
     "masculino": 478,
     "pet": 163,
     "autocuidado": 547,
     "moda": 405,
-    "casa_fofa": 286,
+    "casa_fofa": 290,
     "beleza": 155,
     "cabelo": 54
    }
@@ -5953,11 +5953,11 @@
   "100010": {
    "nivel": 0,
    "votos": {
-    "eletronicos": 54047,
-    "lar": 84812,
+    "eletronicos": 54050,
+    "lar": 84818,
     "automotivo": 17020,
     "masculino": 770,
-    "brinquedos": 5504,
+    "brinquedos": 5635,
     "pet": 1419,
     "autocuidado": 1979,
     "casa_fofa": 2645,
@@ -5974,7 +5974,7 @@
     "automotivo": 3299,
     "masculino": 77,
     "pet": 5,
-    "brinquedos": 61,
+    "brinquedos": 62,
     "moda": 15,
     "beleza": 85,
     "autocuidado": 243,
@@ -6000,9 +6000,9 @@
    "nivel": 1,
    "votos": {
     "eletronicos": 1629,
-    "automotivo": 27423,
+    "automotivo": 28062,
     "lar": 2058,
-    "brinquedos": 488,
+    "brinquedos": 491,
     "masculino": 277,
     "casa_fofa": 168,
     "autocuidado": 340,
@@ -6015,7 +6015,7 @@
    "nivel": 2,
    "votos": {
     "eletronicos": 101,
-    "automotivo": 1148,
+    "automotivo": 1150,
     "masculino": 26,
     "lar": 194,
     "moda": 6,
@@ -6033,7 +6033,7 @@
     "eletronicos": 621,
     "automotivo": 11800,
     "brinquedos": 49,
-    "lar": 511,
+    "lar": 513,
     "pet": 114,
     "masculino": 24,
     "moda": 173,
@@ -6048,10 +6048,10 @@
   "100719": {
    "nivel": 1,
    "votos": {
-    "lar": 98954,
+    "lar": 99172,
     "eletronicos": 39122,
     "automotivo": 2994,
-    "brinquedos": 19760,
+    "brinquedos": 20448,
     "masculino": 226,
     "pet": 76,
     "moda": 102,
@@ -6067,7 +6067,7 @@
     "lar": 1680,
     "eletronicos": 16991,
     "automotivo": 1587,
-    "brinquedos": 5268,
+    "brinquedos": 5397,
     "masculino": 10,
     "pet": 129,
     "casa_fofa": 1426,
@@ -6081,7 +6081,7 @@
     "lar": 1191,
     "eletronicos": 16134,
     "automotivo": 1107,
-    "brinquedos": 4621,
+    "brinquedos": 4742,
     "casa_fofa": 1293,
     "autocuidado": 27,
     "beleza": 2
@@ -6093,9 +6093,9 @@
   "100285": {
    "nivel": 2,
    "votos": {
-    "lar": 1252,
+    "lar": 1254,
     "automotivo": 2767,
-    "brinquedos": 196,
+    "brinquedos": 212,
     "eletronicos": 2386,
     "masculino": 36,
     "casa_fofa": 99,
@@ -6108,13 +6108,13 @@
   "100724": {
    "nivel": 1,
    "votos": {
-    "lar": 691,
+    "lar": 696,
     "eletronicos": 1143,
-    "brinquedos": 170,
+    "brinquedos": 176,
     "masculino": 90,
-    "pet": 81,
+    "pet": 82,
     "automotivo": 116,
-    "casa_fofa": 137,
+    "casa_fofa": 138,
     "beleza": 143,
     "moda": 33,
     "cabelo": 66,
@@ -6179,14 +6179,14 @@
   "101165": {
    "nivel": 2,
    "votos": {
-    "lar": 5005,
-    "brinquedos": 1133,
+    "lar": 5010,
+    "brinquedos": 1154,
     "eletronicos": 1355,
     "automotivo": 230,
     "pet": 151,
     "masculino": 28,
     "casa_fofa": 4549,
-    "autocuidado": 16,
+    "autocuidado": 18,
     "moda": 23,
     "beleza": 111,
     "cabelo": 27
@@ -6197,7 +6197,7 @@
    "nivel": 1,
    "votos": {
     "lar": 142,
-    "automotivo": 3258,
+    "automotivo": 3412,
     "masculino": 15,
     "eletronicos": 340,
     "moda": 30,
@@ -6226,11 +6226,11 @@
     "automotivo": 1525,
     "pet": 1804,
     "masculino": 1003,
-    "lar": 25754,
+    "lar": 25759,
     "eletronicos": 8322,
     "brinquedos": 104,
     "beleza": 1298,
-    "casa_fofa": 2499,
+    "casa_fofa": 2506,
     "autocuidado": 55,
     "cabelo": 203,
     "moda": 137
@@ -6354,13 +6354,13 @@
     "automotivo": 155,
     "pet": 146,
     "masculino": 36,
-    "lar": 779,
+    "lar": 781,
     "eletronicos": 167,
     "brinquedos": 44,
     "autocuidado": 22,
     "cabelo": 36,
     "moda": 60,
-    "casa_fofa": 102,
+    "casa_fofa": 103,
     "beleza": 24
    }
   },
@@ -6407,7 +6407,7 @@
     "eletronicos": 107,
     "cabelo": 97,
     "autocuidado": 2,
-    "casa_fofa": 362,
+    "casa_fofa": 368,
     "beleza": 62
    },
    "achados": 3
@@ -6434,8 +6434,8 @@
    "nivel": 1,
    "votos": {
     "automotivo": 11816,
-    "eletronicos": 3874,
-    "lar": 17015,
+    "eletronicos": 3877,
+    "lar": 17016,
     "masculino": 585,
     "brinquedos": 28,
     "pet": 80,
@@ -6481,7 +6481,7 @@
    "nivel": 0,
    "votos": {
     "automotivo": 389,
-    "masculino": 6643,
+    "masculino": 6644,
     "lar": 106,
     "brinquedos": 31,
     "eletronicos": 979,
@@ -6521,7 +6521,7 @@
   "102188": {
    "nivel": 1,
    "votos": {
-    "automotivo": 384,
+    "automotivo": 385,
     "lar": 187,
     "eletronicos": 216,
     "pet": 3,
@@ -6550,7 +6550,7 @@
    "nivel": 2,
    "votos": {
     "automotivo": 65,
-    "lar": 4536,
+    "lar": 4538,
     "masculino": 19,
     "eletronicos": 96,
     "beleza": 27,
@@ -6558,13 +6558,13 @@
     "casa_fofa": 494
    },
    "achados": 2,
-   "usos": 4,
-   "ultimo_uso": "2026-12-12"
+   "usos": 5,
+   "ultimo_uso": "2026-12-19"
   },
   "100670": {
    "nivel": 1,
    "votos": {
-    "pet": 24181,
+    "pet": 24186,
     "masculino": 905,
     "lar": 288,
     "eletronicos": 35,
@@ -6579,7 +6579,7 @@
   "100929": {
    "nivel": 2,
    "votos": {
-    "pet": 21890,
+    "pet": 21894,
     "masculino": 823,
     "lar": 145,
     "cabelo": 191,
@@ -6596,11 +6596,11 @@
   "100921": {
    "nivel": 2,
    "votos": {
-    "pet": 2463,
+    "pet": 2464,
     "automotivo": 633,
     "eletronicos": 124,
     "brinquedos": 13,
-    "lar": 338,
+    "lar": 339,
     "cabelo": 16,
     "casa_fofa": 14,
     "moda": 6,
@@ -6629,7 +6629,7 @@
     "eletronicos": 275,
     "brinquedos": 130,
     "automotivo": 64,
-    "autocuidado": 372,
+    "autocuidado": 388,
     "beleza": 13,
     "casa_fofa": 50,
     "cabelo": 70,
@@ -6639,7 +6639,7 @@
   "100671": {
    "nivel": 1,
    "votos": {
-    "pet": 8121,
+    "pet": 8125,
     "masculino": 128,
     "lar": 96,
     "eletronicos": 17,
@@ -6671,8 +6671,8 @@
   "100919": {
    "nivel": 2,
    "votos": {
-    "pet": 49798,
-    "brinquedos": 1245,
+    "pet": 50409,
+    "brinquedos": 1246,
     "eletronicos": 454,
     "automotivo": 43,
     "lar": 21,
@@ -6689,7 +6689,7 @@
   "100931": {
    "nivel": 2,
    "votos": {
-    "pet": 223,
+    "pet": 224,
     "lar": 70,
     "masculino": 56,
     "cabelo": 3,
@@ -6715,7 +6715,7 @@
   "100922": {
    "nivel": 2,
    "votos": {
-    "pet": 1312,
+    "pet": 1315,
     "masculino": 14,
     "automotivo": 37,
     "lar": 8,
@@ -6731,7 +6731,7 @@
    "votos": {
     "pet": 836,
     "automotivo": 543,
-    "lar": 33988,
+    "lar": 34022,
     "eletronicos": 528,
     "brinquedos": 102,
     "masculino": 25,
@@ -6762,12 +6762,12 @@
    "nivel": 1,
    "votos": {
     "pet": 99,
-    "lar": 14446,
+    "lar": 14463,
     "eletronicos": 1006,
     "automotivo": 843,
     "brinquedos": 553,
     "masculino": 389,
-    "casa_fofa": 5396,
+    "casa_fofa": 5785,
     "autocuidado": 2979,
     "moda": 68,
     "cabelo": 47,
@@ -6786,7 +6786,7 @@
     "moda": 34,
     "autocuidado": 2805,
     "cabelo": 14,
-    "casa_fofa": 304,
+    "casa_fofa": 405,
     "beleza": 4
    }
   },
@@ -6794,7 +6794,7 @@
    "nivel": 2,
    "votos": {
     "pet": 610,
-    "lar": 619,
+    "lar": 620,
     "automotivo": 18,
     "eletronicos": 69,
     "masculino": 209,
@@ -6823,7 +6823,7 @@
    "nivel": 1,
    "votos": {
     "brinquedos": 462,
-    "pet": 406,
+    "pet": 413,
     "automotivo": 453,
     "lar": 412,
     "masculino": 69,
@@ -6839,7 +6839,7 @@
    "nivel": 2,
    "votos": {
     "brinquedos": 326,
-    "pet": 389,
+    "pet": 396,
     "lar": 240,
     "automotivo": 201,
     "masculino": 7,
@@ -6854,12 +6854,12 @@
   "100732": {
    "nivel": 1,
    "votos": {
-    "brinquedos": 3118,
-    "pet": 108,
+    "brinquedos": 3119,
+    "pet": 112,
     "automotivo": 914,
-    "lar": 1001,
+    "lar": 1003,
     "masculino": 684,
-    "eletronicos": 11526,
+    "eletronicos": 11549,
     "beleza": 67,
     "moda": 196,
     "autocuidado": 21,
@@ -6883,10 +6883,10 @@
   "100633": {
    "nivel": 0,
    "votos": {
-    "brinquedos": 2205,
+    "brinquedos": 2217,
     "masculino": 4631,
     "eletronicos": 348,
-    "lar": 259,
+    "lar": 263,
     "pet": 21,
     "automotivo": 44,
     "beleza": 49,
@@ -6935,7 +6935,7 @@
     "brinquedos": 2371,
     "eletronicos": 55,
     "masculino": 427,
-    "lar": 255,
+    "lar": 256,
     "pet": 28,
     "automotivo": 14,
     "casa_fofa": 246,
@@ -6963,7 +6963,7 @@
     "masculino": 27,
     "eletronicos": 3098,
     "lar": 155,
-    "brinquedos": 134,
+    "brinquedos": 135,
     "pet": 15,
     "automotivo": 4,
     "cabelo": 1,
@@ -6992,7 +6992,7 @@
   "100041": {
    "nivel": 1,
    "votos": {
-    "lar": 62004,
+    "lar": 62007,
     "pet": 1183,
     "masculino": 45,
     "eletronicos": 3489,
@@ -7031,7 +7031,7 @@
   "100193": {
    "nivel": 2,
    "votos": {
-    "lar": 1957,
+    "lar": 1959,
     "eletronicos": 17,
     "automotivo": 4,
     "casa_fofa": 6,
@@ -7072,7 +7072,7 @@
   "100717": {
    "nivel": 1,
    "votos": {
-    "lar": 124424,
+    "lar": 124740,
     "brinquedos": 2264,
     "eletronicos": 3028,
     "masculino": 10078,
@@ -7081,14 +7081,14 @@
     "moda": 1936,
     "beleza": 101,
     "autocuidado": 1102,
-    "casa_fofa": 5424,
+    "casa_fofa": 5432,
     "cabelo": 83
    }
   },
   "101228": {
    "nivel": 2,
    "votos": {
-    "lar": 2388,
+    "lar": 2390,
     "masculino": 294,
     "automotivo": 80,
     "eletronicos": 5,
@@ -7199,7 +7199,7 @@
   "101237": {
    "nivel": 2,
    "votos": {
-    "lar": 6051,
+    "lar": 6229,
     "brinquedos": 1433,
     "eletronicos": 1176,
     "masculino": 290,
@@ -7208,7 +7208,7 @@
     "beleza": 26,
     "autocuidado": 16,
     "moda": 16,
-    "casa_fofa": 1288,
+    "casa_fofa": 1290,
     "cabelo": 42
    },
    "usos": 2,
@@ -7228,10 +7228,10 @@
   "100721": {
    "nivel": 1,
    "votos": {
-    "lar": 55236,
+    "lar": 55649,
     "automotivo": 2905,
     "masculino": 417,
-    "brinquedos": 1415,
+    "brinquedos": 1417,
     "pet": 103,
     "eletronicos": 1499,
     "casa_fofa": 7168,
@@ -7244,7 +7244,7 @@
   "101256": {
    "nivel": 2,
    "votos": {
-    "lar": 5652,
+    "lar": 5662,
     "brinquedos": 42,
     "masculino": 94,
     "automotivo": 266,
@@ -7284,7 +7284,7 @@
   "100212": {
    "nivel": 2,
    "votos": {
-    "lar": 1310,
+    "lar": 1311,
     "pet": 14,
     "eletronicos": 160,
     "brinquedos": 5,
@@ -7310,7 +7310,7 @@
   "101224": {
    "nivel": 2,
    "votos": {
-    "lar": 14982,
+    "lar": 15111,
     "automotivo": 1234,
     "pet": 8,
     "casa_fofa": 1167,
@@ -7347,13 +7347,13 @@
     "casa_fofa": 43
    },
    "achados": 8,
-   "usos": 18,
-   "ultimo_uso": "2026-12-18"
+   "usos": 19,
+   "ultimo_uso": "2026-12-19"
   },
   "101220": {
    "nivel": 2,
    "votos": {
-    "lar": 33487,
+    "lar": 33494,
     "pet": 99,
     "automotivo": 180,
     "eletronicos": 28,
@@ -7399,7 +7399,7 @@
   "101244": {
    "nivel": 2,
    "votos": {
-    "lar": 631,
+    "lar": 647,
     "brinquedos": 49,
     "pet": 10,
     "casa_fofa": 110,
@@ -7440,7 +7440,7 @@
   "100669": {
    "nivel": 1,
    "votos": {
-    "pet": 10611,
+    "pet": 10631,
     "eletronicos": 22,
     "lar": 4895,
     "casa_fofa": 36,
@@ -7453,7 +7453,7 @@
   "100923": {
    "nivel": 2,
    "votos": {
-    "pet": 1443,
+    "pet": 1452,
     "lar": 505,
     "eletronicos": 1,
     "beleza": 3,
@@ -7468,7 +7468,7 @@
   "101346": {
    "nivel": 2,
    "votos": {
-    "pet": 85,
+    "pet": 89,
     "eletronicos": 2,
     "lar": 28,
     "brinquedos": 8,
@@ -7527,7 +7527,7 @@
     "automotivo": 8976,
     "lar": 1028,
     "eletronicos": 116,
-    "brinquedos": 64,
+    "brinquedos": 65,
     "autocuidado": 337,
     "moda": 51,
     "beleza": 84,
@@ -7604,10 +7604,10 @@
   "102227": {
    "nivel": 2,
    "votos": {
-    "automotivo": 11503,
+    "automotivo": 12125,
     "eletronicos": 1120,
     "lar": 485,
-    "brinquedos": 48,
+    "brinquedos": 49,
     "casa_fofa": 75,
     "beleza": 62,
     "autocuidado": 2,
@@ -7616,7 +7616,7 @@
    },
    "usos": 5,
    "ultimo_uso": "2026-11-14",
-   "achados": 1
+   "achados": 2
   },
   "100017": {
    "nivel": 0,
@@ -7651,11 +7651,11 @@
   "102243": {
    "nivel": 1,
    "votos": {
-    "automotivo": 20800,
-    "brinquedos": 195,
+    "automotivo": 20823,
+    "brinquedos": 197,
     "masculino": 61,
     "eletronicos": 677,
-    "lar": 1328,
+    "lar": 1329,
     "pet": 24,
     "moda": 141,
     "beleza": 56,
@@ -7833,7 +7833,7 @@
   "100924": {
    "nivel": 2,
    "votos": {
-    "pet": 1306,
+    "pet": 1316,
     "lar": 646,
     "casa_fofa": 4,
     "brinquedos": 2
@@ -7844,11 +7844,11 @@
   "100713": {
    "nivel": 1,
    "votos": {
-    "pet": 3889,
-    "brinquedos": 503,
+    "pet": 3890,
+    "brinquedos": 505,
     "automotivo": 565,
     "masculino": 32,
-    "lar": 44751,
+    "lar": 44795,
     "eletronicos": 7408,
     "casa_fofa": 7343,
     "autocuidado": 896,
@@ -7876,7 +7876,7 @@
   "100917": {
    "nivel": 2,
    "votos": {
-    "pet": 5680,
+    "pet": 5683,
     "masculino": 39,
     "automotivo": 797,
     "lar": 19,
@@ -7959,7 +7959,7 @@
   "101262": {
    "nivel": 2,
    "votos": {
-    "lar": 3796,
+    "lar": 3861,
     "masculino": 46,
     "automotivo": 488,
     "eletronicos": 580,
@@ -7978,8 +7978,8 @@
   "100722": {
    "nivel": 1,
    "votos": {
-    "lar": 5239,
-    "brinquedos": 2257,
+    "lar": 5245,
+    "brinquedos": 2268,
     "automotivo": 222,
     "eletronicos": 823,
     "masculino": 107,
@@ -7994,8 +7994,8 @@
   "101270": {
    "nivel": 2,
    "votos": {
-    "lar": 3359,
-    "brinquedos": 1892,
+    "lar": 3365,
+    "brinquedos": 1903,
     "automotivo": 151,
     "eletronicos": 646,
     "masculino": 39,
@@ -8015,7 +8015,7 @@
    "votos": {
     "lar": 306,
     "brinquedos": 344,
-    "eletronicos": 924,
+    "eletronicos": 935,
     "masculino": 15,
     "pet": 179,
     "autocuidado": 13,
@@ -8030,7 +8030,7 @@
   "101199": {
    "nivel": 2,
    "votos": {
-    "lar": 1353,
+    "lar": 1355,
     "masculino": 495,
     "eletronicos": 793,
     "automotivo": 119,
@@ -8051,7 +8051,7 @@
     "eletronicos": 2239,
     "masculino": 172,
     "pet": 2,
-    "brinquedos": 111,
+    "brinquedos": 113,
     "beleza": 15,
     "autocuidado": 20,
     "casa_fofa": 41,
@@ -8062,7 +8062,7 @@
   "101238": {
    "nivel": 2,
    "votos": {
-    "lar": 343,
+    "lar": 344,
     "pet": 19,
     "automotivo": 8,
     "eletronicos": 7,
@@ -8075,12 +8075,12 @@
   "100676": {
    "nivel": 1,
    "votos": {
-    "pet": 66,
+    "pet": 67,
     "automotivo": 27,
-    "eletronicos": 131,
+    "eletronicos": 132,
     "masculino": 53,
     "lar": 132,
-    "brinquedos": 102,
+    "brinquedos": 105,
     "casa_fofa": 29,
     "autocuidado": 47,
     "beleza": 13,
@@ -8091,12 +8091,12 @@
   "100961": {
    "nivel": 2,
    "votos": {
-    "pet": 56,
+    "pet": 57,
     "automotivo": 17,
-    "eletronicos": 131,
+    "eletronicos": 132,
     "masculino": 53,
     "lar": 111,
-    "brinquedos": 99,
+    "brinquedos": 102,
     "casa_fofa": 24,
     "beleza": 11,
     "cabelo": 1,
@@ -8107,7 +8107,7 @@
   "100918": {
    "nivel": 2,
    "votos": {
-    "pet": 12832,
+    "pet": 13216,
     "eletronicos": 26,
     "masculino": 15,
     "moda": 8,
@@ -8123,7 +8123,7 @@
   "100928": {
    "nivel": 2,
    "votos": {
-    "pet": 216,
+    "pet": 217,
     "lar": 120,
     "cabelo": 4,
     "casa_fofa": 1
@@ -8139,7 +8139,7 @@
     "eletronicos": 81,
     "masculino": 62,
     "moda": 168,
-    "casa_fofa": 30,
+    "casa_fofa": 34,
     "brinquedos": 3,
     "autocuidado": 1
    },
@@ -8155,7 +8155,7 @@
     "moda": 26,
     "brinquedos": 15,
     "casa_fofa": 27,
-    "eletronicos": 28,
+    "eletronicos": 29,
     "masculino": 5
    },
    "usos": 1,
@@ -8218,7 +8218,7 @@
    "nivel": 2,
    "votos": {
     "automotivo": 234,
-    "lar": 6270,
+    "lar": 6373,
     "eletronicos": 666,
     "masculino": 4,
     "pet": 5,
@@ -8241,10 +8241,10 @@
   "100640": {
    "nivel": 0,
    "votos": {
-    "automotivo": 21034,
+    "automotivo": 21041,
     "masculino": 80,
     "eletronicos": 753,
-    "lar": 1899,
+    "lar": 1903,
     "pet": 6,
     "brinquedos": 21,
     "autocuidado": 161,
@@ -8257,7 +8257,7 @@
   "100749": {
    "nivel": 1,
    "votos": {
-    "automotivo": 3794,
+    "automotivo": 3801,
     "eletronicos": 180,
     "lar": 157,
     "cabelo": 4,
@@ -8318,7 +8318,7 @@
     "autocuidado": 2693,
     "moda": 3673,
     "beleza": 1180,
-    "casa_fofa": 128,
+    "casa_fofa": 130,
     "cabelo": 99
    }
   },
@@ -8334,7 +8334,7 @@
     "autocuidado": 2644,
     "beleza": 1165,
     "moda": 744,
-    "casa_fofa": 103,
+    "casa_fofa": 104,
     "cabelo": 94
    }
   },
@@ -8378,7 +8378,7 @@
    "nivel": 1,
    "votos": {
     "automotivo": 141,
-    "masculino": 3854,
+    "masculino": 3855,
     "lar": 33,
     "eletronicos": 592,
     "moda": 317,
@@ -8448,7 +8448,7 @@
     "masculino": 1655,
     "eletronicos": 464,
     "pet": 32,
-    "automotivo": 620,
+    "automotivo": 621,
     "brinquedos": 120,
     "lar": 1438,
     "autocuidado": 203,
@@ -8464,7 +8464,7 @@
     "masculino": 301,
     "pet": 1,
     "eletronicos": 99,
-    "automotivo": 389,
+    "automotivo": 390,
     "brinquedos": 30,
     "lar": 51,
     "cabelo": 16,
@@ -8504,7 +8504,7 @@
    "nivel": 1,
    "votos": {
     "masculino": 9,
-    "autocuidado": 16,
+    "autocuidado": 18,
     "moda": 4,
     "casa_fofa": 8,
     "cabelo": 5
@@ -8654,7 +8654,7 @@
     "masculino": 53,
     "automotivo": 177,
     "lar": 18640,
-    "brinquedos": 45,
+    "brinquedos": 46,
     "casa_fofa": 609,
     "moda": 198,
     "beleza": 10,
@@ -8696,7 +8696,7 @@
     "masculino": 149,
     "eletronicos": 308,
     "brinquedos": 26,
-    "lar": 223,
+    "lar": 225,
     "pet": 29,
     "automotivo": 31,
     "moda": 256,
@@ -8869,8 +8869,8 @@
    "nivel": 1,
    "votos": {
     "masculino": 1660,
-    "lar": 209,
-    "brinquedos": 96,
+    "lar": 213,
+    "brinquedos": 108,
     "moda": 526,
     "cabelo": 6,
     "eletronicos": 10,
@@ -8883,9 +8883,9 @@
    "nivel": 2,
    "votos": {
     "masculino": 1569,
-    "lar": 202,
+    "lar": 206,
     "moda": 46,
-    "brinquedos": 72,
+    "brinquedos": 84,
     "casa_fofa": 10,
     "autocuidado": 2
    },
@@ -8988,12 +8988,12 @@
    "votos": {
     "masculino": 7609,
     "eletronicos": 926,
-    "lar": 86,
+    "lar": 87,
     "brinquedos": 43,
     "pet": 6,
     "automotivo": 15,
     "moda": 859,
-    "autocuidado": 7,
+    "autocuidado": 9,
     "casa_fofa": 68,
     "beleza": 36
    }
@@ -9018,7 +9018,7 @@
    "nivel": 1,
    "votos": {
     "eletronicos": 6814,
-    "lar": 3170,
+    "lar": 3172,
     "automotivo": 76,
     "pet": 4,
     "cabelo": 853,
@@ -9033,7 +9033,7 @@
    "nivel": 2,
    "votos": {
     "eletronicos": 6415,
-    "lar": 2073,
+    "lar": 2075,
     "automotivo": 47,
     "pet": 1,
     "autocuidado": 4,
@@ -9063,8 +9063,8 @@
   "100178": {
    "nivel": 2,
    "votos": {
-    "eletronicos": 799,
-    "lar": 683,
+    "eletronicos": 800,
+    "lar": 684,
     "masculino": 560,
     "automotivo": 62,
     "pet": 17,
@@ -9139,7 +9139,7 @@
    "votos": {
     "brinquedos": 14824,
     "eletronicos": 628,
-    "pet": 997,
+    "pet": 1001,
     "lar": 1240,
     "automotivo": 49,
     "masculino": 71,
@@ -9156,14 +9156,14 @@
   "100737": {
    "nivel": 1,
    "votos": {
-    "brinquedos": 6761,
+    "brinquedos": 6765,
     "automotivo": 86,
     "lar": 214,
     "masculino": 94,
-    "pet": 42,
+    "pet": 44,
     "eletronicos": 294,
     "moda": 14,
-    "casa_fofa": 683,
+    "casa_fofa": 693,
     "beleza": 6,
     "autocuidado": 3
    }
@@ -9171,7 +9171,7 @@
   "101385": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 4799,
+    "brinquedos": 4800,
     "automotivo": 30,
     "lar": 86,
     "masculino": 71,
@@ -9210,7 +9210,7 @@
   "100738": {
    "nivel": 1,
    "votos": {
-    "brinquedos": 872,
+    "brinquedos": 874,
     "masculino": 1442,
     "eletronicos": 608,
     "lar": 387,
@@ -9244,7 +9244,7 @@
    "votos": {
     "brinquedos": 555,
     "masculino": 623,
-    "automotivo": 34,
+    "automotivo": 35,
     "lar": 107,
     "moda": 5113,
     "autocuidado": 427,
@@ -9303,7 +9303,7 @@
   "101010": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 10001,
+    "brinquedos": 10016,
     "pet": 210,
     "eletronicos": 134,
     "masculino": 1341,
@@ -9357,7 +9357,7 @@
    "votos": {
     "brinquedos": 162,
     "automotivo": 104,
-    "lar": 9935,
+    "lar": 9949,
     "eletronicos": 6585,
     "masculino": 3,
     "casa_fofa": 3505,
@@ -9372,7 +9372,7 @@
   "101015": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 2392,
+    "brinquedos": 2393,
     "masculino": 39,
     "pet": 123,
     "eletronicos": 432,
@@ -9439,7 +9439,7 @@
   "101006": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 12942,
+    "brinquedos": 13321,
     "eletronicos": 258,
     "pet": 195,
     "lar": 131,
@@ -9450,8 +9450,8 @@
     "autocuidado": 10,
     "cabelo": 2
    },
-   "usos": 27,
-   "ultimo_uso": "2026-12-18",
+   "usos": 28,
+   "ultimo_uso": "2026-12-19",
    "achados": 15
   },
   "100731": {
@@ -9510,7 +9510,7 @@
     "brinquedos": 226,
     "automotivo": 983,
     "masculino": 144,
-    "lar": 5054,
+    "lar": 5069,
     "pet": 40,
     "eletronicos": 43,
     "moda": 751,
@@ -9530,11 +9530,11 @@
   "102248": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 161,
-    "automotivo": 16568,
+    "brinquedos": 163,
+    "automotivo": 16591,
     "masculino": 47,
     "eletronicos": 249,
-    "lar": 1150,
+    "lar": 1151,
     "pet": 6,
     "beleza": 47,
     "casa_fofa": 133,
@@ -9547,7 +9547,7 @@
   "100933": {
    "nivel": 2,
    "votos": {
-    "pet": 4562,
+    "pet": 4563,
     "lar": 4,
     "moda": 11,
     "casa_fofa": 2,
@@ -9558,7 +9558,7 @@
   "100936": {
    "nivel": 2,
    "votos": {
-    "pet": 867,
+    "pet": 868,
     "masculino": 38,
     "eletronicos": 11,
     "moda": 16,
@@ -9599,7 +9599,7 @@
   "102256": {
    "nivel": 2,
    "votos": {
-    "automotivo": 2108,
+    "automotivo": 2261,
     "lar": 102,
     "masculino": 1,
     "eletronicos": 86,
@@ -9623,7 +9623,7 @@
    "nivel": 2,
    "votos": {
     "automotivo": 480,
-    "brinquedos": 570,
+    "brinquedos": 578,
     "eletronicos": 731,
     "masculino": 10,
     "lar": 463,
@@ -9634,7 +9634,7 @@
   "101455": {
    "nivel": 2,
    "votos": {
-    "automotivo": 3503,
+    "automotivo": 3510,
     "eletronicos": 90,
     "lar": 126,
     "casa_fofa": 5
@@ -9645,7 +9645,7 @@
   "102228": {
    "nivel": 2,
    "votos": {
-    "automotivo": 3623,
+    "automotivo": 3633,
     "eletronicos": 64,
     "lar": 4,
     "brinquedos": 325,
@@ -9659,7 +9659,7 @@
   "100641": {
    "nivel": 0,
    "votos": {
-    "automotivo": 2370,
+    "automotivo": 2447,
     "eletronicos": 37,
     "lar": 34,
     "moda": 3,
@@ -9723,7 +9723,7 @@
    "votos": {
     "automotivo": 24,
     "masculino": 25,
-    "lar": 22,
+    "lar": 26,
     "eletronicos": 4,
     "brinquedos": 4
    }
@@ -9735,7 +9735,7 @@
     "lar": 91,
     "eletronicos": 27,
     "moda": 9,
-    "brinquedos": 15,
+    "brinquedos": 16,
     "masculino": 3,
     "cabelo": 2
    }
@@ -9747,7 +9747,7 @@
     "eletronicos": 509,
     "masculino": 163,
     "pet": 1,
-    "lar": 1548,
+    "lar": 1549,
     "autocuidado": 32,
     "brinquedos": 15,
     "moda": 2,
@@ -9771,7 +9771,7 @@
   "102189": {
    "nivel": 2,
    "votos": {
-    "automotivo": 117,
+    "automotivo": 118,
     "lar": 31,
     "eletronicos": 129,
     "masculino": 34,
@@ -9891,7 +9891,7 @@
   "100535": {
    "nivel": 0,
    "votos": {
-    "brinquedos": 218,
+    "brinquedos": 220,
     "eletronicos": 44587,
     "masculino": 82,
     "automotivo": 204,
@@ -9907,7 +9907,7 @@
   "100582": {
    "nivel": 1,
    "votos": {
-    "brinquedos": 134,
+    "brinquedos": 136,
     "eletronicos": 11779,
     "lar": 120,
     "automotivo": 49,
@@ -9920,7 +9920,7 @@
   "100625": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 102,
+    "brinquedos": 104,
     "eletronicos": 11389,
     "lar": 116,
     "automotivo": 24,
@@ -9968,7 +9968,7 @@
     "pet": 1,
     "autocuidado": 26,
     "cabelo": 24,
-    "brinquedos": 584,
+    "brinquedos": 586,
     "moda": 3,
     "beleza": 193,
     "eletronicos": 1,
@@ -9993,7 +9993,7 @@
     "pet": 26,
     "eletronicos": 519,
     "automotivo": 67,
-    "autocuidado": 1153,
+    "autocuidado": 1155,
     "moda": 38,
     "beleza": 111,
     "brinquedos": 21,
@@ -10147,7 +10147,7 @@
    "nivel": 1,
    "votos": {
     "masculino": 71,
-    "brinquedos": 18,
+    "brinquedos": 19,
     "lar": 2,
     "moda": 545,
     "eletronicos": 6,
@@ -10228,7 +10228,7 @@
    "nivel": 2,
    "votos": {
     "automotivo": 174,
-    "pet": 57122,
+    "pet": 57159,
     "lar": 420,
     "eletronicos": 58,
     "brinquedos": 6,
@@ -10246,7 +10246,7 @@
   "102601": {
    "nivel": 1,
    "votos": {
-    "automotivo": 788,
+    "automotivo": 792,
     "masculino": 6,
     "eletronicos": 61,
     "lar": 39,
@@ -10386,7 +10386,7 @@
     "masculino": 35,
     "moda": 7,
     "cabelo": 1,
-    "brinquedos": 58
+    "brinquedos": 60
    }
   },
   "102543": {
@@ -10506,9 +10506,9 @@
    "votos": {
     "automotivo": 432,
     "pet": 583,
-    "brinquedos": 2535,
+    "brinquedos": 2544,
     "eletronicos": 133,
-    "lar": 481,
+    "lar": 482,
     "masculino": 2,
     "casa_fofa": 153,
     "beleza": 14,
@@ -10555,7 +10555,7 @@
     "pet": 2,
     "moda": 2826,
     "autocuidado": 46,
-    "casa_fofa": 25,
+    "casa_fofa": 26,
     "beleza": 9,
     "cabelo": 5,
     "eletronicos": 36,
@@ -10595,7 +10595,7 @@
    "votos": {
     "automotivo": 21,
     "masculino": 119,
-    "casa_fofa": 4,
+    "casa_fofa": 5,
     "autocuidado": 37,
     "moda": 157,
     "beleza": 1
@@ -10657,7 +10657,7 @@
    "nivel": 2,
    "votos": {
     "automotivo": 119,
-    "lar": 405,
+    "lar": 406,
     "masculino": 37,
     "eletronicos": 21,
     "pet": 3,
@@ -10684,7 +10684,7 @@
    "votos": {
     "automotivo": 30,
     "pet": 27,
-    "lar": 405,
+    "lar": 407,
     "masculino": 13,
     "casa_fofa": 648,
     "moda": 88,
@@ -10711,7 +10711,7 @@
   "102242": {
    "nivel": 2,
    "votos": {
-    "automotivo": 995,
+    "automotivo": 1000,
     "eletronicos": 152,
     "lar": 44,
     "masculino": 15,
@@ -10737,7 +10737,7 @@
   "101407": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 25108,
+    "brinquedos": 25615,
     "automotivo": 216,
     "eletronicos": 305,
     "pet": 11,
@@ -10751,7 +10751,7 @@
   "101404": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 172,
+    "brinquedos": 173,
     "masculino": 65,
     "pet": 264,
     "eletronicos": 6,
@@ -10770,7 +10770,8 @@
     "autocuidado": 2,
     "beleza": 2,
     "masculino": 3,
-    "moda": 2
+    "moda": 2,
+    "casa_fofa": 1
    }
   },
   "101991": {
@@ -10821,7 +10822,7 @@
    "nivel": 2,
    "votos": {
     "automotivo": 54,
-    "lar": 2128,
+    "lar": 2129,
     "eletronicos": 89,
     "masculino": 13,
     "pet": 44,
@@ -10846,7 +10847,7 @@
     "eletronicos": 4,
     "brinquedos": 17,
     "beleza": 2,
-    "casa_fofa": 403,
+    "casa_fofa": 416,
     "moda": 13,
     "cabelo": 19,
     "autocuidado": 26
@@ -10855,10 +10856,10 @@
   "101258": {
    "nivel": 2,
    "votos": {
-    "lar": 1487,
+    "lar": 1494,
     "automotivo": 518,
     "pet": 5,
-    "brinquedos": 192,
+    "brinquedos": 193,
     "eletronicos": 122,
     "masculino": 17,
     "casa_fofa": 629,
@@ -10871,7 +10872,7 @@
   "101403": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 9703,
+    "brinquedos": 9704,
     "pet": 20,
     "lar": 1,
     "autocuidado": 2
@@ -11020,7 +11021,7 @@
    "nivel": 0,
    "votos": {
     "masculino": 10,
-    "brinquedos": 617,
+    "brinquedos": 618,
     "eletronicos": 4404,
     "pet": 7,
     "lar": 10,
@@ -11035,7 +11036,7 @@
     "masculino": 3,
     "eletronicos": 952,
     "lar": 5,
-    "brinquedos": 124,
+    "brinquedos": 125,
     "moda": 4,
     "casa_fofa": 2,
     "cabelo": 2
@@ -11045,13 +11046,13 @@
    "nivel": 1,
    "votos": {
     "masculino": 894,
-    "brinquedos": 48,
+    "brinquedos": 49,
     "eletronicos": 279,
     "pet": 76,
     "lar": 480,
     "automotivo": 101,
     "beleza": 1025,
-    "autocuidado": 6228,
+    "autocuidado": 6238,
     "moda": 15,
     "cabelo": 781,
     "casa_fofa": 13
@@ -11097,13 +11098,13 @@
   "100137": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 19,
+    "brinquedos": 20,
     "eletronicos": 176,
     "lar": 66,
     "pet": 7,
     "masculino": 17,
     "automotivo": 94,
-    "autocuidado": 6190,
+    "autocuidado": 6194,
     "beleza": 251,
     "moda": 3,
     "casa_fofa": 8,
@@ -11116,7 +11117,7 @@
   "100667": {
    "nivel": 1,
    "votos": {
-    "pet": 299,
+    "pet": 305,
     "lar": 53,
     "moda": 2,
     "eletronicos": 2,
@@ -11126,7 +11127,7 @@
   "100909": {
    "nivel": 2,
    "votos": {
-    "pet": 198,
+    "pet": 204,
     "autocuidado": 1
    },
    "usos": 2,
@@ -11164,7 +11165,7 @@
     "masculino": 117,
     "eletronicos": 2677,
     "moda": 23,
-    "casa_fofa": 2
+    "casa_fofa": 3
    }
   },
   "100289": {
@@ -11296,15 +11297,15 @@
     "automotivo": 17,
     "beleza": 76,
     "masculino": 9,
-    "brinquedos": 7,
+    "brinquedos": 8,
     "moda": 4
    }
   },
   "101343": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 988,
-    "lar": 320,
+    "brinquedos": 989,
+    "lar": 321,
     "eletronicos": 32,
     "automotivo": 49,
     "masculino": 1,
@@ -11345,7 +11346,7 @@
   "100643": {
    "nivel": 0,
    "votos": {
-    "brinquedos": 800,
+    "brinquedos": 803,
     "masculino": 14,
     "eletronicos": 47,
     "automotivo": 2,
@@ -11358,7 +11359,7 @@
   "100777": {
    "nivel": 1,
    "votos": {
-    "brinquedos": 799,
+    "brinquedos": 802,
     "masculino": 14,
     "eletronicos": 34,
     "automotivo": 2,
@@ -11420,7 +11421,7 @@
     "autocuidado": 17,
     "cabelo": 15,
     "moda": 8,
-    "casa_fofa": 3
+    "casa_fofa": 4
    }
   },
   "102003": {
@@ -11436,7 +11437,7 @@
   "100940": {
    "nivel": 2,
    "votos": {
-    "pet": 580,
+    "pet": 582,
     "masculino": 25,
     "lar": 92,
     "beleza": 2,
@@ -11451,8 +11452,8 @@
    "votos": {
     "masculino": 496,
     "eletronicos": 2362,
-    "automotivo": 1950,
-    "brinquedos": 11,
+    "automotivo": 1959,
+    "brinquedos": 12,
     "lar": 51,
     "moda": 34,
     "beleza": 4,
@@ -11636,7 +11637,7 @@
   "101569": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 175
+    "brinquedos": 176
    }
   },
   "101352": {
@@ -11766,7 +11767,7 @@
   "100699": {
    "nivel": 1,
    "votos": {
-    "eletronicos": 4934,
+    "eletronicos": 4938,
     "pet": 19,
     "automotivo": 28,
     "brinquedos": 95,
@@ -11787,7 +11788,7 @@
   "101096": {
    "nivel": 2,
    "votos": {
-    "eletronicos": 3281,
+    "eletronicos": 3285,
     "brinquedos": 44,
     "masculino": 1
    },
@@ -11867,7 +11868,7 @@
   "101133": {
    "nivel": 2,
    "votos": {
-    "lar": 25158,
+    "lar": 25191,
     "automotivo": 34,
     "brinquedos": 34,
     "eletronicos": 330,
@@ -11913,8 +11914,8 @@
    "nivel": 2,
    "votos": {
     "eletronicos": 103,
-    "lar": 166,
-    "brinquedos": 216,
+    "lar": 167,
+    "brinquedos": 225,
     "automotivo": 1,
     "casa_fofa": 45
    }
@@ -11945,7 +11946,7 @@
     "automotivo": 92,
     "masculino": 11,
     "pet": 4,
-    "brinquedos": 5,
+    "brinquedos": 6,
     "beleza": 53,
     "casa_fofa": 7,
     "moda": 1
@@ -12086,8 +12087,8 @@
     "cabelo": 2
    },
    "achados": 69,
-   "usos": 35,
-   "ultimo_uso": "2026-12-18"
+   "usos": 36,
+   "ultimo_uso": "2026-12-19"
   },
   "100134": {
    "nivel": 2,
@@ -12156,7 +12157,7 @@
     "eletronicos": 511,
     "automotivo": 9,
     "pet": 8,
-    "lar": 1380,
+    "lar": 1403,
     "masculino": 4,
     "casa_fofa": 782,
     "moda": 41,
@@ -12216,7 +12217,7 @@
    "nivel": 1,
    "votos": {
     "brinquedos": 63,
-    "automotivo": 29,
+    "automotivo": 30,
     "masculino": 105,
     "lar": 98,
     "moda": 297,
@@ -12231,7 +12232,7 @@
    "nivel": 2,
    "votos": {
     "brinquedos": 63,
-    "automotivo": 21,
+    "automotivo": 22,
     "moda": 174,
     "eletronicos": 16,
     "masculino": 2,
@@ -12261,7 +12262,7 @@
    "nivel": 2,
    "votos": {
     "brinquedos": 14,
-    "lar": 63,
+    "lar": 65,
     "automotivo": 11,
     "masculino": 8,
     "moda": 82,
@@ -12330,7 +12331,7 @@
     "eletronicos": 414,
     "pet": 14,
     "moda": 6,
-    "casa_fofa": 544,
+    "casa_fofa": 583,
     "autocuidado": 8
    },
    "usos": 1,
@@ -12339,7 +12340,7 @@
   "100757": {
    "nivel": 1,
    "votos": {
-    "automotivo": 2206,
+    "automotivo": 2283,
     "lar": 16,
     "cabelo": 3,
     "masculino": 1,
@@ -12349,7 +12350,7 @@
   "101496": {
    "nivel": 2,
    "votos": {
-    "automotivo": 2199,
+    "automotivo": 2276,
     "lar": 14,
     "eletronicos": 2
    },
@@ -12373,7 +12374,7 @@
   "101388": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 1158,
+    "brinquedos": 1160,
     "pet": 7,
     "automotivo": 26,
     "eletronicos": 33,
@@ -12443,7 +12444,7 @@
    "nivel": 2,
    "votos": {
     "masculino": 7,
-    "lar": 123,
+    "lar": 124,
     "brinquedos": 99,
     "pet": 2,
     "automotivo": 5,
@@ -12481,7 +12482,7 @@
   "101398": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 70,
+    "brinquedos": 71,
     "eletronicos": 22,
     "lar": 138,
     "beleza": 14,
@@ -12563,8 +12564,8 @@
    "votos": {
     "automotivo": 358,
     "lar": 1001,
-    "brinquedos": 327,
-    "pet": 21,
+    "brinquedos": 329,
+    "pet": 22,
     "eletronicos": 269,
     "casa_fofa": 3928,
     "beleza": 7,
@@ -12705,7 +12706,7 @@
   "100343": {
    "nivel": 2,
    "votos": {
-    "masculino": 61,
+    "masculino": 62,
     "moda": 13,
     "eletronicos": 1,
     "automotivo": 2
@@ -12799,7 +12800,7 @@
     "masculino": 24,
     "lar": 8,
     "automotivo": 9,
-    "autocuidado": 3,
+    "autocuidado": 5,
     "moda": 8,
     "eletronicos": 1,
     "casa_fofa": 3
@@ -12967,7 +12968,7 @@
   "101373": {
    "nivel": 2,
    "votos": {
-    "eletronicos": 28274,
+    "eletronicos": 28435,
     "autocuidado": 9,
     "brinquedos": 5,
     "pet": 3,
@@ -12980,7 +12981,7 @@
   "101939": {
    "nivel": 1,
    "votos": {
-    "eletronicos": 41109,
+    "eletronicos": 41220,
     "lar": 133,
     "brinquedos": 608,
     "masculino": 44,
@@ -12994,7 +12995,7 @@
   "101983": {
    "nivel": 2,
    "votos": {
-    "eletronicos": 34302,
+    "eletronicos": 34399,
     "masculino": 2,
     "lar": 1,
     "brinquedos": 4
@@ -13006,7 +13007,7 @@
   "101986": {
    "nivel": 2,
    "votos": {
-    "eletronicos": 3762,
+    "eletronicos": 3772,
     "lar": 90,
     "masculino": 42,
     "brinquedos": 177,
@@ -13023,14 +13024,14 @@
   "101115": {
    "nivel": 2,
    "votos": {
-    "eletronicos": 15725
+    "eletronicos": 15758
    },
    "achados": 3
   },
   "101348": {
    "nivel": 2,
    "votos": {
-    "eletronicos": 11094,
+    "eletronicos": 11116,
     "lar": 9,
     "beleza": 4,
     "brinquedos": 16
@@ -13042,14 +13043,14 @@
   "101114": {
    "nivel": 2,
    "votos": {
-    "eletronicos": 1163,
+    "eletronicos": 1165,
     "casa_fofa": 1
    }
   },
   "101982": {
    "nivel": 2,
    "votos": {
-    "eletronicos": 2103,
+    "eletronicos": 2106,
     "automotivo": 1,
     "lar": 3,
     "brinquedos": 21
@@ -13060,7 +13061,7 @@
   "101984": {
    "nivel": 2,
    "votos": {
-    "eletronicos": 793,
+    "eletronicos": 794,
     "automotivo": 3,
     "casa_fofa": 4
    },
@@ -13070,7 +13071,7 @@
   "101374": {
    "nivel": 2,
    "votos": {
-    "eletronicos": 2599,
+    "eletronicos": 2600,
     "lar": 1,
     "automotivo": 4
    }
@@ -13078,7 +13079,7 @@
   "101173": {
    "nivel": 2,
    "votos": {
-    "lar": 6303,
+    "lar": 6309,
     "brinquedos": 10,
     "automotivo": 6,
     "casa_fofa": 269,
@@ -13101,7 +13102,7 @@
     "brinquedos": 35,
     "masculino": 81,
     "moda": 7,
-    "casa_fofa": 211,
+    "casa_fofa": 215,
     "autocuidado": 48,
     "beleza": 2
    },
@@ -13149,7 +13150,7 @@
     "automotivo": 13,
     "eletronicos": 166,
     "masculino": 67,
-    "brinquedos": 164,
+    "brinquedos": 166,
     "lar": 5
    }
   },
@@ -13291,7 +13292,7 @@
    "nivel": 2,
    "votos": {
     "lar": 266,
-    "brinquedos": 180,
+    "brinquedos": 185,
     "pet": 6,
     "masculino": 2,
     "automotivo": 5,
@@ -13299,7 +13300,7 @@
     "eletronicos": 2,
     "beleza": 1,
     "autocuidado": 246,
-    "casa_fofa": 11
+    "casa_fofa": 90
    }
   },
   "100648": {
@@ -13325,7 +13326,7 @@
     "masculino": 38,
     "automotivo": 185,
     "autocuidado": 18,
-    "brinquedos": 181,
+    "brinquedos": 184,
     "beleza": 7,
     "cabelo": 19,
     "moda": 3,
@@ -13339,7 +13340,7 @@
     "masculino": 17,
     "automotivo": 157,
     "autocuidado": 12,
-    "brinquedos": 101,
+    "brinquedos": 104,
     "lar": 2
    }
   },
@@ -13375,7 +13376,7 @@
     "eletronicos": 261,
     "brinquedos": 51,
     "lar": 2250,
-    "casa_fofa": 2228,
+    "casa_fofa": 2418,
     "autocuidado": 69,
     "cabelo": 4,
     "beleza": 4,
@@ -13451,7 +13452,7 @@
   "101399": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 111,
+    "brinquedos": 112,
     "masculino": 11,
     "lar": 38,
     "pet": 2,
@@ -13688,14 +13689,14 @@
    "nivel": 2,
    "votos": {
     "eletronicos": 63,
-    "lar": 13117,
+    "lar": 13118,
     "pet": 109,
     "masculino": 6,
     "automotivo": 27,
     "beleza": 281,
     "moda": 11,
     "casa_fofa": 840,
-    "brinquedos": 55,
+    "brinquedos": 57,
     "autocuidado": 2
    },
    "achados": 4,
@@ -13905,7 +13906,7 @@
   "101255": {
    "nivel": 2,
    "votos": {
-    "lar": 2844,
+    "lar": 3054,
     "automotivo": 56,
     "moda": 40,
     "casa_fofa": 34,
@@ -13948,7 +13949,7 @@
    "nivel": 2,
    "votos": {
     "lar": 6,
-    "brinquedos": 77,
+    "brinquedos": 86,
     "moda": 27,
     "eletronicos": 1,
     "casa_fofa": 1
@@ -14006,7 +14007,7 @@
     "pet": 1,
     "masculino": 121,
     "automotivo": 33,
-    "lar": 1315,
+    "lar": 1316,
     "casa_fofa": 9
    }
   },
@@ -14051,14 +14052,14 @@
   "101394": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 192,
+    "brinquedos": 193,
     "lar": 39,
     "eletronicos": 6,
     "moda": 4,
     "casa_fofa": 21,
     "masculino": 13,
     "automotivo": 1,
-    "pet": 6,
+    "pet": 8,
     "autocuidado": 2
    }
   },
@@ -14118,7 +14119,7 @@
    "nivel": 2,
    "votos": {
     "pet": 17,
-    "brinquedos": 152,
+    "brinquedos": 153,
     "eletronicos": 33,
     "lar": 4
    }
@@ -14286,7 +14287,7 @@
   "100953": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 306,
+    "brinquedos": 312,
     "lar": 39,
     "eletronicos": 25,
     "masculino": 21,
@@ -14294,7 +14295,7 @@
     "cabelo": 91,
     "moda": 12,
     "beleza": 30,
-    "casa_fofa": 17,
+    "casa_fofa": 23,
     "automotivo": 4
    }
   },
@@ -14419,9 +14420,9 @@
   "101171": {
    "nivel": 2,
    "votos": {
-    "pet": 134,
+    "pet": 135,
     "automotivo": 31,
-    "lar": 4841,
+    "lar": 4864,
     "eletronicos": 43,
     "masculino": 12,
     "moda": 243,
@@ -14512,7 +14513,7 @@
    "votos": {
     "lar": 70,
     "eletronicos": 35,
-    "casa_fofa": 21,
+    "casa_fofa": 23,
     "cabelo": 3,
     "brinquedos": 2
    }
@@ -14520,7 +14521,7 @@
   "102539": {
    "nivel": 2,
    "votos": {
-    "automotivo": 293,
+    "automotivo": 294,
     "moda": 22,
     "eletronicos": 57,
     "brinquedos": 35,
@@ -14593,13 +14594,13 @@
   "100645": {
    "nivel": 1,
    "votos": {
-    "brinquedos": 23
+    "brinquedos": 24
    }
   },
   "100783": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 23
+    "brinquedos": 24
    },
    "usos": 1,
    "ultimo_uso": "2026-12-16"
@@ -14635,7 +14636,7 @@
     "automotivo": 29,
     "masculino": 41,
     "lar": 118,
-    "autocuidado": 160,
+    "autocuidado": 162,
     "moda": 24,
     "cabelo": 8,
     "casa_fofa": 5
@@ -14782,7 +14783,7 @@
    "votos": {
     "pet": 1,
     "cabelo": 16,
-    "brinquedos": 461,
+    "brinquedos": 463,
     "lar": 13,
     "beleza": 6
    }
@@ -14994,7 +14995,7 @@
     "eletronicos": 92,
     "automotivo": 22,
     "moda": 2,
-    "casa_fofa": 469,
+    "casa_fofa": 479,
     "masculino": 1,
     "beleza": 1
    }
@@ -15103,7 +15104,7 @@
    "nivel": 2,
    "votos": {
     "brinquedos": 1,
-    "casa_fofa": 15,
+    "casa_fofa": 61,
     "lar": 9,
     "autocuidado": 13
    }
@@ -15206,9 +15207,9 @@
   "100723": {
    "nivel": 1,
    "votos": {
-    "lar": 820,
+    "lar": 822,
     "pet": 1,
-    "brinquedos": 38,
+    "brinquedos": 39,
     "eletronicos": 26,
     "moda": 20,
     "autocuidado": 4,
@@ -15227,7 +15228,7 @@
   "100058": {
    "nivel": 1,
    "votos": {
-    "lar": 40,
+    "lar": 41,
     "masculino": 8,
     "eletronicos": 2,
     "moda": 3
@@ -15236,7 +15237,7 @@
   "100253": {
    "nivel": 2,
    "votos": {
-    "lar": 36,
+    "lar": 37,
     "moda": 3
    },
    "usos": 1,
@@ -15876,7 +15877,7 @@
    "votos": {
     "lar": 7,
     "automotivo": 9,
-    "autocuidado": 3,
+    "autocuidado": 5,
     "eletronicos": 1,
     "casa_fofa": 3,
     "moda": 1
@@ -16382,7 +16383,7 @@
     "eletronicos": 519,
     "moda": 1,
     "lar": 14,
-    "brinquedos": 58,
+    "brinquedos": 60,
     "automotivo": 18
    }
   },
@@ -16984,7 +16985,7 @@
   "101350": {
    "nivel": 2,
    "votos": {
-    "lar": 4,
+    "lar": 5,
     "moda": 31,
     "brinquedos": 19,
     "casa_fofa": 16,
@@ -17431,7 +17432,7 @@
   "101571": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 103
+    "brinquedos": 105
    },
    "usos": 3,
    "ultimo_uso": "2026-12-11"
@@ -17480,7 +17481,7 @@
   "100175": {
    "nivel": 2,
    "votos": {
-    "eletronicos": 224,
+    "eletronicos": 226,
     "lar": 803,
     "moda": 14,
     "masculino": 6,
@@ -17962,7 +17963,7 @@
    "nivel": 1,
    "votos": {
     "masculino": 1,
-    "moda": 16,
+    "moda": 17,
     "lar": 2,
     "cabelo": 1,
     "eletronicos": 1,
@@ -18166,7 +18167,7 @@
    "nivel": 2,
    "votos": {
     "beleza": 14,
-    "autocuidado": 14,
+    "autocuidado": 20,
     "moda": 5,
     "automotivo": 1,
     "cabelo": 3,
@@ -18274,7 +18275,9 @@
     "cabelo": 2,
     "lar": 4
    },
-   "achados": 1
+   "achados": 4,
+   "usos": 1,
+   "ultimo_uso": "2026-12-19"
   },
   "100902": {
    "nivel": 2,
@@ -18510,7 +18513,8 @@
     "brinquedos": 3,
     "masculino": 3,
     "autocuidado": 3,
-    "pet": 2
+    "pet": 2,
+    "casa_fofa": 1
    }
   },
   "100824": {
@@ -19621,7 +19625,8 @@
   "100837": {
    "nivel": 2,
    "votos": {
-    "brinquedos": 2
+    "brinquedos": 2,
+    "casa_fofa": 1
    }
   },
   "100252": {
@@ -19762,9 +19767,9 @@
   "1545195730": {
    "nome": "A casa iluminada",
    "achados": 15,
-   "usos": 21,
+   "usos": 22,
    "desde": "2026-10-23",
-   "ultimo_uso": "2026-12-16"
+   "ultimo_uso": "2026-12-19"
   },
   "442668510": {
    "nome": "Niimbot Official Store",
@@ -19776,9 +19781,9 @@
   "325008325": {
    "nome": "Na Web Group De Marcas",
    "achados": 13,
-   "usos": 18,
+   "usos": 19,
    "desde": "2026-10-10",
-   "ultimo_uso": "2026-12-14"
+   "ultimo_uso": "2026-12-19"
   },
   "1661007426": {
    "nome": "Invention Hunters",
@@ -20060,6 +20065,13 @@
    "desde": "2026-10-16",
    "ultimo_uso": "2026-12-09"
   },
+  "457864097": {
+   "nome": "koksara.kbeauty",
+   "achados": 4,
+   "usos": 2,
+   "desde": "2026-11-23",
+   "ultimo_uso": "2026-11-26"
+  },
   "389279924": {
    "nome": "Mamãe Reborn",
    "achados": 3,
@@ -20287,9 +20299,9 @@
   "1414009291": {
    "nome": "topshopcomercio",
    "achados": 2,
-   "usos": 2,
+   "usos": 3,
    "desde": "2026-10-11",
-   "ultimo_uso": "2026-10-15"
+   "ultimo_uso": "2026-12-19"
   },
   "1247594129": {
    "nome": "xsons toy",
@@ -20385,9 +20397,9 @@
   "790605924": {
    "nome": "Adora ",
    "achados": 2,
-   "usos": 2,
+   "usos": 3,
    "desde": "2026-10-19",
-   "ultimo_uso": "2026-11-08"
+   "ultimo_uso": "2026-12-19"
   },
   "1388464789": {
    "nome": "MEDOOSI-1",
@@ -20563,13 +20575,6 @@
    "usos": 2,
    "desde": "2026-11-07",
    "ultimo_uso": "2026-11-25"
-  },
-  "457864097": {
-   "nome": "koksara.kbeauty",
-   "achados": 2,
-   "usos": 2,
-   "desde": "2026-11-23",
-   "ultimo_uso": "2026-11-26"
   },
   "1435211326": {
    "nome": "BYTEHOUSE COMERCIO",
