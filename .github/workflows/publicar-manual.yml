@@ -10,9 +10,9 @@ on:
         type: string
         required: true
       destino:
-        description: 'Onde sai: instagram (posta) ou whatsapp (manda no seu Telegram para você postar no grupo)'
+        description: 'Onde sai: instagram (posta), whatsapp (manda no seu Telegram com o botão Compartilhar) ou tiktok (rascunho no app + kit no Telegram)'
         type: choice
-        options: [instagram, whatsapp]
+        options: [instagram, whatsapp, tiktok]
         default: instagram
       perfil:
         description: 'Conta do Instagram'
@@ -53,6 +53,8 @@ jobs:
           mkdir -p site/manuais
           cp manuais/*.png site/manuais/
           cp manuais/*.mp4 site/manuais/ 2>/dev/null || true   # posts animados (Reels)
+          # 24/12/2026: o TikTok só aceita foto em JPG
+          python -c "from PIL import Image; import glob; [Image.open(f).convert('RGB').save(f[:-4] + '.jpg', quality=92) for f in glob.glob('site/manuais/*.png')]"
           cp assets/paginas/*.html assets/paginas/*.txt site/ 2>/dev/null; cp assets/paginas/*.html site/   # páginas fixas (links, privacidade, botão do WhatsApp): sem isso o deploy apaga e dá 404
 
       - uses: actions/configure-pages@v5
@@ -74,7 +76,19 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_ACCESS_TOKEN_ANA: ${{ secrets.IG_ACCESS_TOKEN_ANA }}
           PAGES_URL: ${{ steps.deploy.outputs.page_url }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          TIKTOK_MODO: ${{ vars.TIKTOK_MODO || 'rascunho' }}
         run: python -m src.publicar_manual "$NOME" "$DESTINO"
+
+      - name: Guardar o token novo do TikTok
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          [ -f "$RUNNER_TEMP/tiktok_refresh.txt" ] && [ -n "$GH_TOKEN" ] || exit 0
+          gh secret set TIKTOK_REFRESH_TOKEN -R "${{ github.repository }}" < "$RUNNER_TEMP/tiktok_refresh.txt"
 
       - name: Salvar registro
         if: always()

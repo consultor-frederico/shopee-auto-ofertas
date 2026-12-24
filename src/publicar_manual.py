@@ -27,16 +27,40 @@ def _ler(caminho, padrao):
 
 
 def enviar_whatsapp(nome, p):
-    """Manda a arte e a legenda no seu Telegram privado, para você postar no grupo do WhatsApp."""
+    """Manda a arte e a legenda no seu Telegram privado, para você postar no WhatsApp.
+    24/12/2026: com o botão 📲 Compartilhar no WhatsApp (página zap.html lê data/zap/manual-<nome>.jpg|.txt,
+    que o workflow grava no fim), igual ao kit do workflow 17."""
     if p["perfil"] != "garimpo":
         raise SystemExit("Só o Garimpo VIP vai para o WhatsApp. Post da Ana não sai daqui.")
+    from PIL import Image
+    from . import whatsapp_kit
+    zid = f"manual-{nome}"
+    whatsapp_kit.PASTA_ZAP.mkdir(parents=True, exist_ok=True)
+    Image.open(RAIZ / "manuais" / f"{nome}.png").convert("RGB").save(whatsapp_kit.PASTA_ZAP / f"{zid}.jpg", quality=92)
+    (whatsapp_kit.PASTA_ZAP / f"{zid}.txt").write_text(p["legenda"], encoding="utf-8")
+    botao = {"text": "📲 Compartilhar no WhatsApp", "url": whatsapp_kit.PAGINA_ZAP + zid}
+    with open(whatsapp_kit.PASTA_ZAP / f"{zid}.jpg", "rb") as f:
+        telegram._api("sendPhoto", data={"chat_id": os.getenv("TELEGRAM_CHAT_PRIVADO", "").strip(),
+                                         "caption": p["legenda"][:1000],
+                                         "reply_markup": json.dumps({"inline_keyboard": [[botao]]})},
+                      files={"photo": f})
+    print(f"📲 {nome} enviado no seu Telegram privado com o botão Compartilhar no WhatsApp "
+          "(o botão funciona assim que o registro for salvo, no fim desta rodada)")
+
+
+def enviar_tiktok(nome, p):
+    """24/12/2026: manda a arte como rascunho no app do TikTok (@vipgarimpo4) e o kit no Telegram privado.
+    A arte em JPG (o TikTok não aceita PNG) é gerada pelo workflow em site/manuais/<nome>.jpg antes do deploy."""
+    if p["perfil"] != "garimpo":
+        raise SystemExit("Só o Garimpo VIP vai para o TikTok.")
+    from . import tiktok_kit
+    arte = RAIZ / "site" / "manuais" / f"{nome}.jpg"
+    if not arte.exists():
+        raise SystemExit(f"Falta {arte}: o passo 'Preparar a arte no site' não gerou o JPG.")
     base = (os.getenv("PAGES_URL") or "").rstrip("/")
-    if not base:
-        raise RuntimeError("PAGES_URL ausente: o deploy do GitHub Pages não rodou.")
-    url = f"{base}/manuais/{nome}.png"
-    postar._esperar_url(url)
-    telegram._api("sendPhoto", data={"chat_id": os.getenv("TELEGRAM_CHAT_PRIVADO", "").strip(), "photo": url, "caption": p["legenda"]})
-    print(f"📲 {nome} enviado no seu Telegram privado para postar no WhatsApp")
+    if base:
+        postar._esperar_url(f"{base}/manuais/{nome}.jpg")
+    tiktok_kit.enviar([str(arte)], p.get("legenda_tiktok") or p["legenda"])
 
 
 def rodar(nome, destino="instagram"):
@@ -46,6 +70,8 @@ def rodar(nome, destino="instagram"):
         raise SystemExit(f"Post {nome} não existe em manuais/posts.json")
     if destino == "whatsapp":
         return enviar_whatsapp(nome, p)
+    if destino == "tiktok":
+        return enviar_tiktok(nome, p)
     if p["perfil"] != config.PERFIL:
         raise SystemExit(f"Post {nome} é do perfil {p['perfil']}, mas a rodada é {config.PERFIL}. Nada foi publicado.")
     registro = _ler(REGISTRO, {})
@@ -74,5 +100,5 @@ def rodar(nome, destino="instagram"):
 
 if __name__ == "__main__":
     if len(sys.argv) not in (2, 3):
-        raise SystemExit("Uso: python -m src.publicar_manual <nome> [instagram|whatsapp]")
+        raise SystemExit("Uso: python -m src.publicar_manual <nome> [instagram|whatsapp|tiktok]")
     rodar(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "instagram")
