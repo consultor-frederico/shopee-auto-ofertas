@@ -43,10 +43,10 @@
   "bolsa térmica": {
    "cat": "autocuidado",
    "origem": "fixa",
-   "usos": 20,
+   "usos": 21,
    "achados": 3,
    "criado": "2026-10-13",
-   "ultimo_uso": "2026-12-14"
+   "ultimo_uso": "2026-12-27"
   },
   "luminária neon": {
    "cat": "casa_fofa",
@@ -59,10 +59,10 @@
   "skincare coreano": {
    "cat": "beleza",
    "origem": "fixa",
-   "usos": 17,
+   "usos": 18,
    "achados": 2,
    "criado": "2026-10-13",
-   "ultimo_uso": "2026-11-24"
+   "ultimo_uso": "2026-12-27"
   },
   "bolsa feminina": {
    "cat": "moda",
@@ -219,10 +219,10 @@
   "massageador pescoço": {
    "cat": "autocuidado",
    "origem": "fixa",
-   "usos": 36,
+   "usos": 37,
    "achados": 62,
    "criado": "2026-10-14",
-   "ultimo_uso": "2026-12-26"
+   "ultimo_uso": "2026-12-27"
   },
   "babyliss automático": {
    "cat": "cabelo",
@@ -251,10 +251,10 @@
   "escova secadora": {
    "cat": "cabelo",
    "origem": "fixa",
-   "usos": 19,
+   "usos": 20,
    "achados": 2,
    "criado": "2026-10-15",
-   "ultimo_uso": "2026-12-20"
+   "ultimo_uso": "2026-12-27"
   },
   "fita led quarto": {
    "cat": "casa_fofa",
@@ -347,10 +347,10 @@
   "espelho led": {
    "cat": "beleza",
    "origem": "fixa",
-   "usos": 41,
+   "usos": 42,
    "achados": 95,
    "criado": "2026-10-15",
-   "ultimo_uso": "2026-12-25"
+   "ultimo_uso": "2026-12-27"
   },
   "skincare": {
    "cat": "beleza",
@@ -464,21 +464,13 @@
    "criado": "2026-11-10",
    "ultimo_uso": "2026-11-28"
   },
-  "depilador laser ipl": {
-   "cat": "autocuidado",
-   "origem": "viral",
-   "usos": 2,
-   "achados": 2,
-   "criado": "2026-11-16",
-   "ultimo_uso": "2026-11-23"
-  },
   "máscara facial led": {
    "cat": "beleza",
    "origem": "fixa",
-   "usos": 17,
-   "achados": 40,
+   "usos": 18,
+   "achados": 41,
    "criado": "2026-11-17",
-   "ultimo_uso": "2026-12-25"
+   "ultimo_uso": "2026-12-27"
   },
   "esmalte unhas": {
    "cat": "beleza",
@@ -487,126 +479,6 @@
    "achados": 2,
    "criado": "2026-11-19",
    "ultimo_uso": "2026-11-28"
-  },
-  "máscara olho gelada": {
-   "cat": "autocuidado",
-   "origem": "ia",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-11-22",
-   "ultimo_uso": "2026-11-22"
-  },
-  "capa bolsa dobrável": {
-   "cat": "moda",
-   "origem": "ia",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-11-22",
-   "ultimo_uso": "2026-11-22"
-  },
-  "tapete antiderrapante silicone": {
-   "cat": "casa_fofa",
-   "origem": "ia",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-11-22",
-   "ultimo_uso": "2026-11-22"
-  },
-  "esponja silicone limpeza": {
-   "cat": "beleza",
-   "origem": "ia",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-11-22",
-   "ultimo_uso": "2026-11-22"
-  },
-  "aplicador interdental": {
-   "cat": "autocuidado",
-   "origem": "viral",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-11-23",
-   "ultimo_uso": "2026-11-23"
-  },
-  "telha ecológica": {
-   "cat": "casa_fofa",
-   "origem": "viral",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-11-23",
-   "ultimo_uso": "2026-11-23"
-  },
-  "torneira metal simples": {
-   "cat": "casa_fofa",
-   "origem": "viral",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-11-23",
-   "ultimo_uso": "2026-11-23"
-  },
-  "saco protetor bolsa": {
-   "cat": "moda",
-   "origem": "viral",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-11-23",
-   "ultimo_uso": "2026-11-23"
-  },
-  "jaqueta tweed feminina": {
-   "cat": "moda",
-   "origem": "viral",
-   "usos": 1,
-   "achados": 1,
-   "criado": "2026-11-23",
-   "ultimo_uso": "2026-11-23"
-  },
-  "aparelho depilação luz pulsada": {
-   "cat": "autocuidado",
-   "origem": "viral",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-11-23",
-   "ultimo_uso": "2026-11-23"
-  },
-  "luminária projeção marinho": {
-   "cat": "casa_fofa",
-   "origem": "ia",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-11-23",
-   "ultimo_uso": "2026-11-23"
-  },
-  "pente térmico automático": {
-   "cat": "cabelo",
-   "origem": "ia",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-11-23",
-   "ultimo_uso": "2026-11-23"
-  },
-  "almofada massagem cervical portátil": {
-   "cat": "autocuidado",
-   "origem": "ia",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-11-23",
-   "ultimo_uso": "2026-11-23"
-  },
-  "pincel duplo limpeza": {
-   "cat": "beleza",
-   "origem": "ia",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-11-23",
-   "ultimo_uso": "2026-11-23"
-  },
-  "cinto bolsa transformável": {
-   "cat": "moda",
-   "origem": "ia",
-   "usos": 1,
-   "achados": 0,
-   "criado": "2026-11-23",
-   "ultimo_uso": "2026-11-23"
   },
   "elastico silicone anti-deslizante": {
    "cat": "cabelo",
@@ -891,10 +763,10 @@
   "mini impressora portátil": {
    "cat": "casa_fofa",
    "origem": "viral",
-   "usos": 7,
+   "usos": 8,
    "achados": 20,
    "criado": "2026-11-26",
-   "ultimo_uso": "2026-12-24"
+   "ultimo_uso": "2026-12-27"
   },
   "cuba mármore sintético": {
    "cat": "casa_fofa",
@@ -1763,10 +1635,10 @@
   "sandália feminina": {
    "cat": "moda",
    "origem": "fixa",
-   "usos": 4,
+   "usos": 5,
    "achados": 0,
    "criado": "2026-12-02",
-   "ultimo_uso": "2026-12-19"
+   "ultimo_uso": "2026-12-27"
   },
   "tênis conforto": {
    "cat": "moda",
@@ -4799,35 +4671,163 @@
    "achados": 0,
    "criado": "2026-12-26",
    "ultimo_uso": "2026-12-26"
+  },
+  "protetor magnético porta": {
+   "cat": "casa_fofa",
+   "origem": "viral",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-27",
+   "ultimo_uso": "2026-12-27"
+  },
+  "kit amigurumi iniciante croche": {
+   "cat": "casa_fofa",
+   "origem": "viral",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-27",
+   "ultimo_uso": "2026-12-27"
+  },
+  "anel solitario dourado": {
+   "cat": "moda",
+   "origem": "viral",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-27",
+   "ultimo_uso": "2026-12-27"
+  },
+  "calca legging academia": {
+   "cat": "moda",
+   "origem": "viral",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-27",
+   "ultimo_uso": "2026-12-27"
+  },
+  "creme de cabelo salon": {
+   "cat": "cabelo",
+   "origem": "viral",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-27",
+   "ultimo_uso": "2026-12-27"
+  },
+  "mascara reconstrucao capilar": {
+   "cat": "cabelo",
+   "origem": "viral",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-27",
+   "ultimo_uso": "2026-12-27"
+  },
+  "kit penteados rápidos": {
+   "cat": "cabelo",
+   "origem": "ia",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-27",
+   "ultimo_uso": "2026-12-27"
+  },
+  "óculos sol retrô": {
+   "cat": "moda",
+   "origem": "ia",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-27",
+   "ultimo_uso": "2026-12-27"
+  },
+  "organizador maquiagem magnético": {
+   "cat": "beleza",
+   "origem": "ia",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-27",
+   "ultimo_uso": "2026-12-27"
+  },
+  "porta joias giratório": {
+   "cat": "casa_fofa",
+   "origem": "ia",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-27",
+   "ultimo_uso": "2026-12-27"
+  },
+  "bolsa sling neon": {
+   "cat": "moda",
+   "origem": "ia",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-27",
+   "ultimo_uso": "2026-12-27"
+  },
+  "projetor estrelas teto": {
+   "cat": "casa_fofa",
+   "origem": "ia",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-27",
+   "ultimo_uso": "2026-12-27"
+  },
+  "secador mini dobrável": {
+   "cat": "cabelo",
+   "origem": "ia",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-27",
+   "ultimo_uso": "2026-12-27"
+  },
+  "luminária led maquiagem": {
+   "cat": "beleza",
+   "origem": "ia",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-27",
+   "ultimo_uso": "2026-12-27"
+  },
+  "cinto corrente ajustável": {
+   "cat": "moda",
+   "origem": "ia",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-27",
+   "ultimo_uso": "2026-12-27"
+  },
+  "porta joias": {
+   "cat": "casa_fofa",
+   "origem": "fixa",
+   "usos": 1,
+   "achados": 0,
+   "criado": "2026-12-27",
+   "ultimo_uso": "2026-12-27"
   }
  },
  "categorias": {
   "100009": {
    "nivel": 0,
    "votos": {
-    "moda": 80894,
-    "beleza": 1055,
+    "moda": 81833,
+    "beleza": 1066,
     "cabelo": 15068,
     "autocuidado": 659,
-    "casa_fofa": 648
+    "casa_fofa": 664
    }
   },
   "100034": {
    "nivel": 1,
    "votos": {
-    "moda": 1425,
+    "moda": 1428,
     "cabelo": 135,
     "autocuidado": 362,
-    "beleza": 590,
-    "casa_fofa": 81
+    "beleza": 598,
+    "casa_fofa": 86
    }
   },
   "100167": {
    "nivel": 2,
    "votos": {
-    "moda": 305,
+    "moda": 307,
     "casa_fofa": 2,
-    "beleza": 27,
+    "beleza": 28,
     "autocuidado": 12,
     "cabelo": 17
    }
@@ -4835,18 +4835,18 @@
   "100636": {
    "nivel": 0,
    "votos": {
-    "casa_fofa": 259943,
-    "autocuidado": 71740,
-    "beleza": 25233,
-    "cabelo": 15370,
-    "moda": 22881
+    "casa_fofa": 260596,
+    "autocuidado": 71978,
+    "beleza": 25331,
+    "cabelo": 15380,
+    "moda": 22883
    }
   },
   "100711": {
    "nivel": 1,
    "votos": {
-    "casa_fofa": 59008,
-    "beleza": 15866,
+    "casa_fofa": 59033,
+    "beleza": 15930,
     "cabelo": 836,
     "moda": 1123,
     "autocuidado": 12726
@@ -4855,7 +4855,7 @@
   "101155": {
    "nivel": 2,
    "votos": {
-    "casa_fofa": 2945,
+    "casa_fofa": 2948,
     "moda": 104,
     "cabelo": 121,
     "beleza": 1
@@ -4864,29 +4864,29 @@
   "100719": {
    "nivel": 1,
    "votos": {
-    "casa_fofa": 76440,
+    "casa_fofa": 76484,
     "moda": 85,
     "autocuidado": 2424,
-    "beleza": 975,
+    "beleza": 979,
     "cabelo": 362
    }
   },
   "100722": {
    "nivel": 1,
    "votos": {
-    "casa_fofa": 4496,
+    "casa_fofa": 4501,
     "cabelo": 74,
-    "moda": 1644,
-    "beleza": 636,
+    "moda": 1646,
+    "beleza": 654,
     "autocuidado": 1295
    }
   },
   "101270": {
    "nivel": 2,
    "votos": {
-    "casa_fofa": 3713,
+    "casa_fofa": 3718,
     "cabelo": 61,
-    "moda": 1418,
+    "moda": 1420,
     "beleza": 85,
     "autocuidado": 971
    },
@@ -4895,7 +4895,7 @@
   "101165": {
    "nivel": 2,
    "votos": {
-    "casa_fofa": 5762,
+    "casa_fofa": 5766,
     "moda": 152,
     "autocuidado": 239,
     "beleza": 95,
@@ -4916,9 +4916,9 @@
   "100010": {
    "nivel": 0,
    "votos": {
-    "casa_fofa": 12127,
-    "autocuidado": 2109,
-    "cabelo": 1766,
+    "casa_fofa": 12253,
+    "autocuidado": 2110,
+    "cabelo": 1808,
     "moda": 114,
     "beleza": 325
    }
@@ -4926,8 +4926,8 @@
   "100039": {
    "nivel": 1,
    "votos": {
-    "casa_fofa": 523,
-    "cabelo": 1229,
+    "casa_fofa": 525,
+    "cabelo": 1265,
     "autocuidado": 2
    }
   },
@@ -4935,15 +4935,15 @@
    "nivel": 2,
    "votos": {
     "casa_fofa": 132,
-    "cabelo": 1074
+    "cabelo": 1110
    }
   },
   "100635": {
    "nivel": 0,
    "votos": {
-    "casa_fofa": 1527,
+    "casa_fofa": 1561,
     "cabelo": 411,
-    "autocuidado": 977,
+    "autocuidado": 983,
     "beleza": 495,
     "moda": 390
    }
@@ -4951,9 +4951,9 @@
   "100703": {
    "nivel": 1,
    "votos": {
-    "casa_fofa": 1440,
+    "casa_fofa": 1473,
     "cabelo": 380,
-    "autocuidado": 977,
+    "autocuidado": 983,
     "beleza": 450,
     "moda": 372
    }
@@ -4961,8 +4961,8 @@
   "101111": {
    "nivel": 2,
    "votos": {
-    "casa_fofa": 414,
-    "autocuidado": 868,
+    "casa_fofa": 415,
+    "autocuidado": 874,
     "beleza": 310,
     "cabelo": 297,
     "moda": 132
@@ -4971,7 +4971,7 @@
   "100718": {
    "nivel": 1,
    "votos": {
-    "autocuidado": 15802,
+    "autocuidado": 15807,
     "cabelo": 883,
     "casa_fofa": 20717,
     "beleza": 33,
@@ -4981,7 +4981,7 @@
   "101241": {
    "nivel": 2,
    "votos": {
-    "autocuidado": 15701,
+    "autocuidado": 15706,
     "cabelo": 524,
     "casa_fofa": 570,
     "moda": 308,
@@ -4991,10 +4991,10 @@
   "100717": {
    "nivel": 1,
    "votos": {
-    "autocuidado": 9948,
+    "autocuidado": 10138,
     "cabelo": 318,
     "moda": 1745,
-    "casa_fofa": 13466,
+    "casa_fofa": 13472,
     "beleza": 473
    }
   },
@@ -5012,7 +5012,7 @@
    "votos": {
     "autocuidado": 58,
     "cabelo": 145,
-    "casa_fofa": 1475,
+    "casa_fofa": 1476,
     "beleza": 142,
     "moda": 58
    },
@@ -5044,8 +5044,8 @@
   "100041": {
    "nivel": 1,
    "votos": {
-    "autocuidado": 43,
-    "cabelo": 151,
+    "autocuidado": 44,
+    "cabelo": 153,
     "casa_fofa": 991,
     "moda": 18,
     "beleza": 8
@@ -5061,17 +5061,17 @@
   "100637": {
    "nivel": 0,
    "votos": {
-    "autocuidado": 2039,
+    "autocuidado": 2058,
     "cabelo": 904,
-    "casa_fofa": 755,
-    "moda": 11991,
+    "casa_fofa": 757,
+    "moda": 12101,
     "beleza": 607
    }
   },
   "100728": {
    "nivel": 1,
    "votos": {
-    "autocuidado": 928,
+    "autocuidado": 940,
     "cabelo": 278,
     "moda": 2956,
     "casa_fofa": 184,
@@ -5081,7 +5081,7 @@
   "101323": {
    "nivel": 2,
    "votos": {
-    "autocuidado": 614,
+    "autocuidado": 624,
     "cabelo": 48,
     "moda": 1349,
     "casa_fofa": 57,
@@ -5092,10 +5092,10 @@
   "101220": {
    "nivel": 2,
    "votos": {
-    "autocuidado": 9665,
+    "autocuidado": 9855,
     "cabelo": 47,
     "moda": 1587,
-    "casa_fofa": 7454,
+    "casa_fofa": 7459,
     "beleza": 7
    },
    "achados": 6
@@ -5103,7 +5103,7 @@
   "101327": {
    "nivel": 2,
    "votos": {
-    "autocuidado": 110,
+    "autocuidado": 112,
     "moda": 17,
     "cabelo": 5
    }
@@ -5121,21 +5121,21 @@
   "100015": {
    "nivel": 0,
    "votos": {
-    "autocuidado": 16131,
-    "casa_fofa": 597,
+    "autocuidado": 16133,
+    "casa_fofa": 599,
     "moda": 5070,
     "beleza": 1520,
-    "cabelo": 294
+    "cabelo": 295
    }
   },
   "100087": {
    "nivel": 1,
    "votos": {
-    "autocuidado": 15998,
-    "casa_fofa": 496,
+    "autocuidado": 15999,
+    "casa_fofa": 498,
     "moda": 1550,
     "beleza": 1514,
-    "cabelo": 279
+    "cabelo": 280
    }
   },
   "100332": {
@@ -5161,17 +5161,17 @@
    "nivel": 1,
    "votos": {
     "autocuidado": 2864,
-    "cabelo": 411,
-    "casa_fofa": 14824,
+    "cabelo": 412,
+    "casa_fofa": 14863,
     "moda": 557,
-    "beleza": 1289
+    "beleza": 1297
    }
   },
   "101166": {
    "nivel": 2,
    "votos": {
     "autocuidado": 2209,
-    "casa_fofa": 6554,
+    "casa_fofa": 6555,
     "moda": 192,
     "cabelo": 13
    }
@@ -5179,39 +5179,39 @@
   "100630": {
    "nivel": 0,
    "votos": {
-    "beleza": 236548,
-    "cabelo": 104342,
-    "moda": 3924,
-    "autocuidado": 49083,
-    "casa_fofa": 6259
+    "beleza": 237159,
+    "cabelo": 105302,
+    "moda": 3925,
+    "autocuidado": 49170,
+    "casa_fofa": 6372
    }
   },
   "100663": {
    "nivel": 1,
    "votos": {
-    "beleza": 102145,
-    "cabelo": 91292,
+    "beleza": 102386,
+    "cabelo": 91491,
     "moda": 3583,
-    "autocuidado": 16368,
-    "casa_fofa": 5671
+    "autocuidado": 16454,
+    "casa_fofa": 5782
    }
   },
   "100885": {
    "nivel": 2,
    "votos": {
-    "beleza": 53463,
-    "cabelo": 479,
-    "casa_fofa": 5463,
+    "beleza": 53541,
+    "cabelo": 483,
+    "casa_fofa": 5574,
     "moda": 3010,
-    "autocuidado": 698
+    "autocuidado": 699
    },
    "achados": 11
   },
   "101163": {
    "nivel": 2,
    "votos": {
-    "beleza": 15507,
-    "casa_fofa": 25580,
+    "beleza": 15571,
+    "casa_fofa": 25590,
     "moda": 19,
     "autocuidado": 1
    },
@@ -5220,7 +5220,7 @@
   "100664": {
    "nivel": 1,
    "votos": {
-    "beleza": 54106,
+    "beleza": 54468,
     "autocuidado": 5839,
     "casa_fofa": 24,
     "cabelo": 68
@@ -5229,7 +5229,7 @@
   "100905": {
    "nivel": 2,
    "votos": {
-    "beleza": 2163,
+    "beleza": 2171,
     "autocuidado": 352,
     "casa_fofa": 3,
     "cabelo": 1
@@ -5239,7 +5239,7 @@
   "100025": {
    "nivel": 1,
    "votos": {
-    "beleza": 129,
+    "beleza": 130,
     "autocuidado": 72,
     "casa_fofa": 139,
     "cabelo": 14117,
@@ -5269,20 +5269,20 @@
   "100001": {
    "nivel": 0,
    "votos": {
-    "beleza": 1626,
+    "beleza": 1666,
     "cabelo": 885,
-    "autocuidado": 49315,
-    "casa_fofa": 386,
+    "autocuidado": 49724,
+    "casa_fofa": 387,
     "moda": 177
    }
   },
   "100019": {
    "nivel": 1,
    "votos": {
-    "beleza": 1419,
+    "beleza": 1459,
     "cabelo": 816,
-    "autocuidado": 46343,
-    "casa_fofa": 50,
+    "autocuidado": 46752,
+    "casa_fofa": 51,
     "moda": 79
    }
   },
@@ -5299,11 +5299,11 @@
   "100721": {
    "nivel": 1,
    "votos": {
-    "beleza": 1923,
-    "cabelo": 346,
+    "beleza": 1926,
+    "cabelo": 350,
     "moda": 14235,
     "autocuidado": 94,
-    "casa_fofa": 44233
+    "casa_fofa": 44716
    }
   },
   "101256": {
@@ -5319,9 +5319,9 @@
   "100662": {
    "nivel": 1,
    "votos": {
-    "beleza": 35048,
+    "beleza": 35051,
     "autocuidado": 1160,
-    "moda": 14,
+    "moda": 15,
     "cabelo": 33,
     "casa_fofa": 14
    }
@@ -5339,9 +5339,9 @@
    "nivel": 1,
    "votos": {
     "beleza": 369,
-    "cabelo": 324,
+    "cabelo": 327,
     "casa_fofa": 4241,
-    "autocuidado": 226,
+    "autocuidado": 227,
     "moda": 1779
    }
   },
@@ -5350,7 +5350,7 @@
    "votos": {
     "beleza": 34,
     "moda": 1395,
-    "cabelo": 256,
+    "cabelo": 259,
     "autocuidado": 65,
     "casa_fofa": 1810
    },
@@ -5360,7 +5360,7 @@
    "nivel": 2,
    "votos": {
     "beleza": 1565,
-    "cabelo": 90634,
+    "cabelo": 90829,
     "moda": 455,
     "autocuidado": 391,
     "casa_fofa": 110
@@ -5370,8 +5370,8 @@
   "100886": {
    "nivel": 2,
    "votos": {
-    "beleza": 45574,
-    "autocuidado": 13652,
+    "beleza": 45734,
+    "autocuidado": 13737,
     "moda": 64,
     "cabelo": 43,
     "casa_fofa": 69
@@ -5384,17 +5384,17 @@
     "beleza": 68,
     "cabelo": 127,
     "casa_fofa": 123,
-    "autocuidado": 3005,
+    "autocuidado": 3047,
     "moda": 109
    }
   },
   "101260": {
    "nivel": 2,
    "votos": {
-    "beleza": 232,
+    "beleza": 233,
     "moda": 8856,
     "cabelo": 8,
-    "casa_fofa": 6222
+    "casa_fofa": 6680
    },
    "usos": 1,
    "ultimo_uso": "2026-10-13"
@@ -5402,7 +5402,7 @@
   "100891": {
    "nivel": 2,
    "votos": {
-    "beleza": 3023,
+    "beleza": 3039,
     "autocuidado": 579,
     "casa_fofa": 20,
     "cabelo": 3
@@ -5415,28 +5415,28 @@
    "nivel": 0,
    "votos": {
     "cabelo": 1399,
-    "casa_fofa": 3036,
-    "autocuidado": 5246,
+    "casa_fofa": 3160,
+    "autocuidado": 5252,
     "moda": 1280,
-    "beleza": 1254
+    "beleza": 1258
    }
   },
   "102249": {
    "nivel": 1,
    "votos": {
     "cabelo": 245,
-    "casa_fofa": 1747,
-    "autocuidado": 2695,
+    "casa_fofa": 1789,
+    "autocuidado": 2696,
     "moda": 631,
-    "beleza": 231
+    "beleza": 233
    }
   },
   "102521": {
    "nivel": 2,
    "votos": {
     "cabelo": 79,
-    "beleza": 70,
-    "casa_fofa": 80,
+    "beleza": 71,
+    "casa_fofa": 88,
     "moda": 28
    }
   },
@@ -5459,7 +5459,7 @@
    "votos": {
     "cabelo": 662,
     "casa_fofa": 50,
-    "autocuidado": 203,
+    "autocuidado": 206,
     "moda": 108,
     "beleza": 30
    }
@@ -5484,27 +5484,27 @@
    "nivel": 0,
    "votos": {
     "cabelo": 3040,
-    "casa_fofa": 1801,
-    "moda": 3930,
+    "casa_fofa": 1866,
+    "moda": 3931,
     "autocuidado": 264,
-    "beleza": 2642
+    "beleza": 2645
    }
   },
   "100075": {
    "nivel": 1,
    "votos": {
     "cabelo": 3032,
-    "casa_fofa": 1781,
-    "moda": 3519,
+    "casa_fofa": 1846,
+    "moda": 3520,
     "autocuidado": 263,
-    "beleza": 2572
+    "beleza": 2575
    }
   },
   "100290": {
    "nivel": 2,
    "votos": {
     "cabelo": 2503,
-    "casa_fofa": 116,
+    "casa_fofa": 163,
     "moda": 1260,
     "beleza": 21,
     "autocuidado": 1
@@ -5513,9 +5513,9 @@
   "100038": {
    "nivel": 1,
    "votos": {
-    "cabelo": 330,
+    "cabelo": 333,
     "autocuidado": 1658,
-    "casa_fofa": 2915,
+    "casa_fofa": 2916,
     "moda": 76,
     "beleza": 144
    }
@@ -5524,7 +5524,7 @@
    "nivel": 2,
    "votos": {
     "cabelo": 63,
-    "casa_fofa": 687
+    "casa_fofa": 688
    },
    "achados": 1
   },
@@ -5532,7 +5532,7 @@
    "nivel": 1,
    "votos": {
     "cabelo": 618,
-    "casa_fofa": 9207,
+    "casa_fofa": 9214,
     "moda": 228,
     "autocuidado": 378,
     "beleza": 2059
@@ -5563,7 +5563,7 @@
     "cabelo": 42,
     "casa_fofa": 393,
     "moda": 3,
-    "beleza": 59
+    "beleza": 60
    }
   },
   "101225": {
@@ -5579,10 +5579,10 @@
   "100632": {
    "nivel": 0,
    "votos": {
-    "cabelo": 1785,
-    "casa_fofa": 5092,
-    "autocuidado": 4633,
-    "beleza": 1637,
+    "cabelo": 1827,
+    "casa_fofa": 5107,
+    "autocuidado": 4664,
+    "beleza": 1638,
     "moda": 2042
    }
   },
@@ -5591,7 +5591,7 @@
    "votos": {
     "cabelo": 13,
     "moda": 17,
-    "casa_fofa": 40,
+    "casa_fofa": 41,
     "autocuidado": 15,
     "beleza": 4
    }
@@ -5625,8 +5625,8 @@
    "nivel": 0,
    "votos": {
     "cabelo": 3719,
-    "moda": 7558,
-    "autocuidado": 2918,
+    "moda": 7609,
+    "autocuidado": 2956,
     "beleza": 69,
     "casa_fofa": 121
    }
@@ -5635,8 +5635,8 @@
    "nivel": 1,
    "votos": {
     "cabelo": 3708,
-    "moda": 4495,
-    "autocuidado": 1370,
+    "moda": 4517,
+    "autocuidado": 1408,
     "casa_fofa": 98,
     "beleza": 33
    }
@@ -5669,10 +5669,10 @@
    "nivel": 0,
    "votos": {
     "cabelo": 30,
-    "autocuidado": 608,
-    "moda": 39781,
+    "autocuidado": 615,
+    "moda": 39791,
     "beleza": 105,
-    "casa_fofa": 291
+    "casa_fofa": 315
    }
   },
   "100090": {
@@ -5721,10 +5721,10 @@
    "nivel": 0,
    "votos": {
     "cabelo": 308,
-    "casa_fofa": 1475,
+    "casa_fofa": 1577,
     "autocuidado": 49,
     "moda": 77,
-    "beleza": 75
+    "beleza": 76
    }
   },
   "101934": {
@@ -5751,7 +5751,7 @@
    "votos": {
     "cabelo": 15,
     "autocuidado": 9,
-    "casa_fofa": 36,
+    "casa_fofa": 38,
     "moda": 2
    }
   },
@@ -5786,7 +5786,7 @@
    "votos": {
     "cabelo": 24,
     "moda": 11,
-    "autocuidado": 68,
+    "autocuidado": 69,
     "casa_fofa": 104,
     "beleza": 1
    }
@@ -5796,7 +5796,7 @@
    "votos": {
     "cabelo": 24,
     "moda": 11,
-    "autocuidado": 49,
+    "autocuidado": 50,
     "casa_fofa": 2,
     "beleza": 1
    }
@@ -5835,7 +5835,7 @@
     "cabelo": 194,
     "moda": 195,
     "beleza": 9,
-    "casa_fofa": 152,
+    "casa_fofa": 155,
     "autocuidado": 4
    }
   },
@@ -5845,7 +5845,7 @@
     "cabelo": 12,
     "casa_fofa": 256,
     "autocuidado": 76,
-    "beleza": 996,
+    "beleza": 997,
     "moda": 40
    }
   },
@@ -5853,7 +5853,7 @@
    "nivel": 2,
    "votos": {
     "cabelo": 215,
-    "casa_fofa": 6,
+    "casa_fofa": 40,
     "moda": 11
    }
   },
@@ -5881,9 +5881,9 @@
    "nivel": 1,
    "votos": {
     "cabelo": 176,
-    "casa_fofa": 443,
+    "casa_fofa": 505,
     "moda": 86,
-    "beleza": 112,
+    "beleza": 113,
     "autocuidado": 48
    }
   },
@@ -5892,7 +5892,7 @@
    "votos": {
     "cabelo": 26,
     "moda": 22,
-    "casa_fofa": 23,
+    "casa_fofa": 62,
     "beleza": 3
    }
   },
@@ -5910,7 +5910,7 @@
     "cabelo": 51,
     "moda": 3195,
     "autocuidado": 40,
-    "casa_fofa": 8475,
+    "casa_fofa": 8483,
     "beleza": 664
    },
    "usos": 1,
@@ -5921,9 +5921,9 @@
    "nivel": 1,
    "votos": {
     "cabelo": 66,
-    "autocuidado": 1880,
-    "casa_fofa": 305,
-    "beleza": 346,
+    "autocuidado": 1881,
+    "casa_fofa": 321,
+    "beleza": 347,
     "moda": 317
    }
   },
@@ -5940,7 +5940,7 @@
    "nivel": 1,
    "votos": {
     "cabelo": 32,
-    "moda": 6359,
+    "moda": 6468,
     "beleza": 20,
     "autocuidado": 7,
     "casa_fofa": 2
@@ -6021,7 +6021,7 @@
    "nivel": 2,
    "votos": {
     "cabelo": 22,
-    "casa_fofa": 153,
+    "casa_fofa": 154,
     "beleza": 82,
     "autocuidado": 3,
     "moda": 1
@@ -6041,7 +6041,7 @@
    "votos": {
     "cabelo": 128,
     "moda": 14,
-    "casa_fofa": 6
+    "casa_fofa": 12
    }
   },
   "102540": {
@@ -6054,7 +6054,7 @@
    "nivel": 0,
    "votos": {
     "cabelo": 45,
-    "casa_fofa": 382,
+    "casa_fofa": 384,
     "beleza": 30,
     "autocuidado": 675,
     "moda": 45
@@ -6065,7 +6065,7 @@
    "votos": {
     "cabelo": 26,
     "beleza": 14,
-    "casa_fofa": 42
+    "casa_fofa": 44
    }
   },
   "101434": {
@@ -6080,7 +6080,7 @@
     "cabelo": 21,
     "beleza": 28,
     "moda": 34,
-    "casa_fofa": 8,
+    "casa_fofa": 10,
     "autocuidado": 7
    }
   },
@@ -6214,7 +6214,7 @@
    "votos": {
     "cabelo": 8,
     "moda": 76,
-    "casa_fofa": 895,
+    "casa_fofa": 902,
     "autocuidado": 2,
     "beleza": 1
    }
@@ -6223,9 +6223,9 @@
    "nivel": 1,
    "votos": {
     "cabelo": 592,
-    "casa_fofa": 526,
-    "autocuidado": 1073,
-    "moda": 2327,
+    "casa_fofa": 528,
+    "autocuidado": 1080,
+    "moda": 2328,
     "beleza": 543
    }
   },
@@ -6233,7 +6233,7 @@
    "nivel": 2,
    "votos": {
     "cabelo": 44,
-    "autocuidado": 233,
+    "autocuidado": 240,
     "casa_fofa": 348,
     "moda": 1398,
     "beleza": 193
@@ -6252,9 +6252,9 @@
    "nivel": 2,
    "votos": {
     "cabelo": 41,
-    "casa_fofa": 200,
+    "casa_fofa": 225,
     "moda": 175,
-    "autocuidado": 2101,
+    "autocuidado": 2102,
     "beleza": 41
    }
   },
@@ -6271,7 +6271,7 @@
    "nivel": 2,
    "votos": {
     "cabelo": 1,
-    "casa_fofa": 4
+    "casa_fofa": 5
    }
   },
   "101497": {
@@ -6301,9 +6301,9 @@
   "100137": {
    "nivel": 2,
    "votos": {
-    "autocuidado": 45386,
+    "autocuidado": 45795,
     "casa_fofa": 13,
-    "beleza": 744,
+    "beleza": 749,
     "cabelo": 41,
     "moda": 24
    },
@@ -6324,7 +6324,8 @@
     "moda": 5083,
     "autocuidado": 35,
     "casa_fofa": 10,
-    "beleza": 2
+    "beleza": 2,
+    "cabelo": 2
    }
   },
   "100062": {
@@ -6358,7 +6359,7 @@
     "casa_fofa": 17,
     "autocuidado": 127,
     "cabelo": 2,
-    "moda": 30,
+    "moda": 31,
     "beleza": 4
    }
   },
@@ -6367,7 +6368,7 @@
    "votos": {
     "casa_fofa": 444,
     "autocuidado": 238,
-    "cabelo": 1112,
+    "cabelo": 1119,
     "moda": 647,
     "beleza": 75
    }
@@ -6419,7 +6420,7 @@
   "100710": {
    "nivel": 1,
    "votos": {
-    "casa_fofa": 271,
+    "casa_fofa": 280,
     "cabelo": 8951,
     "autocuidado": 1417,
     "beleza": 16,
@@ -6439,17 +6440,17 @@
   "100684": {
    "nivel": 1,
    "votos": {
-    "casa_fofa": 4120,
+    "casa_fofa": 4133,
     "autocuidado": 276,
     "moda": 881,
-    "cabelo": 192,
+    "cabelo": 193,
     "beleza": 669
    }
   },
   "101008": {
    "nivel": 2,
    "votos": {
-    "casa_fofa": 2895,
+    "casa_fofa": 2904,
     "autocuidado": 101,
     "moda": 64,
     "cabelo": 76,
@@ -6459,10 +6460,10 @@
   "100709": {
    "nivel": 1,
    "votos": {
-    "casa_fofa": 3705,
+    "casa_fofa": 3706,
     "autocuidado": 2185,
-    "beleza": 1250,
-    "cabelo": 1186,
+    "beleza": 1251,
+    "cabelo": 1188,
     "moda": 80
    }
   },
@@ -6501,16 +6502,16 @@
    "votos": {
     "moda": 7405,
     "cabelo": 13,
-    "casa_fofa": 22,
+    "casa_fofa": 24,
     "beleza": 3
    }
   },
   "100017": {
    "nivel": 0,
    "votos": {
-    "moda": 26437,
+    "moda": 26728,
     "casa_fofa": 192,
-    "cabelo": 225,
+    "cabelo": 226,
     "beleza": 64,
     "autocuidado": 342
    }
@@ -6526,7 +6527,7 @@
    "nivel": 0,
    "votos": {
     "moda": 9268,
-    "casa_fofa": 154,
+    "casa_fofa": 166,
     "beleza": 1,
     "cabelo": 7,
     "autocuidado": 4
@@ -6536,15 +6537,15 @@
    "nivel": 1,
    "votos": {
     "moda": 6947,
-    "casa_fofa": 27
+    "casa_fofa": 29
    }
   },
   "100029": {
    "nivel": 1,
    "votos": {
-    "moda": 17041,
+    "moda": 17042,
     "autocuidado": 130,
-    "casa_fofa": 72,
+    "casa_fofa": 74,
     "beleza": 18,
     "cabelo": 1
    }
@@ -6566,7 +6567,7 @@
   "100021": {
    "nivel": 1,
    "votos": {
-    "moda": 3586,
+    "moda": 3936,
     "cabelo": 10,
     "casa_fofa": 19,
     "beleza": 5,
@@ -6583,7 +6584,7 @@
   "100675": {
    "nivel": 1,
    "votos": {
-    "autocuidado": 672,
+    "autocuidado": 675,
     "casa_fofa": 259,
     "cabelo": 1018,
     "moda": 111,
@@ -6601,7 +6602,7 @@
    "nivel": 2,
    "votos": {
     "autocuidado": 83,
-    "beleza": 12361,
+    "beleza": 12362,
     "moda": 8,
     "cabelo": 6,
     "casa_fofa": 9
@@ -6636,7 +6637,7 @@
    "nivel": 1,
    "votos": {
     "autocuidado": 24,
-    "cabelo": 24,
+    "cabelo": 25,
     "casa_fofa": 114,
     "beleza": 163,
     "moda": 13
@@ -6653,16 +6654,16 @@
    "nivel": 1,
    "votos": {
     "autocuidado": 9666,
-    "beleza": 1875,
+    "beleza": 1876,
     "cabelo": 83,
-    "casa_fofa": 48
+    "casa_fofa": 50
    }
   },
   "102007": {
    "nivel": 2,
    "votos": {
     "autocuidado": 3708,
-    "beleza": 777,
+    "beleza": 778,
     "casa_fofa": 1,
     "cabelo": 6
    },
@@ -6672,7 +6673,7 @@
    "nivel": 1,
    "votos": {
     "autocuidado": 148,
-    "cabelo": 985,
+    "cabelo": 992,
     "beleza": 7,
     "moda": 1
    }
@@ -6681,7 +6682,7 @@
    "nivel": 2,
    "votos": {
     "autocuidado": 141,
-    "cabelo": 943,
+    "cabelo": 950,
     "beleza": 2
    }
   },
@@ -6690,7 +6691,7 @@
    "votos": {
     "autocuidado": 702,
     "beleza": 943,
-    "cabelo": 35,
+    "cabelo": 36,
     "casa_fofa": 43,
     "moda": 1
    }
@@ -6698,9 +6699,9 @@
   "102239": {
    "nivel": 2,
    "votos": {
-    "autocuidado": 1874,
-    "casa_fofa": 110,
-    "beleza": 173,
+    "autocuidado": 1875,
+    "casa_fofa": 112,
+    "beleza": 174,
     "moda": 14,
     "cabelo": 15
    }
@@ -6721,7 +6722,7 @@
     "autocuidado": 132,
     "cabelo": 29,
     "moda": 87,
-    "casa_fofa": 281
+    "casa_fofa": 284
    }
   },
   "101217": {
@@ -6744,7 +6745,7 @@
    "nivel": 1,
    "votos": {
     "autocuidado": 578,
-    "moda": 1805,
+    "moda": 1834,
     "casa_fofa": 1
    }
   },
@@ -6776,9 +6777,9 @@
   "100658": {
    "nivel": 1,
    "votos": {
-    "beleza": 33644,
+    "beleza": 33646,
     "autocuidado": 14467,
-    "cabelo": 897,
+    "cabelo": 935,
     "moda": 254,
     "casa_fofa": 431
    }
@@ -6795,7 +6796,7 @@
   "100139": {
    "nivel": 2,
    "votos": {
-    "beleza": 33,
+    "beleza": 34,
     "autocuidado": 178,
     "moda": 12,
     "casa_fofa": 1,
@@ -6815,9 +6816,9 @@
    "nivel": 0,
    "votos": {
     "beleza": 430,
-    "cabelo": 100,
-    "casa_fofa": 3205,
-    "autocuidado": 1347,
+    "cabelo": 101,
+    "casa_fofa": 3336,
+    "autocuidado": 1350,
     "moda": 4182
    }
   },
@@ -6826,9 +6827,9 @@
    "votos": {
     "beleza": 185,
     "moda": 1084,
-    "casa_fofa": 217,
+    "casa_fofa": 220,
     "autocuidado": 159,
-    "cabelo": 9
+    "cabelo": 10
    }
   },
   "101370": {
@@ -6836,7 +6837,7 @@
    "votos": {
     "beleza": 96,
     "moda": 1077,
-    "casa_fofa": 128,
+    "casa_fofa": 131,
     "autocuidado": 159,
     "cabelo": 7
    }
@@ -6844,16 +6845,16 @@
   "100665": {
    "nivel": 1,
    "votos": {
-    "beleza": 2198,
+    "beleza": 2200,
     "autocuidado": 856,
-    "cabelo": 134,
+    "cabelo": 139,
     "moda": 7
    }
   },
   "100896": {
    "nivel": 2,
    "votos": {
-    "beleza": 8795,
+    "beleza": 8903,
     "autocuidado": 175
    },
    "usos": 1,
@@ -6879,9 +6880,9 @@
   "100660": {
    "nivel": 1,
    "votos": {
-    "cabelo": 404,
+    "cabelo": 405,
     "beleza": 565,
-    "autocuidado": 315,
+    "autocuidado": 316,
     "casa_fofa": 50,
     "moda": 2
    }
@@ -6889,7 +6890,7 @@
   "100877": {
    "nivel": 2,
    "votos": {
-    "cabelo": 381,
+    "cabelo": 382,
     "beleza": 238,
     "casa_fofa": 50,
     "autocuidado": 211,
@@ -6899,7 +6900,7 @@
   "100659": {
    "nivel": 1,
    "votos": {
-    "cabelo": 11407,
+    "cabelo": 12122,
     "casa_fofa": 9,
     "moda": 31,
     "autocuidado": 252,
@@ -6909,7 +6910,7 @@
   "100871": {
    "nivel": 2,
    "votos": {
-    "cabelo": 6297,
+    "cabelo": 6805,
     "beleza": 249,
     "autocuidado": 55
    },
@@ -6918,7 +6919,7 @@
   "100874": {
    "nivel": 2,
    "votos": {
-    "cabelo": 568,
+    "cabelo": 583,
     "beleza": 30,
     "autocuidado": 11
    }
@@ -6926,7 +6927,7 @@
   "100178": {
    "nivel": 2,
    "votos": {
-    "cabelo": 111,
+    "cabelo": 112,
     "autocuidado": 548,
     "beleza": 42,
     "casa_fofa": 208,
@@ -6936,7 +6937,7 @@
   "100873": {
    "nivel": 2,
    "votos": {
-    "cabelo": 2274,
+    "cabelo": 2450,
     "casa_fofa": 9,
     "moda": 30,
     "beleza": 558,
@@ -6947,8 +6948,8 @@
    "nivel": 1,
    "votos": {
     "cabelo": 41,
-    "autocuidado": 206,
-    "casa_fofa": 1190,
+    "autocuidado": 208,
+    "casa_fofa": 1286,
     "moda": 265,
     "beleza": 6
    }
@@ -6958,7 +6959,7 @@
    "votos": {
     "cabelo": 21,
     "moda": 17,
-    "casa_fofa": 13,
+    "casa_fofa": 14,
     "beleza": 4
    }
   },
@@ -6973,8 +6974,8 @@
   "100732": {
    "nivel": 1,
    "votos": {
-    "casa_fofa": 1584,
-    "autocuidado": 645,
+    "casa_fofa": 1614,
+    "autocuidado": 646,
     "moda": 1332,
     "beleza": 161,
     "cabelo": 10
@@ -7011,7 +7012,7 @@
    "nivel": 1,
    "votos": {
     "casa_fofa": 44,
-    "autocuidado": 1919,
+    "autocuidado": 1943,
     "moda": 804,
     "cabelo": 4
    }
@@ -7105,7 +7106,7 @@
   "100639": {
    "nivel": 0,
    "votos": {
-    "casa_fofa": 2165,
+    "casa_fofa": 2213,
     "beleza": 88,
     "moda": 1250,
     "autocuidado": 123,
@@ -7115,7 +7116,7 @@
   "100744": {
    "nivel": 1,
    "votos": {
-    "casa_fofa": 121,
+    "casa_fofa": 138,
     "moda": 69,
     "cabelo": 6,
     "autocuidado": 1
@@ -7150,7 +7151,7 @@
   "100737": {
    "nivel": 1,
    "votos": {
-    "casa_fofa": 1027,
+    "casa_fofa": 1041,
     "moda": 69,
     "autocuidado": 32,
     "cabelo": 6,
@@ -7167,7 +7168,7 @@
   "100036": {
    "nivel": 1,
    "votos": {
-    "casa_fofa": 43,
+    "casa_fofa": 46,
     "moda": 216,
     "cabelo": 32,
     "beleza": 120,
@@ -7196,7 +7197,7 @@
   "100743": {
    "nivel": 1,
    "votos": {
-    "casa_fofa": 23,
+    "casa_fofa": 24,
     "beleza": 18,
     "moda": 107,
     "cabelo": 7,
@@ -7216,7 +7217,7 @@
    "nivel": 2,
    "votos": {
     "casa_fofa": 36,
-    "moda": 219,
+    "moda": 220,
     "beleza": 1
    }
   },
@@ -7233,9 +7234,9 @@
   "102248": {
    "nivel": 2,
    "votos": {
-    "casa_fofa": 414,
+    "casa_fofa": 430,
     "moda": 22,
-    "beleza": 98,
+    "beleza": 99,
     "autocuidado": 47,
     "cabelo": 10
    }
@@ -7243,7 +7244,7 @@
   "102226": {
    "nivel": 2,
    "votos": {
-    "casa_fofa": 22,
+    "casa_fofa": 30,
     "beleza": 46,
     "cabelo": 3,
     "moda": 17,
@@ -7302,7 +7303,7 @@
    "votos": {
     "cabelo": 37,
     "autocuidado": 292,
-    "casa_fofa": 40,
+    "casa_fofa": 42,
     "beleza": 21
    }
   },
@@ -7310,9 +7311,9 @@
    "nivel": 2,
    "votos": {
     "moda": 218,
-    "casa_fofa": 4213,
-    "beleza": 816,
-    "cabelo": 7,
+    "casa_fofa": 4224,
+    "beleza": 818,
+    "cabelo": 8,
     "autocuidado": 4
    },
    "achados": 2
@@ -7321,7 +7322,7 @@
    "nivel": 1,
    "votos": {
     "moda": 638,
-    "casa_fofa": 127,
+    "casa_fofa": 137,
     "beleza": 1,
     "cabelo": 7,
     "autocuidado": 4
@@ -7331,7 +7332,7 @@
    "nivel": 2,
    "votos": {
     "moda": 150,
-    "casa_fofa": 81
+    "casa_fofa": 89
    }
   },
   "101259": {
@@ -7358,9 +7359,9 @@
   "100030": {
    "nivel": 1,
    "votos": {
-    "moda": 13925,
-    "beleza": 144,
-    "casa_fofa": 140,
+    "moda": 14371,
+    "beleza": 146,
+    "casa_fofa": 144,
     "cabelo": 81,
     "autocuidado": 3
    }
@@ -7368,8 +7369,8 @@
   "100153": {
    "nivel": 2,
    "votos": {
-    "moda": 211,
-    "casa_fofa": 83,
+    "moda": 215,
+    "casa_fofa": 87,
     "beleza": 10,
     "cabelo": 32
    }
@@ -7378,9 +7379,9 @@
    "nivel": 2,
    "votos": {
     "moda": 199,
-    "casa_fofa": 3902,
+    "casa_fofa": 3905,
     "beleza": 171,
-    "cabelo": 206,
+    "cabelo": 209,
     "autocuidado": 45
    },
    "achados": 2
@@ -7390,7 +7391,7 @@
    "votos": {
     "moda": 31,
     "beleza": 57,
-    "casa_fofa": 15,
+    "casa_fofa": 16,
     "autocuidado": 119
    }
   },
@@ -7399,7 +7400,7 @@
    "votos": {
     "moda": 40,
     "beleza": 73,
-    "casa_fofa": 267,
+    "casa_fofa": 268,
     "cabelo": 332,
     "autocuidado": 11
    }
@@ -7415,7 +7416,7 @@
   "100093": {
    "nivel": 1,
    "votos": {
-    "autocuidado": 200,
+    "autocuidado": 201,
     "moda": 4251,
     "beleza": 2
    }
@@ -7423,21 +7424,21 @@
   "100950": {
    "nivel": 2,
    "votos": {
-    "autocuidado": 687,
+    "autocuidado": 711,
     "moda": 196
    }
   },
   "102549": {
    "nivel": 2,
    "votos": {
-    "autocuidado": 195,
+    "autocuidado": 198,
     "moda": 5
    }
   },
   "100094": {
    "nivel": 1,
    "votos": {
-    "autocuidado": 80,
+    "autocuidado": 85,
     "moda": 3933,
     "casa_fofa": 6,
     "cabelo": 1
@@ -7446,30 +7447,30 @@
   "100533": {
    "nivel": 0,
    "votos": {
-    "autocuidado": 89,
-    "moda": 6060,
-    "casa_fofa": 28,
+    "autocuidado": 92,
+    "moda": 6072,
+    "casa_fofa": 29,
     "beleza": 11
    }
   },
   "100565": {
    "nivel": 1,
    "votos": {
-    "autocuidado": 36,
+    "autocuidado": 38,
     "moda": 185
    }
   },
   "100606": {
    "nivel": 2,
    "votos": {
-    "autocuidado": 36,
+    "autocuidado": 38,
     "moda": 130
    }
   },
   "100088": {
    "nivel": 1,
    "votos": {
-    "autocuidado": 28,
+    "autocuidado": 29,
     "casa_fofa": 22,
     "moda": 24,
     "cabelo": 6,
@@ -7479,8 +7480,8 @@
   "100682": {
    "nivel": 1,
    "votos": {
-    "autocuidado": 534,
-    "beleza": 757,
+    "autocuidado": 537,
+    "beleza": 758,
     "moda": 4,
     "cabelo": 26
    }
@@ -7488,7 +7489,7 @@
   "101000": {
    "nivel": 2,
    "votos": {
-    "autocuidado": 353,
+    "autocuidado": 356,
     "moda": 3,
     "cabelo": 4
    }
@@ -7496,7 +7497,7 @@
   "101360": {
    "nivel": 2,
    "votos": {
-    "autocuidado": 207,
+    "autocuidado": 208,
     "beleza": 11,
     "casa_fofa": 62,
     "moda": 13,
@@ -7507,7 +7508,7 @@
    "nivel": 1,
    "votos": {
     "autocuidado": 243,
-    "cabelo": 482,
+    "cabelo": 523,
     "casa_fofa": 131,
     "moda": 34,
     "beleza": 116
@@ -7524,7 +7525,7 @@
   "100089": {
    "nivel": 1,
    "votos": {
-    "autocuidado": 71,
+    "autocuidado": 72,
     "moda": 1869,
     "casa_fofa": 6,
     "beleza": 1
@@ -7541,8 +7542,8 @@
   "101026": {
    "nivel": 2,
    "votos": {
-    "autocuidado": 890,
-    "moda": 872,
+    "autocuidado": 928,
+    "moda": 888,
     "casa_fofa": 16,
     "beleza": 2
    }
@@ -7550,7 +7551,7 @@
   "100953": {
    "nivel": 2,
    "votos": {
-    "autocuidado": 139,
+    "autocuidado": 142,
     "cabelo": 235,
     "beleza": 14,
     "casa_fofa": 20,
@@ -7560,7 +7561,7 @@
   "100564": {
    "nivel": 1,
    "votos": {
-    "autocuidado": 50,
+    "autocuidado": 51,
     "moda": 415
    }
   },
@@ -7575,8 +7576,8 @@
   "100676": {
    "nivel": 1,
    "votos": {
-    "autocuidado": 287,
-    "casa_fofa": 86,
+    "autocuidado": 288,
+    "casa_fofa": 87,
     "moda": 10,
     "cabelo": 14,
     "beleza": 14
@@ -7586,7 +7587,7 @@
    "nivel": 2,
    "votos": {
     "autocuidado": 79,
-    "casa_fofa": 78,
+    "casa_fofa": 79,
     "cabelo": 6,
     "beleza": 14,
     "moda": 8
@@ -7605,15 +7606,15 @@
    "nivel": 1,
    "votos": {
     "autocuidado": 114,
-    "moda": 20614,
+    "moda": 20624,
     "casa_fofa": 62
    }
   },
   "101373": {
    "nivel": 2,
    "votos": {
-    "autocuidado": 43,
-    "casa_fofa": 782
+    "autocuidado": 45,
+    "casa_fofa": 866
    }
   },
   "101359": {
@@ -7630,7 +7631,7 @@
    "nivel": 1,
    "votos": {
     "autocuidado": 13,
-    "casa_fofa": 1151,
+    "casa_fofa": 1252,
     "cabelo": 26,
     "moda": 17,
     "beleza": 24
@@ -7640,7 +7641,7 @@
    "nivel": 2,
    "votos": {
     "autocuidado": 13,
-    "casa_fofa": 164,
+    "casa_fofa": 174,
     "cabelo": 18,
     "moda": 17,
     "beleza": 24
@@ -7649,7 +7650,7 @@
   "100963": {
    "nivel": 2,
    "votos": {
-    "autocuidado": 26,
+    "autocuidado": 27,
     "moda": 2,
     "cabelo": 8
    }
@@ -7657,7 +7658,7 @@
   "101156": {
    "nivel": 2,
    "votos": {
-    "casa_fofa": 10111,
+    "casa_fofa": 10113,
     "autocuidado": 150,
     "moda": 4,
     "cabelo": 32,
@@ -7676,10 +7677,10 @@
   "100285": {
    "nivel": 2,
    "votos": {
-    "casa_fofa": 639,
+    "casa_fofa": 646,
     "autocuidado": 110,
     "cabelo": 73,
-    "beleza": 233
+    "beleza": 235
    },
    "achados": 1
   },
@@ -7696,7 +7697,7 @@
   "101394": {
    "nivel": 2,
    "votos": {
-    "casa_fofa": 116,
+    "casa_fofa": 119,
     "moda": 19,
     "autocuidado": 4,
     "beleza": 1
@@ -7705,7 +7706,7 @@
   "101392": {
    "nivel": 2,
    "votos": {
-    "casa_fofa": 88,
+    "casa_fofa": 89,
     "autocuidado": 1,
     "moda": 7
    }
@@ -7713,7 +7714,7 @@
   "101012": {
    "nivel": 2,
    "votos": {
-    "casa_fofa": 180,
+    "casa_fofa": 181,
     "moda": 386,
     "beleza": 14,
     "cabelo": 13,
@@ -7723,7 +7724,7 @@
   "100898": {
    "nivel": 2,
    "votos": {
-    "beleza": 11870,
+    "beleza": 11940,
     "autocuidado": 2316,
     "cabelo": 24
    },
@@ -7732,7 +7733,7 @@
   "100899": {
    "nivel": 2,
    "votos": {
-    "beleza": 6587,
+    "beleza": 6614,
     "autocuidado": 660,
     "cabelo": 11
    },
@@ -7741,7 +7742,7 @@
   "100893": {
    "nivel": 2,
    "votos": {
-    "beleza": 9625,
+    "beleza": 9720,
     "autocuidado": 981,
     "cabelo": 11
    },
@@ -7750,7 +7751,7 @@
   "100901": {
    "nivel": 2,
    "votos": {
-    "beleza": 3229,
+    "beleza": 3243,
     "autocuidado": 57,
     "cabelo": 2
    },
@@ -7761,14 +7762,14 @@
   "100904": {
    "nivel": 2,
    "votos": {
-    "beleza": 2652,
+    "beleza": 2656,
     "autocuidado": 264
    }
   },
   "100900": {
    "nivel": 2,
    "votos": {
-    "beleza": 1382,
+    "beleza": 1387,
     "autocuidado": 113,
     "cabelo": 7
    }
@@ -7776,14 +7777,14 @@
   "100897": {
    "nivel": 2,
    "votos": {
-    "beleza": 2570,
+    "beleza": 2572,
     "autocuidado": 127
    }
   },
   "100892": {
    "nivel": 2,
    "votos": {
-    "beleza": 515,
+    "beleza": 526,
     "casa_fofa": 1,
     "autocuidado": 26,
     "cabelo": 1
@@ -7793,7 +7794,7 @@
   "100997": {
    "nivel": 2,
    "votos": {
-    "beleza": 755,
+    "beleza": 756,
     "moda": 1,
     "autocuidado": 112
    }
@@ -7801,7 +7802,7 @@
   "100895": {
    "nivel": 2,
    "votos": {
-    "beleza": 526,
+    "beleza": 528,
     "autocuidado": 26,
     "cabelo": 2
    }
@@ -7818,7 +7819,7 @@
   "100532": {
    "nivel": 0,
    "votos": {
-    "moda": 18577,
+    "moda": 18793,
     "autocuidado": 6784,
     "beleza": 19,
     "cabelo": 4,
@@ -7828,7 +7829,7 @@
   "100562": {
    "nivel": 1,
    "votos": {
-    "moda": 466,
+    "moda": 468,
     "autocuidado": 384,
     "cabelo": 4,
     "casa_fofa": 9
@@ -7847,7 +7848,7 @@
     "moda": 32,
     "beleza": 5960,
     "autocuidado": 41,
-    "cabelo": 6
+    "cabelo": 8
    }
   },
   "100096": {
@@ -7855,7 +7856,7 @@
    "votos": {
     "moda": 2355,
     "autocuidado": 48,
-    "casa_fofa": 134,
+    "casa_fofa": 150,
     "beleza": 3,
     "cabelo": 1
    }
@@ -7865,7 +7866,7 @@
    "votos": {
     "moda": 724,
     "autocuidado": 48,
-    "casa_fofa": 32,
+    "casa_fofa": 33,
     "beleza": 3
    }
   },
@@ -7897,7 +7898,7 @@
    "votos": {
     "moda": 1951,
     "beleza": 92,
-    "casa_fofa": 65,
+    "casa_fofa": 73,
     "autocuidado": 52,
     "cabelo": 7
    }
@@ -7932,7 +7933,7 @@
    "nivel": 2,
    "votos": {
     "moda": 651,
-    "casa_fofa": 26,
+    "casa_fofa": 41,
     "cabelo": 1
    }
   },
@@ -7976,7 +7977,7 @@
    "nivel": 2,
    "votos": {
     "moda": 217,
-    "casa_fofa": 5,
+    "casa_fofa": 10,
     "autocuidado": 2,
     "cabelo": 1
    }
@@ -7984,7 +7985,7 @@
   "100570": {
    "nivel": 1,
    "votos": {
-    "moda": 715,
+    "moda": 727,
     "autocuidado": 1,
     "casa_fofa": 3
    }
@@ -7999,14 +8000,14 @@
   "100561": {
    "nivel": 1,
    "votos": {
-    "moda": 13238,
+    "moda": 13425,
     "autocuidado": 6369
    }
   },
   "100597": {
    "nivel": 2,
    "votos": {
-    "moda": 464
+    "moda": 467
    },
    "achados": 1
   },
@@ -8019,7 +8020,7 @@
   "100594": {
    "nivel": 2,
    "votos": {
-    "moda": 3426,
+    "moda": 3456,
     "autocuidado": 111
    }
   },
@@ -8045,20 +8046,20 @@
    "nivel": 2,
    "votos": {
     "moda": 1112,
-    "casa_fofa": 19,
+    "casa_fofa": 22,
     "autocuidado": 1
    }
   },
   "100101": {
    "nivel": 1,
    "votos": {
-    "moda": 130
+    "moda": 135
    }
   },
   "100360": {
    "nivel": 2,
    "votos": {
-    "moda": 99
+    "moda": 104
    }
   },
   "100342": {
@@ -8078,14 +8079,14 @@
    "nivel": 1,
    "votos": {
     "moda": 1869,
-    "casa_fofa": 24
+    "casa_fofa": 25
    }
   },
   "100608": {
    "nivel": 2,
    "votos": {
     "moda": 384,
-    "casa_fofa": 17
+    "casa_fofa": 18
    }
   },
   "100109": {
@@ -8118,8 +8119,8 @@
   "100867": {
    "nivel": 2,
    "votos": {
-    "beleza": 32450,
-    "cabelo": 864,
+    "beleza": 32452,
+    "cabelo": 902,
     "autocuidado": 12048,
     "moda": 194,
     "casa_fofa": 431
@@ -8132,7 +8133,7 @@
     "beleza": 66,
     "autocuidado": 66,
     "moda": 888,
-    "casa_fofa": 585,
+    "casa_fofa": 597,
     "cabelo": 120
    }
   },
@@ -8178,7 +8179,7 @@
    "votos": {
     "cabelo": 495,
     "moda": 186,
-    "beleza": 100,
+    "beleza": 101,
     "casa_fofa": 8,
     "autocuidado": 17
    }
@@ -8187,14 +8188,14 @@
    "nivel": 2,
    "votos": {
     "cabelo": 50,
-    "casa_fofa": 18,
+    "casa_fofa": 22,
     "moda": 9
    }
   },
   "100037": {
    "nivel": 1,
    "votos": {
-    "casa_fofa": 7397,
+    "casa_fofa": 7518,
     "autocuidado": 281,
     "beleza": 3,
     "cabelo": 4
@@ -8203,7 +8204,7 @@
   "100168": {
    "nivel": 2,
    "votos": {
-    "casa_fofa": 6659,
+    "casa_fofa": 6766,
     "autocuidado": 277,
     "beleza": 1,
     "cabelo": 2
@@ -8254,7 +8255,7 @@
   "100170": {
    "nivel": 2,
    "votos": {
-    "casa_fofa": 704,
+    "casa_fofa": 718,
     "cabelo": 2,
     "autocuidado": 4
    },
@@ -8298,7 +8299,8 @@
    "nivel": 2,
    "votos": {
     "moda": 111,
-    "cabelo": 1
+    "cabelo": 1,
+    "casa_fofa": 2
    }
   },
   "100569": {
@@ -8317,7 +8319,7 @@
   "100032": {
    "nivel": 1,
    "votos": {
-    "moda": 5802,
+    "moda": 5940,
     "autocuidado": 14
    }
   },
@@ -8326,7 +8328,7 @@
    "votos": {
     "autocuidado": 1215,
     "beleza": 25,
-    "moda": 1783,
+    "moda": 1788,
     "cabelo": 116,
     "casa_fofa": 36
    }
@@ -8364,7 +8366,7 @@
    "nivel": 2,
    "votos": {
     "autocuidado": 126,
-    "beleza": 326,
+    "beleza": 329,
     "cabelo": 133,
     "moda": 54,
     "casa_fofa": 29
@@ -8373,7 +8375,7 @@
   "100176": {
    "nivel": 2,
    "votos": {
-    "cabelo": 153,
+    "cabelo": 155,
     "autocuidado": 785,
     "casa_fofa": 489,
     "beleza": 1
@@ -8404,7 +8406,7 @@
     "cabelo": 33,
     "autocuidado": 343,
     "beleza": 276,
-    "casa_fofa": 314
+    "casa_fofa": 315
    }
   },
   "102572": {
@@ -8437,7 +8439,7 @@
   "101261": {
    "nivel": 2,
    "votos": {
-    "casa_fofa": 701,
+    "casa_fofa": 704,
     "moda": 94,
     "beleza": 4
    }
@@ -8482,7 +8484,7 @@
     "cabelo": 363,
     "autocuidado": 28,
     "beleza": 58,
-    "casa_fofa": 1091,
+    "casa_fofa": 1098,
     "moda": 7
    }
   },
@@ -8501,7 +8503,7 @@
     "moda": 82,
     "cabelo": 10,
     "casa_fofa": 5,
-    "beleza": 10,
+    "beleza": 11,
     "autocuidado": 2
    }
   },
@@ -8517,7 +8519,7 @@
    "nivel": 2,
    "votos": {
     "moda": 93,
-    "beleza": 473,
+    "beleza": 491,
     "casa_fofa": 6
    }
   },
@@ -8598,7 +8600,7 @@
    "nivel": 2,
    "votos": {
     "moda": 18,
-    "beleza": 301,
+    "beleza": 304,
     "cabelo": 25,
     "autocuidado": 272
    }
@@ -8616,7 +8618,7 @@
    "nivel": 2,
    "votos": {
     "moda": 101,
-    "beleza": 33,
+    "beleza": 36,
     "cabelo": 9,
     "casa_fofa": 20,
     "autocuidado": 13
@@ -8680,9 +8682,9 @@
    "nivel": 2,
    "votos": {
     "autocuidado": 58,
-    "moda": 339,
+    "moda": 340,
     "cabelo": 24,
-    "casa_fofa": 36,
+    "casa_fofa": 37,
     "beleza": 18
    }
   },
@@ -8702,7 +8704,7 @@
    "votos": {
     "autocuidado": 124,
     "beleza": 21,
-    "casa_fofa": 7275,
+    "casa_fofa": 7281,
     "moda": 1
    },
    "achados": 11
@@ -8736,7 +8738,7 @@
    "nivel": 1,
    "votos": {
     "autocuidado": 24,
-    "moda": 9565,
+    "moda": 9566,
     "casa_fofa": 4,
     "beleza": 23,
     "cabelo": 4
@@ -8745,28 +8747,28 @@
   "100593": {
    "nivel": 2,
    "votos": {
-    "moda": 7932
+    "moda": 8071
    },
    "achados": 14
   },
   "100068": {
    "nivel": 1,
    "votos": {
-    "moda": 713,
+    "moda": 718,
     "autocuidado": 480
    }
   },
   "100259": {
    "nivel": 2,
    "votos": {
-    "moda": 616,
+    "moda": 619,
     "autocuidado": 17
    }
   },
   "100559": {
    "nivel": 1,
    "votos": {
-    "moda": 2166,
+    "moda": 2193,
     "beleza": 13,
     "casa_fofa": 1
    }
@@ -8774,7 +8776,7 @@
   "100595": {
    "nivel": 2,
    "votos": {
-    "moda": 1176,
+    "moda": 1189,
     "autocuidado": 12
    },
    "achados": 2
@@ -8782,21 +8784,21 @@
   "101067": {
    "nivel": 2,
    "votos": {
-    "moda": 1438,
+    "moda": 1467,
     "autocuidado": 93
    }
   },
   "100596": {
    "nivel": 2,
    "votos": {
-    "moda": 240,
+    "moda": 242,
     "autocuidado": 6246
    }
   },
   "100603": {
    "nivel": 2,
    "votos": {
-    "moda": 342,
+    "moda": 344,
     "cabelo": 2,
     "casa_fofa": 4
    }
@@ -8804,7 +8806,7 @@
   "100263": {
    "nivel": 2,
    "votos": {
-    "moda": 46
+    "moda": 48
    }
   },
   "100560": {
@@ -8872,8 +8874,8 @@
   "100881": {
    "nivel": 2,
    "votos": {
-    "beleza": 6751,
-    "moda": 6,
+    "beleza": 6753,
+    "moda": 7,
     "autocuidado": 37
    }
   },
@@ -8895,7 +8897,7 @@
   "101379": {
    "nivel": 2,
    "votos": {
-    "casa_fofa": 302,
+    "casa_fofa": 312,
     "moda": 49,
     "autocuidado": 161,
     "beleza": 2
@@ -8928,7 +8930,7 @@
   "100739": {
    "nivel": 1,
    "votos": {
-    "casa_fofa": 223,
+    "casa_fofa": 227,
     "moda": 61,
     "autocuidado": 3,
     "cabelo": 9,
@@ -8979,7 +8981,7 @@
    "votos": {
     "moda": 1347,
     "cabelo": 24,
-    "casa_fofa": 114,
+    "casa_fofa": 116,
     "autocuidado": 260,
     "beleza": 17
    }
@@ -9003,7 +9005,7 @@
   "101195": {
    "nivel": 2,
    "votos": {
-    "autocuidado": 20,
+    "autocuidado": 21,
     "moda": 289,
     "casa_fofa": 32
    }
@@ -9031,7 +9033,7 @@
   "100330": {
    "nivel": 2,
    "votos": {
-    "autocuidado": 90,
+    "autocuidado": 91,
     "moda": 7,
     "casa_fofa": 17,
     "beleza": 1
@@ -9048,7 +9050,7 @@
   "100972": {
    "nivel": 2,
    "votos": {
-    "cabelo": 162,
+    "cabelo": 202,
     "autocuidado": 78,
     "beleza": 28
    }
@@ -9195,7 +9197,7 @@
    "nivel": 2,
    "votos": {
     "beleza": 51,
-    "casa_fofa": 87,
+    "casa_fofa": 88,
     "cabelo": 4
    }
   },
@@ -9211,8 +9213,8 @@
   "100151": {
    "nivel": 2,
    "votos": {
-    "moda": 12490,
-    "beleza": 33,
+    "moda": 12926,
+    "beleza": 34,
     "casa_fofa": 31,
     "autocuidado": 3,
     "cabelo": 8
@@ -9221,7 +9223,7 @@
   "101028": {
    "nivel": 2,
    "votos": {
-    "moda": 661,
+    "moda": 664,
     "cabelo": 9,
     "beleza": 3
    }
@@ -9229,8 +9231,8 @@
   "100152": {
    "nivel": 2,
    "votos": {
-    "moda": 1191,
-    "beleza": 89,
+    "moda": 1197,
+    "beleza": 90,
     "casa_fofa": 21,
     "cabelo": 2
    }
@@ -9510,7 +9512,7 @@
    "nivel": 1,
    "votos": {
     "autocuidado": 15,
-    "casa_fofa": 136,
+    "casa_fofa": 167,
     "beleza": 2,
     "cabelo": 34,
     "moda": 10
@@ -9520,7 +9522,7 @@
    "nivel": 2,
    "votos": {
     "autocuidado": 15,
-    "casa_fofa": 40,
+    "casa_fofa": 44,
     "moda": 9
    }
   },
@@ -9666,7 +9668,7 @@
    "nivel": 1,
    "votos": {
     "moda": 262,
-    "casa_fofa": 607,
+    "casa_fofa": 610,
     "autocuidado": 49,
     "cabelo": 1,
     "beleza": 3
@@ -9709,14 +9711,15 @@
    "votos": {
     "moda": 28,
     "beleza": 81,
-    "autocuidado": 5
+    "autocuidado": 5,
+    "cabelo": 1
    }
   },
   "101349": {
    "nivel": 2,
    "votos": {
     "moda": 471,
-    "casa_fofa": 4
+    "casa_fofa": 8
    }
   },
   "101269": {
@@ -9734,21 +9737,21 @@
     "beleza": 573,
     "autocuidado": 25,
     "casa_fofa": 177,
-    "cabelo": 35
+    "cabelo": 36
    }
   },
   "101400": {
    "nivel": 2,
    "votos": {
     "moda": 54,
-    "casa_fofa": 82
+    "casa_fofa": 86
    }
   },
   "101938": {
    "nivel": 1,
    "votos": {
     "moda": 16,
-    "beleza": 31,
+    "beleza": 32,
     "casa_fofa": 1
    }
   },
@@ -9779,8 +9782,8 @@
   "101169": {
    "nivel": 2,
    "votos": {
-    "beleza": 603,
-    "casa_fofa": 287,
+    "beleza": 610,
+    "casa_fofa": 291,
     "moda": 17,
     "autocuidado": 322
    },
@@ -9789,7 +9792,7 @@
   "101173": {
    "nivel": 2,
    "votos": {
-    "beleza": 449,
+    "beleza": 450,
     "casa_fofa": 1264,
     "moda": 23
    }
@@ -9799,7 +9802,7 @@
    "votos": {
     "beleza": 55,
     "moda": 228,
-    "casa_fofa": 416
+    "casa_fofa": 417
    }
   },
   "100106": {
@@ -9841,21 +9844,22 @@
    "nivel": 2,
    "votos": {
     "moda": 47,
-    "casa_fofa": 56,
+    "casa_fofa": 58,
     "autocuidado": 225
    }
   },
   "100110": {
    "nivel": 1,
    "votos": {
-    "moda": 2927,
-    "casa_fofa": 1
+    "moda": 2929,
+    "casa_fofa": 1,
+    "cabelo": 1
    }
   },
   "100378": {
    "nivel": 2,
    "votos": {
-    "moda": 2797
+    "moda": 2799
    }
   },
   "100276": {
@@ -9958,7 +9962,7 @@
   "100108": {
    "nivel": 1,
    "votos": {
-    "moda": 76,
+    "moda": 78,
     "cabelo": 13,
     "autocuidado": 4
    }
@@ -10031,7 +10035,7 @@
     "moda": 19,
     "autocuidado": 494,
     "beleza": 73,
-    "cabelo": 238,
+    "cabelo": 239,
     "casa_fofa": 878
    }
   },
@@ -10121,7 +10125,7 @@
    "nivel": 2,
    "votos": {
     "autocuidado": 50,
-    "casa_fofa": 282,
+    "casa_fofa": 294,
     "cabelo": 11,
     "moda": 806,
     "beleza": 47
@@ -10160,7 +10164,7 @@
   "100326": {
    "nivel": 2,
    "votos": {
-    "cabelo": 54,
+    "cabelo": 55,
     "casa_fofa": 1,
     "moda": 10,
     "autocuidado": 3
@@ -10170,7 +10174,7 @@
    "nivel": 2,
    "votos": {
     "moda": 3,
-    "casa_fofa": 437,
+    "casa_fofa": 462,
     "beleza": 3
    }
   },
@@ -10185,7 +10189,7 @@
   "100876": {
    "nivel": 2,
    "votos": {
-    "autocuidado": 81,
+    "autocuidado": 82,
     "beleza": 251
    }
   },
@@ -10194,14 +10198,16 @@
    "votos": {
     "moda": 4603,
     "autocuidado": 6,
-    "casa_fofa": 4
+    "casa_fofa": 4,
+    "cabelo": 2
    }
   },
   "100244": {
    "nivel": 2,
    "votos": {
     "moda": 4256,
-    "casa_fofa": 3
+    "casa_fofa": 3,
+    "cabelo": 2
    }
   },
   "101057": {
@@ -10230,7 +10236,8 @@
    "nivel": 2,
    "votos": {
     "moda": 21,
-    "casa_fofa": 1
+    "casa_fofa": 1,
+    "cabelo": 1
    }
   },
   "101311": {
@@ -10311,7 +10318,7 @@
   "101374": {
    "nivel": 2,
    "votos": {
-    "casa_fofa": 24,
+    "casa_fofa": 25,
     "moda": 2
    }
   },
@@ -10328,7 +10335,7 @@
    "nivel": 2,
    "votos": {
     "casa_fofa": 217,
-    "cabelo": 26,
+    "cabelo": 27,
     "beleza": 16,
     "moda": 17,
     "autocuidado": 26
@@ -10512,7 +10519,7 @@
   "100220": {
    "nivel": 2,
    "votos": {
-    "cabelo": 20,
+    "cabelo": 21,
     "moda": 9,
     "casa_fofa": 58
    }
@@ -10530,7 +10537,7 @@
   "100208": {
    "nivel": 2,
    "votos": {
-    "cabelo": 60,
+    "cabelo": 62,
     "casa_fofa": 239
    }
   },
@@ -10561,7 +10568,7 @@
   "100869": {
    "nivel": 2,
    "votos": {
-    "cabelo": 1393,
+    "cabelo": 1403,
     "autocuidado": 168,
     "beleza": 12
    }
@@ -10585,7 +10592,7 @@
    "nivel": 2,
    "votos": {
     "autocuidado": 19,
-    "beleza": 40,
+    "beleza": 41,
     "casa_fofa": 18
    }
   },
@@ -10747,7 +10754,7 @@
   "101309": {
    "nivel": 2,
    "votos": {
-    "moda": 1294,
+    "moda": 1348,
     "autocuidado": 4
    },
    "achados": 1
@@ -10826,7 +10833,7 @@
   "101031": {
    "nivel": 2,
    "votos": {
-    "moda": 132,
+    "moda": 135,
     "autocuidado": 2
    }
   },
@@ -10970,7 +10977,7 @@
    "votos": {
     "moda": 8,
     "cabelo": 1,
-    "casa_fofa": 4
+    "casa_fofa": 6
    }
   },
   "100577": {
@@ -10984,7 +10991,7 @@
    "votos": {
     "beleza": 12,
     "autocuidado": 2,
-    "casa_fofa": 1
+    "casa_fofa": 10
    }
   },
   "101337": {
@@ -11000,7 +11007,7 @@
   "101980": {
    "nivel": 2,
    "votos": {
-    "beleza": 18
+    "beleza": 19
    }
   },
   "101280": {
@@ -11014,7 +11021,7 @@
    "nivel": 2,
    "votos": {
     "beleza": 4,
-    "casa_fofa": 1
+    "casa_fofa": 2
    }
   },
   "100076": {
@@ -11089,7 +11096,7 @@
    "votos": {
     "cabelo": 401,
     "beleza": 3,
-    "casa_fofa": 11,
+    "casa_fofa": 13,
     "moda": 183
    }
   },
@@ -11192,7 +11199,7 @@
    "nivel": 2,
    "votos": {
     "moda": 35,
-    "casa_fofa": 8
+    "casa_fofa": 18
    }
   },
   "101319": {
@@ -11249,7 +11256,8 @@
   "102244": {
    "nivel": 2,
    "votos": {
-    "moda": 5
+    "moda": 5,
+    "casa_fofa": 1
    }
   },
   "100345": {
@@ -11271,7 +11279,7 @@
    "votos": {
     "moda": 8,
     "autocuidado": 78,
-    "casa_fofa": 60
+    "casa_fofa": 61
    }
   },
   "101284": {
@@ -11292,7 +11300,7 @@
   "100134": {
    "nivel": 2,
    "votos": {
-    "beleza": 563,
+    "beleza": 597,
     "cabelo": 755,
     "casa_fofa": 19,
     "autocuidado": 639
@@ -11447,7 +11455,7 @@
    "votos": {
     "cabelo": 44,
     "moda": 3,
-    "casa_fofa": 15
+    "casa_fofa": 16
    }
   },
   "102564": {
@@ -11502,7 +11510,7 @@
    "votos": {
     "moda": 30,
     "beleza": 5,
-    "casa_fofa": 19,
+    "casa_fofa": 20,
     "cabelo": 22
    }
   },
@@ -11530,14 +11538,14 @@
   "100100": {
    "nivel": 1,
    "votos": {
-    "moda": 1396,
+    "moda": 1678,
     "cabelo": 2
    }
   },
   "100358": {
    "nivel": 2,
    "votos": {
-    "moda": 1222
+    "moda": 1243
    }
   },
   "100566": {
@@ -11603,7 +11611,7 @@
    "nivel": 1,
    "votos": {
     "beleza": 4,
-    "casa_fofa": 64
+    "casa_fofa": 65
    }
   },
   "101098": {
@@ -11646,7 +11654,7 @@
    "nivel": 2,
    "votos": {
     "autocuidado": 3,
-    "casa_fofa": 4
+    "casa_fofa": 6
    }
   },
   "100417": {
@@ -11680,7 +11688,7 @@
   "102523": {
    "nivel": 2,
    "votos": {
-    "casa_fofa": 28,
+    "casa_fofa": 29,
     "moda": 307,
     "cabelo": 17,
     "beleza": 7
@@ -11762,14 +11770,16 @@
    "nivel": 1,
    "votos": {
     "cabelo": 10,
-    "moda": 46
+    "moda": 46,
+    "casa_fofa": 1
    }
   },
   "102584": {
    "nivel": 2,
    "votos": {
     "cabelo": 2,
-    "moda": 16
+    "moda": 16,
+    "casa_fofa": 1
    }
   },
   "102245": {
@@ -11978,7 +11988,8 @@
    "nivel": 2,
    "votos": {
     "moda": 20,
-    "cabelo": 6
+    "cabelo": 6,
+    "casa_fofa": 5
    }
   },
   "102542": {
@@ -11998,13 +12009,13 @@
   "101315": {
    "nivel": 2,
    "votos": {
-    "moda": 2689
+    "moda": 2690
    }
   },
   "100872": {
    "nivel": 2,
    "votos": {
-    "cabelo": 222,
+    "cabelo": 228,
     "autocuidado": 4,
     "beleza": 4
    }
@@ -12040,7 +12051,7 @@
    "nivel": 2,
    "votos": {
     "cabelo": 3,
-    "casa_fofa": 2
+    "casa_fofa": 9
    }
   },
   "101312": {
@@ -12228,7 +12239,7 @@
    "nivel": 2,
    "votos": {
     "beleza": 26,
-    "cabelo": 2
+    "cabelo": 3
    }
   },
   "100397": {
@@ -12249,7 +12260,7 @@
    "votos": {
     "cabelo": 22,
     "moda": 1,
-    "casa_fofa": 85
+    "casa_fofa": 112
    }
   },
   "101550": {
@@ -12444,7 +12455,7 @@
    "nivel": 2,
    "votos": {
     "cabelo": 2,
-    "moda": 167
+    "moda": 427
    }
   },
   "101289": {
@@ -12526,7 +12537,7 @@
   "100181": {
    "nivel": 2,
    "votos": {
-    "casa_fofa": 338,
+    "casa_fofa": 340,
     "autocuidado": 1
    }
   },
@@ -12589,7 +12600,8 @@
    "nivel": 2,
    "votos": {
     "casa_fofa": 16,
-    "moda": 3
+    "moda": 3,
+    "autocuidado": 1
    }
   },
   "101218": {
@@ -12601,7 +12613,7 @@
   "101983": {
    "nivel": 2,
    "votos": {
-    "casa_fofa": 906
+    "casa_fofa": 995
    }
   },
   "101197": {
@@ -12826,7 +12838,7 @@
   "101313": {
    "nivel": 2,
    "votos": {
-    "moda": 425,
+    "moda": 479,
     "beleza": 4
    }
   },
@@ -12845,7 +12857,7 @@
   "100359": {
    "nivel": 2,
    "votos": {
-    "moda": 7
+    "moda": 8
    }
   },
   "100231": {
@@ -13178,7 +13190,7 @@
    "nivel": 2,
    "votos": {
     "cabelo": 3,
-    "casa_fofa": 3
+    "casa_fofa": 4
    }
   },
   "101397": {
@@ -13501,19 +13513,19 @@
   "101096": {
    "nivel": 2,
    "votos": {
-    "casa_fofa": 57
+    "casa_fofa": 58
    }
   },
   "101982": {
    "nivel": 2,
    "votos": {
-    "casa_fofa": 61
+    "casa_fofa": 63
    }
   },
   "101115": {
    "nivel": 2,
    "votos": {
-    "casa_fofa": 944,
+    "casa_fofa": 976,
     "cabelo": 1
    }
   },
