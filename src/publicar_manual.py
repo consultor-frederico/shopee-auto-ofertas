@@ -63,6 +63,63 @@ def enviar_tiktok(nome, p):
     tiktok_kit.enviar([str(arte)], p.get("legenda_tiktok") or p["legenda"])
 
 
+def outros_canais(nome, p, url, ig_id):
+    """28/12/2026 (vídeo de Ano Novo, pedido do Fred: "todos os canais"): com "todos_canais": true no posts.json,
+    o Reels também vai para o story, a página do Facebook, o canal do Telegram, o TikTok (rascunho) e o seu
+    Telegram privado (para repassar no Canal/Status do WhatsApp). Cada canal é tentado sozinho: se um falhar,
+    os outros seguem e o Reels do Instagram já publicado não se perde. YouTube segue travado pelo token."""
+    feitos = {}
+
+    def tenta(canal, func):
+        try:
+            func()
+            feitos[canal] = "ok"
+            print(f"✅ {nome}: {canal} ok")
+        except Exception as e:
+            feitos[canal] = f"erro: {str(e)[:200]}"
+            print(f"::warning::{nome}: {canal} falhou: {e}")
+
+    def story():
+        c = instagram.criar_story(ig_id, video_url=url)
+        instagram.aguardar_container(c)
+        instagram.publicar(ig_id, c)
+
+    def facebook_():
+        from . import facebook
+        if not facebook.configurado():
+            raise RuntimeError("FB_PAGE_ID/FB_PAGE_TOKEN ausentes")
+        facebook.postar_video(url, p.get("legenda_facebook") or p["legenda"])
+
+    def _video_telegram(chat, legenda):
+        with open(RAIZ / "manuais" / f"{nome}.mp4", "rb") as f:
+            telegram._api("sendVideo", data={"chat_id": chat, "caption": legenda[:1000],
+                                             "supports_streaming": "true"}, files={"video": f})
+
+    def canal_telegram():
+        chat = os.getenv("TELEGRAM_CHAT_ID", "").strip()
+        if not chat:
+            raise RuntimeError("TELEGRAM_CHAT_ID ausente")
+        _video_telegram(chat, p.get("legenda_telegram") or p["legenda"])
+
+    def tiktok_():
+        from . import tiktok_kit
+        tiktok_kit.enviar_video(url, p.get("legenda_tiktok") or p["legenda"])
+
+    def whatsapp():
+        chat = os.getenv("TELEGRAM_CHAT_PRIVADO", "").strip()
+        if not chat:
+            raise RuntimeError("TELEGRAM_CHAT_PRIVADO ausente")
+        _video_telegram(chat, "📲 Para o Canal e o Status do WhatsApp: encaminhe este vídeo com a legenda abaixo.\n\n"
+                        + (p.get("legenda_whatsapp") or p["legenda"]))
+
+    tenta("story", story)
+    tenta("facebook", facebook_)
+    tenta("telegram", canal_telegram)
+    tenta("tiktok", tiktok_)
+    tenta("whatsapp", whatsapp)
+    return feitos
+
+
 def rodar(nome, destino="instagram"):
     posts = {p["nome"]: p for p in _ler(POSTS, [])}
     p = posts.get(nome)
@@ -93,6 +150,8 @@ def rodar(nome, destino="instagram"):
     media_id = instagram.publicar(ig_id, cont)
     registro[nome] = {"media_id": media_id, "perfil": p["perfil"],
                       "em": datetime.now(BRT).strftime("%d/%m/%Y %H:%M")}
+    if video and p.get("todos_canais") and p["perfil"] == "garimpo":
+        registro[nome]["extras"] = outros_canais(nome, p, url, ig_id)
     REGISTRO.parent.mkdir(parents=True, exist_ok=True)
     REGISTRO.write_text(json.dumps(registro, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"✅ {nome} publicado em @{config.ARROBA.lstrip('@')} (media {media_id})")
