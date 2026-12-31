@@ -3378,7 +3378,16 @@
       "status": "pendente",
       "criado_em": "2026-12-31 07:06:21",
       "postado_em": "",
-      "id_post": ""
+      "id_post": "",
+      "whatsapp_analise": {
+        "status": "REPROVADO",
+        "justificativa": "Panela de pressão elétrica padrão, sem características inovadoras ou surpresa além de ser elétrica, o que já é comum no mercado.",
+        "diferencial": ""
+      },
+      "whatsapp": "ok",
+      "whatsapp_conhecido": true,
+      "preco_conferido_em": "31/12 às 09:00",
+      "whatsapp_em": "2026-12-31 09:00:57"
     },
     "mlMLB23191928": {
       "id": "mlMLB23191928",
@@ -24771,7 +24780,13 @@
       "linha": "cozinha",
       "preco_conferido_em": "31/12 às 08:15",
       "telegram": "ok",
-      "telegram_em": "2026-12-31 08:15:49"
+      "telegram_em": "2026-12-31 08:15:49",
+      "whatsapp_analise": {
+        "status": "REPROVADO",
+        "justificativa": "Faca de churrasco personalizada é um item convencional; a personalização não constitui inovação real nem gera efeito surpresa relevante.",
+        "diferencial": ""
+      },
+      "whatsapp": "reprovado"
     },
     "49610072279": {
       "id": "49610072279",
@@ -24811,7 +24826,13 @@
       "status": "pendente",
       "criado_em": "2026-12-31 07:05:56",
       "postado_em": "",
-      "id_post": ""
+      "id_post": "",
+      "whatsapp_analise": {
+        "status": "REPROVADO",
+        "justificativa": "Climatizador portátil 5 em 1 é funcional, mas não apresenta originalidade ou efeito surpresa significativo; combina recursos já comuns em produtos similares.",
+        "diferencial": ""
+      },
+      "whatsapp": "reprovado"
     },
     "58212846656": {
       "id": "58212846656",
@@ -24851,7 +24872,13 @@
       "status": "pendente",
       "criado_em": "2026-12-31 07:06:05",
       "postado_em": "",
-      "id_post": ""
+      "id_post": "",
+      "whatsapp_analise": {
+        "status": "PENDENTE",
+        "justificativa": "O nome não fornece detalhes suficientes sobre o que torna o produto único ou inovador; falta informação sobre tecnologia ou diferenciação real.",
+        "diferencial": ""
+      },
+      "whatsapp": "pendente_analise"
     }
   },
   "ultimo_garimpo": "2026-12-31 07:06:21"
