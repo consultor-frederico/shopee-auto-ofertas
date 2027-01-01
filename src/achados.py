@@ -29,6 +29,7 @@ from .garimpar import FMT, agora, carregar_fila, salvar_fila
 ANA = config.PERFIL == "ana"
 QTD = max(3, min(5, int(os.getenv("ACHADOS_QTD", "4") or 4)))
 MINIMO = max(2, int(os.getenv("ACHADOS_MINIMO", "3") or 3))
+TEMATICO = os.getenv("ACHADOS_TEMATICO", "1") != "0"   # 01/01/2027: carrossel de um tema só (0 = mistura como antes)
 L, A = 1080, 1350
 PASTA_SITE = config.RAIZ / "site"
 ARQ_PROXIMO = config.PASTA_PERFIL / "achados_proximo.json"
@@ -77,7 +78,7 @@ def _reserva_ml(fila, ja):
     return sorted(reserva, key=lambda o: o.get("pontos", 0), reverse=True)
 
 
-def escolher(fila, conferir=True, so_especiais=False):
+def escolher(fila, conferir=True, so_especiais=False, tematico=None):
     """QTD ofertas de tipos diferentes (nada de dois espelhos no mesmo carrossel), com foto e preço conferidos.
     Primeiro tenta uma de cada categoria; se faltar, completa com a mesma categoria.
     🏷️ Camadas (src/camadas.py): os ⭐ especiais vêm primeiro (o 1º é a capa) e os conhecidos só completam, no máximo
@@ -149,10 +150,20 @@ def escolher(fila, conferir=True, so_especiais=False):
 
     # 🗂️ dia temático (src/linhas.py): primeiro só a linha do dia; se não fechar, completa com as outras
     grupos = [lista]
+    tematicos = 0   # quantos grupos do começo são de um tema só (neles não se exige categoria diferente)
     if linhas.ligado():
         lista = linhas.ordenar(lista)
         grupos = [[o for o in lista if linhas.eh_do_dia(o)], [o for o in lista if not linhas.eh_do_dia(o)]]
         print(f"🗂️  Linha do dia: {', '.join(linhas.do_dia())} ({len(grupos[0])} na fila)")
+        tematicos = 1 if (TEMATICO if tematico is None else tematico) and linhas.do_dia() != [linhas.MAIS_VENDIDOS] else 0
+    elif (TEMATICO if tematico is None else tematico) and not so_especiais:
+        # 01/01/2027 (ideia do Muse): carrossel de um tema só (cozinha, casa, pet...). Vai a linha com candidatos
+        # suficientes que está há mais tempo sem sair (não repete tema em dias seguidos); se nenhuma fecha, mistura.
+        tema = tema_da_vez(lista, loja)
+        if tema:
+            grupos = [[o for o in lista if linhas.de(o) == tema], [o for o in lista if linhas.de(o) != tema]]
+            tematicos = 1
+            print(f"🗂️  Tema do carrossel: {tema} ({len(grupos[0])} candidatos)")
     if not loja and agora().strftime("%Y-%m-%d") <= config.ML_LANCAMENTO_ATE:
         # 🆕 lançamento do Mercado Livre: 1 achado do ML na frente do carrossel (máx 2 por dia, como sempre)
         for o in lista:
@@ -160,7 +171,23 @@ def escolher(fila, conferir=True, so_especiais=False):
                 break
             if o.get("plataforma") == "mercadolivre":
                 tentar(o, False)
-    for grupo in grupos:
+    for g, grupo in enumerate(grupos):
+        if g < tematicos:   # grupo de um tema só: fecha o carrossel com ele inteiro ou não usa
+            if itens and g > 0:
+                continue
+            antes = list(itens)
+            for o in grupo:
+                if len(itens) >= QTD:
+                    break
+                tentar(o, False)
+            if len(itens) >= MINIMO:   # fechou o tema: carrossel só com ele (mesmo que com menos de QTD)
+                break
+            if len(itens) < MINIMO:   # não fechou o tema: devolve e tenta o próximo grupo
+                for it in itens[len(antes):]:
+                    ids.discard(it["oferta"]["id"])
+                itens[:] = antes
+                familias, categorias = {variedade.familia(it["oferta"]) for it in itens}, {it["oferta"].get("categoria") for it in itens}
+            continue
         for so_categoria_nova in (True, False):
             for o in grupo:
                 if len(itens) >= QTD:
@@ -170,6 +197,9 @@ def escolher(fila, conferir=True, so_especiais=False):
         itens.sort(key=lambda it: not camadas.especial(it["oferta"]))
         especiais = sum(camadas.especial(it["oferta"]) for it in itens)
         if especiais < camadas.ESPECIAIS_POR_CARROSSEL_MIN and not loja:
+            if tematicos and not linhas.ligado():   # o tema não tinha especial que passasse: tenta misturado
+                print("↩️  Tema sem achado especial: tentando o carrossel misturado.")
+                return escolher(fila, conferir, so_especiais, tematico=False)
             print(f"⚠️  Só {especiais} achado(s) especial(is) na fila: sem especial não tem carrossel.")
             return []
         print(f"⭐ {especiais} especiais + 🏷️ {len(itens) - especiais} conhecidos")
@@ -367,10 +397,12 @@ def legenda(itens):
         linhas = [f"💚 {n} achadinhos que eu separei pra você hoje!", ""]
     else:
         # 31/10/2026: a 1ª linha leva as palavras de busca (Instagram também busca por palavra-chave)
-        linhas = [tiktok_kit.linha_busca([it["oferta"] for it in itens]) + " 🤠⛏️",
+        # 01/01/2027 (ideia do Muse): a 1ª linha fala do benefício/tema ("4 achados de cozinha por menos de R$ 60")
+        linhas = [titulo_beneficio([it["oferta"] for it in itens]) + " 🤠⛏️",
                   f"O Zé garimpou {n} achados pra você hoje!", ""]
         tema = _linhas.abertura_legenda()   # 🗂️ dia temático: "🍳 Quinta é Dia da Cozinha no Garimpo!"
-        if tema:
+        # só anuncia o dia temático se os produtos forem mesmo da linha do dia (nada de "Dia da Beleza" com azulejo)
+        if tema and all(_linhas.eh_do_dia(it["oferta"]) for it in itens):
             linhas.insert(1, tema)
     for i, it in enumerate(itens):
         o = it["oferta"]
@@ -379,22 +411,73 @@ def legenda(itens):
         linhas += ["", "👇 Comenta QUERO + o número (ex.: QUERO 2) que eu te mando o link no direct! 💚",
                    "💬 Quer outra coisa? Comenta o que você procura que eu busco pra você."]
     else:
-        linhas += ["", "👇 Comenta QUERO + o número (ex.: QUERO 2) que o Zé te manda o link no direct!",
-                   config.chamada_busca()]
+        # 01/01/2027: um CTA só (QUERO + número); Busca do Zé e link da bio ficam na bio
+        linhas += ["", "👇 Comenta QUERO + o número (ex.: QUERO 2) que o Zé te manda o link no direct!"]
     dias = dias_para_black_friday()
     if 0 < dias <= 45:
         linhas.append(f"⏳ Faltam {dias} dias pra Black Friday! " + ("Me segue pra ver tudo primeiro 💚" if ANA
                                                                     else "Segue o Zé pra ver tudo primeiro!"))
-    if config.LEMBRETE_BIO:
+    if ANA and config.LEMBRETE_BIO:
         linhas.append(config.LEMBRETE_BIO)
     linhas += ["", "Preços conferidos na hora do post — podem mudar na loja. Links de afiliado: você paga o mesmo.",
                "", HASHTAGS_ANA if ANA else HASHTAGS]
     return "\n".join(linhas)
 
 
-def _curto(nome, n=55):
+def _curto(nome, n=60):
+    """Nome curto sem cortar no meio: corta na palavra e tira o que fica pendurado ("de", "com", "para", "-")."""
     nome = " ".join(str(nome).split())
-    return nome if len(nome) <= n else nome[:n].rsplit(" ", 1)[0] + "…"
+    if len(nome) <= n:
+        return nome
+    partes = nome[:n + 1].rsplit(" ", 1)[0].split(" ")
+    while partes and (partes[-1].lower() in PENDURADAS or not any(c.isalnum() for c in partes[-1])):
+        partes.pop()
+    return " ".join(partes).rstrip(",;:-–") or nome[:n]
+
+
+PENDURADAS = {"de", "da", "do", "das", "dos", "com", "para", "pra", "e", "em", "no", "na", "a", "o", "ou", "sem",
+              "por", "até", "p/", "c/", "kit"}
+NOME_LINHA = {"casa": "casa", "cozinha": "cozinha", "beleza": "beleza", "tech": "tecnologia", "ferramentas": "ferramentas",
+              "carro": "carro", "pet": "pet", "bebe": "criança"}
+
+
+def tema_da_vez(lista, loja=""):
+    """Linha (tema) do carrossel de hoje: das que têm pelo menos MINIMO candidatos (especiais contam primeiro),
+    a que saiu há mais tempo (data em achados.json "temas"); empate → a com mais candidatos. None = misturar."""
+    from . import camadas, linhas as _linhas
+    por = {}
+    for o in lista:
+        lin = _linhas.de(o)
+        if lin != "achados":
+            por.setdefault(lin, []).append(o)
+    def fecha(lin):
+        v = por[lin]
+        if camadas.ligado() and not loja:   # precisa de especial para abrir (regra das camadas)
+            return len(v) >= MINIMO and any(camadas.especial(o) for o in v)
+        return len(v) >= MINIMO
+    ok = [lin for lin in por if fecha(lin)]
+    if not ok:
+        return None
+    usados = _carregar_estado().get("temas") or {}
+    return min(ok, key=lambda lin: (usados.get(lin, ""), -len(por[lin])))
+
+
+def titulo_beneficio(ofertas):
+    """1ª linha do carrossel (01/01/2027): tema + teto de preço arredondado ("3 achados de cozinha por menos de R$ 60").
+    Produtos de linhas diferentes: "3 achados do Zé por menos de R$ 60: nome, nome e mais"."""
+    from . import linhas as _linhas
+    precos = [tiktok_kit._preco(o) for o in ofertas]
+    n = len(ofertas)
+    if not precos or not max(precos):
+        return tiktok_kit.linha_busca(ofertas)
+    teto = max(precos)
+    passo = 10 if teto < 100 else 50 if teto < 500 else 100
+    teto_txt = f"{(int(teto // passo) + 1) * passo:,}".replace(",", ".")
+    lins = {_linhas.de(o) for o in ofertas}
+    if len(lins) == 1 and next(iter(lins)) in NOME_LINHA:
+        return f"{n} achados de {NOME_LINHA[next(iter(lins))]} por menos de R$ {teto_txt}"
+    nomes = [_curto(o.get("titulo") or o.get("nome") or "", 30) for o in ofertas]
+    return f"{n} achados do Zé por menos de R$ {teto_txt}: " + ", ".join(nomes[:2]) + (" e mais" if n > 2 else "")
 
 
 # ---------------------------------------------------------------- preparar / publicar
@@ -453,7 +536,7 @@ def gerar(itens, pasta):
     tiktok = slides_tiktok(itens, pasta, f"achados-{marca}", v, arqs[0] if capa else None)
     return {"arquivos": arqs, "clipe": clipe, "story": story, "short": short, "tiktok": tiktok,
             "legenda_tiktok": tiktok_kit.legenda([it["oferta"] for it in itens]) if tiktok else "",
-            "itens": [{k: it["oferta"].get(k) for k in ("id", "nome", "titulo", "preco_fmt", "link_afiliado", "plataforma", "imagem", "num", "sem_preco")}
+            "itens": [{k: it["oferta"].get(k) for k in ("id", "nome", "titulo", "preco_fmt", "link_afiliado", "plataforma", "imagem", "num", "sem_preco", "linha")}
                       for it in itens]}
 
 
@@ -469,6 +552,13 @@ def preparar():
     if jogo and any(it["oferta"].get("sem_preco") for it in itens):   # 09/12/2026: brincadeira precisa de preço
         print("🎲 Brincadeira pulada hoje: tem produto do Mercado Livre sem preço.")
         jogo = None
+    if jogo == "duelo":   # 01/01/2027: "Esse ou esse?" só com produtos do mesmo tipo e faixa de preço
+        par = jogos.par_comparavel(itens)
+        if par:
+            itens = par
+        else:
+            print("🎲 \"Esse ou esse?\" pulado hoje: nenhum par do mesmo tipo e faixa de preço; sai o carrossel normal.")
+            jogo = None
     if jogo:
         itens = itens[:jogos.QTD[jogo]]
     if len(itens) >= (jogos.QTD[jogo] if jogo else MINIMO):
@@ -540,6 +630,9 @@ def publicar():
     if info.get("clipe"):   # brincadeira (src/jogos.py) não tem vídeo de abertura
         estado["videos"][info["clipe"]] = agora_s
     estado["n"] = int(estado.get("n", 0)) + 1
+    lins = {it.get("linha") for it in info.get("itens") or []}
+    if len(lins) == 1 and None not in lins:   # 01/01/2027: guarda o tema para não repetir em seguida
+        estado.setdefault("temas", {})[lins.pop()] = agora_s
     ARQ_ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=2), encoding="utf-8")
     ARQ_PROXIMO.unlink(missing_ok=True)
     print(f"✅ Carrossel de achados publicado ({config.ARROBA}): {permalink or media_id}")

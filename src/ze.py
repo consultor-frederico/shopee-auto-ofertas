@@ -53,6 +53,31 @@ MUSICA_LIGADA = os.getenv("MUSICA_REELS", "1") != "0"
 VOLUME_MUSICA = float(os.getenv("VOLUME_MUSICA", "0.35" if ANA else "0.6"))
 
 PEDIDO = config.chamada_busca() + " (ex.: \"fone bluetooth\", \"air fryer\") 👇"   # chamada única (05/11/2026)
+# 01/01/2027 (Fred, ideia do Muse): Reels do Zé com UM produto só na LEGENDA (o vídeo continua só o humor do Zé,
+# porque produto dentro do vídeo derrubou o alcance para 3-7 em nov/2026). 1ª linha = produto + preço; um CTA só
+# ("Comenta QUERO 1"). ZE_PRODUTO=0 volta para a legenda antiga sem produto.
+PRODUTO_LIGADO = os.getenv("ZE_PRODUTO", "1") != "0" and not ANA
+# frase do Zé entre o produto e o CTA; o rodízio pelo número do post nunca repete em dias seguidos
+FRASES_PRODUTO = [
+    "O Zé cavou o dia inteiro e esse foi o ouro que sobrou na peneira. ⛏️",
+    "Passou pela peneira do Zé: nota alta, muita venda e preço conferido. 💎",
+    "Enquanto o Zé apanhava da pá, achou isso aqui. Valeu o tombo. 😅",
+    "De cada 100 que o Zé olha, quase todos vão pro descarte. Esse ficou. 🤠",
+    "O Zé não faz milagre, mas olha nota, vendas e preço antes de mostrar. 🔎",
+    "Achado de garimpeiro: útil, bem avaliado e sem preço de joalheria. ✨",
+    "O Zé testou a paciência, não o produto: garimpou no meio de milhares. ⛏️",
+    "Hoje a bateia do Zé brilhou com esse aqui. 💰",
+    "O Zé jura que não é propaganda, é garimpo mesmo. 😂",
+    "Tem dia que vem pedra, tem dia que vem ouro. Hoje veio isso. 🪙",
+]
+CTA_PRODUTO = "👇 Comenta QUERO 1 que o Zé te manda o link no direct!"
+COMENTARIO_PRODUTO = "Quer o link? Comenta QUERO 1 que o Zé te manda no direct 👇🤠"
+AVISO_PRODUTO = "Preço conferido na hora do post, pode mudar na loja. Link de afiliado: você paga o mesmo."
+# hashtags (máx. 5): 3 fixas + 2 da linha do produto
+TAGS_LINHA = {"casa": "#casaorganizada #utilidadesdomesticas", "cozinha": "#cozinhapratica #utensiliosdecozinha",
+              "beleza": "#beleza #skincare", "tech": "#tecnologia #gadgets", "ferramentas": "#ferramentas #façavocêmesmo",
+              "carro": "#carro #acessoriosautomotivos", "pet": "#pet #petshop", "bebe": "#brinquedos #presentecriativo"}
+
 LEGENDAS = [
     "🤠 Você sabe quantos achados o Zé descartou hoje pra te mostrar só os que valem? "
     "Ele peneira a Shopee, o AliExpress e as lojas oficiais todo dia. Segue o Zé pra ver o que sobrou de ouro! ⛏️💎",
@@ -62,6 +87,13 @@ LEGENDAS = [
     "antes de acabarem. 🛒",
     "🏆 Aqui só entra o que passou pela peneira do Zé: nota alta, vendas e preço bom. "
     "Segue pra ver o próximo achado! 💎",
+    # 01/01/2027: mais modelos (rodízio pelo número do post, nunca o mesmo em dias seguidos)
+    "😂 O Zé trabalha pesado pra você não cair em produto furado. Segue o @garimpovip4 e acompanha o garimpo! ⛏️",
+    "🪙 Pedra a gente joga fora, ouro a gente mostra aqui. Segue o Zé! 🤠",
+    "⛏️ Garimpeiro que é garimpeiro não desiste na primeira pá quebrada. Segue pra ver o próximo achado!",
+    "🔎 Nota, vendas e preço: o Zé olha tudo antes de mostrar. Segue o @garimpovip4! 💎",
+    "🤠 Se até o Zé sobrevive ao garimpo, você sobrevive à segunda-feira. Segue a página! ⛏️",
+    "💰 Achado bom some rápido. Segue o Zé pra ver antes de acabar! 🛒",
 ]
 # Contagem regressiva para a Black Friday (entra sozinha nos 45 dias antes)
 LEGENDAS_BF = [
@@ -402,6 +434,47 @@ def _saida(chave, valor):
             f.write(f"{chave}={valor}\n")
 
 
+def produto_do_dia():
+    """01/01/2027: 1 produto real da fila (especial, preço e foto conferidos agora) para a legenda do Reels do Zé.
+    Não muda o vídeo. Devolve o item no formato do top.json (QUERO 1) ou None."""
+    from . import achados, numeros
+    from .garimpar import carregar_fila, salvar_fila
+    fila = carregar_fila()
+    itens = [it for it in achados.escolher(fila, so_especiais=True) if not it["oferta"].get("sem_preco")]
+    salvar_fila(fila)   # guarda o que foi descartado na conferência de preço
+    if not itens:
+        return None
+    itens.sort(key=lambda it: (it["oferta"].get("uau") or 0, it["oferta"].get("vendas") or 0), reverse=True)
+    o = itens[0]["oferta"]
+    numeros.numerar(o)
+    salvar_fila(fila)
+    print(f"🛍️  Produto do Reels: {o.get('titulo')} — R$ {o.get('preco_fmt')}")
+    it = {k: o.get(k) for k in ("id", "nome", "titulo", "preco_fmt", "sem_preco", "link_afiliado", "plataforma",
+                                "imagem", "num")}
+    it["gancho"] = o.get("gancho") or ""
+    it["linha"] = o.get("linha") or ""
+    return it
+
+
+def legenda_produto(it, n):
+    """Legenda do Reels com produto: produto + preço na 1ª linha, frase do Zé, UM CTA, aviso curto e 5 hashtags."""
+    from .achados import _curto
+    linhas = [f"⛏️ Achado do dia: {_curto(it.get('titulo') or it.get('nome') or '', 70)} por R$ {it['preco_fmt']}"]
+    gancho = " ".join(str(it.get("gancho") or "").split())
+    if gancho:
+        linhas.append(gancho[0].upper() + gancho[1:])
+    linhas += ["", FRASES_PRODUTO[n % len(FRASES_PRODUTO)], "", CTA_PRODUTO, ""]
+    if it.get("plataforma") == "aliexpress":
+        linhas.append("🌎 Internacional (AliExpress): entrega mais demorada e pode ter imposto de importação.")
+    linhas += [AVISO_PRODUTO, "", hashtags_produto(it)]
+    return "\n".join(linhas)
+
+
+def hashtags_produto(it):
+    extra = TAGS_LINHA.get(it.get("linha") or "", "#achadinhosshopee #achadosdashopee")
+    return "#zegarimpo #garimpovip #achadinhos " + extra
+
+
 def preparar():
     from . import instagram
     _saida("tem_post", "false")
@@ -450,6 +523,12 @@ def preparar():
             except Exception as e:
                 print(f"::warning::Reels com produtos não saiu ({e}); sai o Reels só com o Zé.")
                 itens = None
+    produto = None   # 🛍️ 01/01/2027: 1 produto só na legenda (o vídeo não muda)
+    if PRODUTO_LIGADO and not (marco or itens or especial or busca or e_tatu(video.name)):
+        try:
+            produto = produto_do_dia()
+        except Exception as e:
+            print(f"::warning::Produto da legenda não saiu ({e}); sai a legenda só com o Zé.")
     if marco or itens or especial:
         pass
     elif busca:
@@ -496,12 +575,15 @@ def preparar():
         leg = ze_vitrine.legenda(itens, _legenda_propria(n))
     elif e_tatu(video.name):
         leg = legenda_tatu(video.name)
-    else:
-        leg = _legenda_propria(n) + ("\n" + config.compartilhar(n) if config.compartilhar(n) else "") + "\n\n" + PEDIDO + ("\n" + config.LEMBRETE_BIO if config.LEMBRETE_BIO else "") + "\n\n" + HASHTAGS
+    elif produto:
+        leg = legenda_produto(produto, n)
+    else:   # 01/01/2027: um CTA só (segue); a Busca do Zé e o link da bio ficam na bio
+        leg = _legenda_propria(n) + "\n\n" + HASHTAGS
     ARQ_PROX.write_text(json.dumps({"arquivo": f"midia/{nome}", "video": video.name, "legenda": leg, "marco": marco,
-                                    "itens": itens},
+                                    "itens": itens, "produto": produto},
                                    ensure_ascii=False), encoding="utf-8")
-    print(f"🎬 Post {'da Ana' if ANA else 'do Zé'} preparado: {video.name}" + (" (com 3 produtos)" if itens else ""))
+    print(f"🎬 Post {'da Ana' if ANA else 'do Zé'} preparado: {video.name}" + (" (com 3 produtos)" if itens else "")
+          + (" (produto na legenda)" if produto else ""))
     _saida("tem_post", "true")
 
 
@@ -525,12 +607,18 @@ def publicar():
            "permalink": instagram.permalink(media), "status": "postado"}
     if itens:
         reg["vitrine"] = [it["id"] for it in itens]
+    produto = prox.get("produto")
+    if produto:
+        reg["produto"] = produto["id"]
     dados = _carregar()
     dados["posts"].append(reg)
     _salvar(dados)
     if itens:   # "QUERO 2" nos comentários → link do 2º no direct; produtos saem da fila
         ze_vitrine.registrar(media, reg["permalink"], itens)
         print(f"🛍️  Reels com {len(itens)} produtos registrado para o QUERO N.")
+    if produto:   # "QUERO 1" nos comentários → link no direct; o produto sai da fila (não repete no carrossel)
+        ze_vitrine.registrar(media, reg["permalink"], [produto])
+        print("🛍️  Reels com produto na legenda registrado para o QUERO 1.")
     if prox.get("marco"):
         from . import marcos
         marcos.registrar(prox["marco"], media)
@@ -556,7 +644,7 @@ def publicar():
         try:
             reg["fb_post"] = facebook.postar_video(url, legenda_facebook(prox["legenda"]))
             print(f"📘 Zé na página do Facebook ({reg['fb_post']}).")
-            if itens:
+            if itens or produto:
                 ze_vitrine.guardar_fb(media, reg["fb_post"])
         except Exception as e:
             print(f"::warning::Facebook falhou: {e}")
@@ -604,7 +692,9 @@ def comentar():
     if reg.get("comentario") or not reg.get("id_post"):
         print("💬 O último Reels do Zé já tem o comentário dele.")
         return
-    if reg.get("vitrine"):
+    if reg.get("produto"):
+        texto = COMENTARIO_PRODUTO
+    elif reg.get("vitrine"):
         from . import ze_vitrine
         texto = ze_vitrine.COMENTARIO
     else:

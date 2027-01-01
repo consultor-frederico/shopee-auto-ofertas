@@ -193,7 +193,26 @@ def gerar(modo, itens, pasta, v=0):
     return {"arquivos": arqs, "clipe": None, "story": None, "short": None, "tiktok": [], "legenda_tiktok": "",
             "jogo": modo, **extra,
             "itens": [{k: it["oferta"].get(k) for k in ("id", "nome", "titulo", "preco_fmt", "link_afiliado",
-                                                       "plataforma", "imagem", "num")} for it in itens]}
+                                                       "plataforma", "imagem", "num", "linha")} for it in itens]}
+
+
+def par_comparavel(itens, folga=1.5):
+    """Dois itens da mesma linha (cozinha, casa, pet...) com preços parecidos (o mais caro até 1,5x o mais barato).
+    Devolve [a, b] ou None. Entre os pares possíveis, o de preços mais próximos."""
+    from . import linhas
+    from .tiktok_kit import _preco
+    melhor = None
+    for i, a in enumerate(itens):
+        for b in itens[i + 1:]:
+            oa, ob = a["oferta"], b["oferta"]
+            pa, pb = _preco(oa), _preco(ob)
+            if not pa or not pb:
+                continue
+            mesma = linhas.de(oa) == linhas.de(ob) != "achados"
+            razao = max(pa, pb) / min(pa, pb)
+            if mesma and razao <= folga and (melhor is None or razao < melhor[0]):
+                melhor = (razao, [a, b])
+    return melhor[1] if melhor else None
 
 
 def legenda(modo, itens, info):
@@ -205,8 +224,7 @@ def legenda(modo, itens, info):
                   "O Zé garimpou os dois e não consegue escolher. Qual você levaria?", "",
                   f"1️⃣ {_curto(a['titulo'])} — R$ {a['preco_fmt']}",
                   f"2️⃣ {_curto(b['titulo'])} — R$ {b['preco_fmt']}", "",
-                  "👇 Comenta 1 ou 2!",
-                  "Gostou? Comenta QUERO 1 ou QUERO 2 que o Zé te manda o link no direct."]
+                  "👇 Comenta QUERO 1 ou QUERO 2 no que você levaria que o Zé te manda o link no direct!"]
     else:
         o = itens[0]["oferta"]
         ops = info.get("opcoes", [])
@@ -215,8 +233,6 @@ def legenda(modo, itens, info):
         linhas += [f"{'ABC'[i]}) {p}" for i, p in enumerate(ops)]
         linhas += ["", "👇 Chuta A, B ou C nos comentários antes de arrastar! A resposta tá no próximo slide.",
                    "Gostou? Comenta QUERO 1 que o Zé te manda o link no direct."]
-    if config.LEMBRETE_BIO:
-        linhas.append(config.LEMBRETE_BIO)
     linhas += ["", "Preço que o Zé viu na hora do post — pode mudar na loja. Links de afiliado: você paga o mesmo.",
                "", HASHTAGS]
     return "\n".join(linhas)

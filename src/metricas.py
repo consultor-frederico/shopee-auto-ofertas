@@ -13,6 +13,7 @@ Teste: python -m src.metricas   (sem TELEGRAM_CHAT_PRIVADO, só mostra o resumo 
 import html
 import json
 import os
+import re
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -90,6 +91,42 @@ def insights_post(token, media_id):
     return {}, ultimo
 
 
+def views_post(token, media_id):
+    """Visualizações (métrica "views"); None se o Instagram não der para esse post."""
+    try:
+        corpo = _get(token, f"{media_id}/insights", {"metric": "views"})
+        return (corpo.get("data") or [{}])[0].get("values", [{}])[0].get("value")
+    except Exception:
+        return None
+
+
+QUERO = re.compile(r"^\W*quero\b", re.I)
+
+
+def comentarios_post(token, media_id, minha_conta):
+    """01/01/2027: comentários do público (sem os da própria conta) e quantos são QUERO. (None, None) se não der."""
+    try:
+        corpo = _get(token, f"{media_id}/comments", {"fields": "username,text", "limit": 100})
+    except Exception:
+        return None, None
+    publico = [c for c in corpo.get("data") or [] if (c.get("username") or "").lower() != (minha_conta or "").lower()]
+    return len(publico), sum(bool(QUERO.search(c.get("text") or "")) for c in publico)
+
+
+def _produtos_dos_posts():
+    """id do post → 'produto — R$ preço' (top.json: carrosséis e Reels com produto)."""
+    arq = ARQ_HISTORICO.parent / "top.json"
+    try:
+        posts = json.loads(arq.read_text(encoding="utf-8")).get("posts") or {}
+    except Exception:
+        return {}
+    saida = {}
+    for mid, p in posts.items():
+        saida[mid] = " | ".join(f"{(it.get('titulo') or it.get('nome') or '')[:40]} — R$ {it.get('preco_fmt')}"
+                                for it in (p.get("itens") or []))
+    return saida
+
+
 def medir(arroba, token):
     agora = datetime.now(timezone.utc)
     perfil = _get(token, "me", {"fields": "user_id,username,followers_count,media_count"})
@@ -100,13 +137,27 @@ def medir(arroba, token):
     s["alcance_7d"] = conta.get("reach")
     s["visitas_perfil_7d"] = conta.get("profile_views")
     s["erros_conta"] = erros
-    midias = _get(token, "me/media", {"fields": "id,timestamp,media_type,like_count,comments_count,caption",
+    midias = _get(token, "me/media", {"fields": "id,timestamp,media_type,media_product_type,like_count,comments_count,caption",
                                       "limit": POSTS_MEDIDOS}).get("data") or []
     posts, erros_post = [], []
+    produtos = _produtos_dos_posts() if arroba == "@garimpovip4" else {}
     for m in midias:
         ins, erro = insights_post(token, m["id"])
+        publico, quero = comentarios_post(token, m["id"], perfil.get("username"))
+        try:
+            quando = datetime.fromisoformat(m.get("timestamp", "").replace("+0000", "+00:00")).astimezone(BRT)
+            data, hora = quando.strftime("%Y-%m-%d"), quando.strftime("%H:%M")
+        except ValueError:
+            data, hora = m.get("timestamp", "")[:10], None
         posts.append({
-            "data": m.get("timestamp", "")[:10],
+            "id": m["id"],
+            "data": data,
+            "hora": hora,   # horário de Brasília
+            "formato": "REELS" if m.get("media_product_type") == "REELS" else m.get("media_type"),
+            "produto": produtos.get(m["id"]) or None,
+            "views": views_post(token, m["id"]),
+            "comentarios_publico": publico,   # sem os comentários da própria conta
+            "quero": quero,
             "tipo": m.get("media_type"),
             "inicio": (m.get("caption") or "").strip()[:40],
             "curtidas": m.get("like_count"),
@@ -144,11 +195,11 @@ def resumo(s, anterior):
               f"👁 alcance 7 dias: {s['alcance_7d'] if s['alcance_7d'] is not None else 'sem dado'} • "
               f"visitas ao perfil: {s['visitas_perfil_7d'] if s['visitas_perfil_7d'] is not None else 'sem dado'}"]
     if s["ultimos_posts"]:
-        linhas.append("🧾 últimos posts (alcance • salvos • compartilhou):")
+        linhas.append("🧾 últimos posts (alcance • views • comentários do público • QUERO):")
+        q = lambda v: "?" if v is None else v   # noqa: E731 — "?" = o Instagram não deu esse dado
         for p in s["ultimos_posts"][:5]:
-            linhas.append(f"  {p['data'][5:]} {p['alcance'] if p['alcance'] is not None else '?'} • "
-                          f"{p['salvos'] if p['salvos'] is not None else '?'} • "
-                          f"{p['compartilhamentos'] if p['compartilhamentos'] is not None else '?'} "
+            linhas.append(f"  {p['data'][5:]} {p.get('hora') or ''} {'🎬' if p.get('formato') == 'REELS' else '🖼'} "
+                          f"{q(p['alcance'])} • {q(p.get('views'))} • {q(p.get('comentarios_publico'))} • {q(p.get('quero'))} "
                           f"<i>{html.escape(p['inicio'])}</i>")
     if s["erros_conta"] or s["erros_post"]:
         todos = list(s["erros_conta"].values()) + s["erros_post"]
@@ -179,8 +230,10 @@ def rodar():
             print(f"\n{s['conta']}: {len(s['ultimos_posts'])} posts")
             por_tipo = {}
             for p in s["ultimos_posts"]:
-                print(f"  {p['data']} {p['tipo']:<14} alcance {p['alcance']} • salvos {p['salvos']} • "
-                      f"compart. {p['compartilhamentos']} • coment. {p['comentarios']}  {p['inicio']}")
+                print(f"  {p['data']} {p.get('hora') or '--:--'} {p.get('formato') or p['tipo']:<14} alcance {p['alcance']} • "
+                      f"views {p.get('views')} • curtidas {p['curtidas']} • salvos {p['salvos']} • "
+                      f"compart. {p['compartilhamentos']} • coment. público {p.get('comentarios_publico')} • "
+                      f"QUERO {p.get('quero')}  {p['inicio']}" + (f"  [{p['produto']}]" if p.get("produto") else ""))
                 if p["alcance"] is not None:
                     por_tipo.setdefault(p["tipo"], []).append(p["alcance"])
             for tipo, v in por_tipo.items():
