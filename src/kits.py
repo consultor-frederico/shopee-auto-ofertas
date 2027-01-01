@@ -580,17 +580,20 @@ def legenda(tema, itens):
     for i, it in enumerate(itens):
         o = it["oferta"]
         linhas.append(f"{NUM[i]} {o['titulo']} — R$ {o['preco_fmt']}")
-    linhas += ["", "📌 Salva pra não esquecer e manda pra quem tá precisando!",
-               "👇 Comenta QUERO + o número (ex.: QUERO 2) que o Zé te manda o link no direct.",
-               config.chamada_busca()]
+    # 01/01/2027: um CTA só (QUERO + número)
+    linhas += ["", "👇 Comenta QUERO + o número (ex.: QUERO 2) que o Zé te manda o link no direct."]
     dias = dias_para_black_friday()
     if 0 < dias <= 45:
         linhas.append(f"⏳ Faltam {dias} dias pra Black Friday! Segue o Zé pra ver tudo primeiro.")
     if any(it["oferta"].get("internacional") for it in itens):
         linhas.append("🌎 Os itens da AliExpress são internacionais: vêm do exterior, então o prazo de entrega e os "
                       "impostos de importação podem ser cobrados.")
+    tags = []   # máx. 5 hashtags: as do tema primeiro
+    for t in f"{cfg['hashtags']} #zegarimpo #achadinhosshopee".split():
+        if t not in tags and len(tags) < 5:
+            tags.append(t)
     linhas += ["", "Preços conferidos na hora do post, podem mudar na loja. Links de afiliado: você paga o mesmo.",
-               "", f"{cfg['hashtags']} #zegarimpo #achadinhosshopee"]
+               "", " ".join(tags)]
     return "\n".join(linhas)
 
 
