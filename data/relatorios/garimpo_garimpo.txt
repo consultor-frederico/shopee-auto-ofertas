@@ -1,452 +1,484 @@
 📡 Radar de virais: lendo as páginas de achadinhos
 ⚠️  Radar de virais falhou (HTTP 400: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons) — seguindo sem ele.
 🧭 Buscas da rodada: 8 da linha do dia, 0 dos virais, 10 novas da IA, 4 da memória, 2 fixas
-   🗂️ masculino: alicate multifuncional
-   🗂️ automotivo: kit limpeza automotiva
-   🗂️ masculino: lavadora de alta pressão
-   🗂️ automotivo: carregador veicular
-   🗂️ masculino: parafusadeira
-   🗂️ automotivo: gadget carro
-   🗂️ masculino: nível a laser
-   🗂️ automotivo: câmera de ré
-   🧠 lar: luminaria decorativa
-   🧠 eletronicos: mini impressora portátil
-   🧠 eletronicos: mini impressora térmica
-   🧠 brinquedos: cubo mágico magnético
-   ✨ moda: cinto iluminado led
-   ✨ brinquedos: cubo surpresa magnético
-   ✨ lar: dispensador gelo automático compacto
-   ✨ beleza: rolo massagem gelo
-   ✨ casa_fofa: luminária projeção aurora
-   ✨ cabelo: difusor ar quente
-   ✨ automotivo: organizador painel traseiro
-   ✨ pet: bebedouro anti-derramar
-   ✨ masculino: canivete multifuncional dobrável
-   ✨ eletronicos: mini scanner portátil
-❌ Busca 'alicate multifuncional' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'alicate multifuncional' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'alicate multifuncional' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'alicate multifuncional' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'alicate multifuncional' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'alicate multifuncional' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'alicate multifuncional' (pág. 10, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'alicate multifuncional' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'alicate multifuncional' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'alicate multifuncional' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'alicate multifuncional' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'alicate multifuncional' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🔎 'alicate multifuncional' (masculino, linha): 400 resultados
-   📈 2 preços no histórico
+   🗂️ pet: bebedouro portátil pet
+   🗂️ brinquedos: brinquedo educativo
+   🗂️ pet: arranhador gato
+   🗂️ brinquedos: tapete de atividades bebê
+   🗂️ pet: luva removedora de pelos
+   🗂️ brinquedos: lousa mágica
+   🗂️ pet: escova pet removedor pelos
+   🗂️ brinquedos: organizador de fraldas
+   🧠 eletronicos: mini impressora termica
+   🧠 eletronicos: mini impressora portatil
+   🧠 autocuidado: massageador pescoço
+   🧠 lar: mesa de cabeceira
+   ✨ casa_fofa: porta chaveiro acrílico
+   ✨ moda: bolsa saco dobrável
+   ✨ automotivo: luz led traseira rgb
+   ✨ beleza: esponja facial silicone
+   ✨ masculino: cinto porta ferramentas
+   ✨ autocuidado: difusor aromático portátil
+   ✨ pet: cama aquecida cachorro
+   ✨ lar: porta guardanapo magnético
+   ✨ eletronicos: espelho inteligente led
+   ✨ cabelo: capa protetora calor secador
+❌ Busca 'bebedouro portátil pet' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bebedouro portátil pet' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bebedouro portátil pet' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bebedouro portátil pet' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bebedouro portátil pet' (pág. 10, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bebedouro portátil pet' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bebedouro portátil pet' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bebedouro portátil pet' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bebedouro portátil pet' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bebedouro portátil pet' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bebedouro portátil pet' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bebedouro portátil pet' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bebedouro portátil pet' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🔎 'bebedouro portátil pet' (pet, linha): 350 resultados
+   📈 1 preços no histórico
 ℹ️  AliExpress: a lista 'aliexpress.affiliate.hotproduct.query' ainda não foi liberada para a conta — seguindo só com a busca.
+   🅰️ AliExpress: 4 resultados com entrega rápida
+❌ Busca 'brinquedo educativo' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'brinquedo educativo' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'brinquedo educativo' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'brinquedo educativo' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'brinquedo educativo' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'brinquedo educativo' (pág. 10, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'brinquedo educativo' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'brinquedo educativo' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'brinquedo educativo' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'brinquedo educativo' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'brinquedo educativo' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'brinquedo educativo' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🔎 'brinquedo educativo' (brinquedos, linha): 400 resultados
+   📈 129 preços no histórico
    🅰️ AliExpress: 100 resultados com entrega rápida
-❌ Busca 'kit limpeza automotiva' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'kit limpeza automotiva' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'kit limpeza automotiva' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'kit limpeza automotiva' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'kit limpeza automotiva' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'kit limpeza automotiva' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'kit limpeza automotiva' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'kit limpeza automotiva' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'kit limpeza automotiva' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'kit limpeza automotiva' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'kit limpeza automotiva' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🔎 'kit limpeza automotiva' (automotivo, linha): 450 resultados
-   📈 25 preços no histórico
+❌ Busca 'arranhador gato' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'arranhador gato' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'arranhador gato' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'arranhador gato' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'arranhador gato' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'arranhador gato' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'arranhador gato' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'arranhador gato' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'arranhador gato' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'arranhador gato' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'arranhador gato' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'arranhador gato' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'arranhador gato' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'arranhador gato' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🔎 'arranhador gato' (pet, linha): 300 resultados
+   📈 44 preços no histórico
+   🅰️ AliExpress: 100 resultados com entrega rápida
+❌ Busca 'tapete de atividades bebê' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'tapete de atividades bebê' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'tapete de atividades bebê' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'tapete de atividades bebê' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'tapete de atividades bebê' (pág. 10, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'tapete de atividades bebê' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'tapete de atividades bebê' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'tapete de atividades bebê' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'tapete de atividades bebê' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'tapete de atividades bebê' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🔎 'tapete de atividades bebê' (brinquedos, linha): 500 resultados
+   📈 13 preços no histórico
+   🅰️ AliExpress: 98 resultados com entrega rápida
+❌ Busca 'luva removedora de pelos' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'luva removedora de pelos' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'luva removedora de pelos' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'luva removedora de pelos' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'luva removedora de pelos' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'luva removedora de pelos' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'luva removedora de pelos' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'luva removedora de pelos' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'luva removedora de pelos' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'luva removedora de pelos' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'luva removedora de pelos' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'luva removedora de pelos' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'luva removedora de pelos' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'luva removedora de pelos' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🔎 'luva removedora de pelos' (pet, linha): 300 resultados
+   📈 3 preços no histórico
    🅰️ AliExpress: 99 resultados com entrega rápida
-❌ Busca 'lavadora de alta pressão' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'lavadora de alta pressão' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'lavadora de alta pressão' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'lavadora de alta pressão' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'lavadora de alta pressão' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'lavadora de alta pressão' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'lavadora de alta pressão' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'lavadora de alta pressão' (pág. 10, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'lavadora de alta pressão' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'lavadora de alta pressão' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'lavadora de alta pressão' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'lavadora de alta pressão' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'lavadora de alta pressão' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'lavadora de alta pressão' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'lavadora de alta pressão' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🔎 'lavadora de alta pressão' (masculino, linha): 250 resultados
-   📈 20 preços no histórico
+❌ Busca 'lousa mágica' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'lousa mágica' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'lousa mágica' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'lousa mágica' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'lousa mágica' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'lousa mágica' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'lousa mágica' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'lousa mágica' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'lousa mágica' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'lousa mágica' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'lousa mágica' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'lousa mágica' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'lousa mágica' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'lousa mágica' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🔎 'lousa mágica' (brinquedos, linha): 300 resultados
+   📈 10 preços no histórico
+   🅰️ AliExpress: 7 resultados com entrega rápida
+❌ Busca 'escova pet removedor pelos' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'escova pet removedor pelos' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'escova pet removedor pelos' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'escova pet removedor pelos' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'escova pet removedor pelos' (pág. 10, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'escova pet removedor pelos' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'escova pet removedor pelos' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'escova pet removedor pelos' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'escova pet removedor pelos' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'escova pet removedor pelos' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'escova pet removedor pelos' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🔎 'escova pet removedor pelos' (pet, linha): 450 resultados
+   📈 1 preços no histórico
+❌ Busca 'organizador de fraldas' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'organizador de fraldas' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'organizador de fraldas' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'organizador de fraldas' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'organizador de fraldas' (pág. 10, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'organizador de fraldas' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'organizador de fraldas' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'organizador de fraldas' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'organizador de fraldas' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'organizador de fraldas' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'organizador de fraldas' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'organizador de fraldas' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'organizador de fraldas' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'organizador de fraldas' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🔎 'organizador de fraldas' (brinquedos, linha): 300 resultados
+   📈 5 preços no histórico
    🅰️ AliExpress: 100 resultados com entrega rápida
-❌ Busca 'carregador veicular' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'carregador veicular' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'carregador veicular' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'carregador veicular' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'carregador veicular' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'carregador veicular' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'carregador veicular' (pág. 10, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'carregador veicular' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'carregador veicular' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'carregador veicular' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'carregador veicular' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'carregador veicular' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'carregador veicular' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'carregador veicular' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🔎 'carregador veicular' (automotivo, linha): 300 resultados
-   📈 27 preços no histórico
-   🅰️ AliExpress: 100 resultados com entrega rápida
-❌ Busca 'parafusadeira' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'parafusadeira' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'parafusadeira' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'parafusadeira' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'parafusadeira' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'parafusadeira' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'parafusadeira' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'parafusadeira' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'parafusadeira' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'parafusadeira' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🔎 'parafusadeira' (masculino, linha): 500 resultados
-   📈 85 preços no histórico
-   🅰️ AliExpress: 99 resultados com entrega rápida
-❌ Busca 'gadget carro' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'gadget carro' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'gadget carro' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'gadget carro' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'gadget carro' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'gadget carro' (pág. 10, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'gadget carro' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'gadget carro' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'gadget carro' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'gadget carro' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'gadget carro' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'gadget carro' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'gadget carro' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'gadget carro' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🔎 'gadget carro' (automotivo, linha): 300 resultados
+❌ Busca 'mini impressora termica' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora termica' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora termica' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora termica' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora termica' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora termica' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora termica' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora termica' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora termica' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora termica' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora termica' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora termica' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🔎 'mini impressora termica' (eletronicos, memoria): 400 resultados
    📈 2 preços no histórico
-   🅰️ AliExpress: 96 resultados com entrega rápida
-❌ Busca 'nível a laser' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'nível a laser' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'nível a laser' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🔎 'nível a laser' (masculino, linha): 850 resultados
-   📈 18 preços no histórico
-   🅰️ AliExpress: 88 resultados com entrega rápida
-❌ Busca 'câmera de ré' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'câmera de ré' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'câmera de ré' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'câmera de ré' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'câmera de ré' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'câmera de ré' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'câmera de ré' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'câmera de ré' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'câmera de ré' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'câmera de ré' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'câmera de ré' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'câmera de ré' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🔎 'câmera de ré' (automotivo, linha): 400 resultados
+   🅰️ AliExpress: 100 resultados com entrega rápida
+❌ Busca 'mini impressora portatil' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora portatil' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora portatil' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora portatil' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora portatil' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora portatil' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora portatil' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora portatil' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora portatil' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora portatil' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora portatil' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora portatil' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora portatil' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora portatil' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora portatil' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora portatil' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mini impressora portatil' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🔎 'mini impressora portatil' (eletronicos, memoria): 150 resultados
    📈 4 preços no histórico
    🅰️ AliExpress: 100 resultados com entrega rápida
-❌ Busca 'luminaria decorativa' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminaria decorativa' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminaria decorativa' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminaria decorativa' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminaria decorativa' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminaria decorativa' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminaria decorativa' (pág. 10, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminaria decorativa' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminaria decorativa' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminaria decorativa' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminaria decorativa' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminaria decorativa' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminaria decorativa' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🔎 'luminaria decorativa' (lar, memoria): 350 resultados
-   📈 14 preços no histórico
+❌ Busca 'massageador pescoço' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'massageador pescoço' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'massageador pescoço' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'massageador pescoço' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'massageador pescoço' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'massageador pescoço' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'massageador pescoço' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'massageador pescoço' (pág. 10, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'massageador pescoço' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'massageador pescoço' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'massageador pescoço' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'massageador pescoço' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'massageador pescoço' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'massageador pescoço' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'massageador pescoço' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'massageador pescoço' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'massageador pescoço' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'massageador pescoço' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🔎 'massageador pescoço' (autocuidado, memoria): 100 resultados
+   📈 27 preços no histórico
    🅰️ AliExpress: 100 resultados com entrega rápida
-❌ Busca 'mini impressora portátil' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini impressora portátil' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini impressora portátil' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini impressora portátil' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini impressora portátil' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini impressora portátil' (pág. 10, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini impressora portátil' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini impressora portátil' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini impressora portátil' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini impressora portátil' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🔎 'mini impressora portátil' (eletronicos, memoria): 500 resultados
-   📈 29 preços no histórico
+❌ Busca 'mesa de cabeceira' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mesa de cabeceira' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mesa de cabeceira' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mesa de cabeceira' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mesa de cabeceira' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mesa de cabeceira' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mesa de cabeceira' (pág. 10, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mesa de cabeceira' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mesa de cabeceira' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mesa de cabeceira' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'mesa de cabeceira' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🔎 'mesa de cabeceira' (lar, memoria): 450 resultados
+   📈 54 preços no histórico
    🅰️ AliExpress: 100 resultados com entrega rápida
-❌ Busca 'mini impressora térmica' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini impressora térmica' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini impressora térmica' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini impressora térmica' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini impressora térmica' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini impressora térmica' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini impressora térmica' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini impressora térmica' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini impressora térmica' (pág. 10, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini impressora térmica' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini impressora térmica' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini impressora térmica' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini impressora térmica' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini impressora térmica' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini impressora térmica' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🔎 'mini impressora térmica' (eletronicos, memoria): 250 resultados
-   📈 3 preços no histórico
-   🅰️ AliExpress: 100 resultados com entrega rápida
-❌ Busca 'cubo mágico magnético' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'cubo mágico magnético' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'cubo mágico magnético' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'cubo mágico magnético' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'cubo mágico magnético' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'cubo mágico magnético' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'cubo mágico magnético' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'cubo mágico magnético' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'cubo mágico magnético' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'cubo mágico magnético' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'cubo mágico magnético' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'cubo mágico magnético' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🔎 'cubo mágico magnético' (brinquedos, memoria): 400 resultados
-   🅰️ AliExpress: 97 resultados com entrega rápida
-❌ Busca 'cinto iluminado led' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'cinto iluminado led' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'cinto iluminado led' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🔎 'cinto iluminado led' (moda, ia): 0 resultados
-❌ Busca 'cubo surpresa magnético' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'cubo surpresa magnético' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'cubo surpresa magnético' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'cubo surpresa magnético' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'cubo surpresa magnético' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'cubo surpresa magnético' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'cubo surpresa magnético' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'cubo surpresa magnético' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🔎 'cubo surpresa magnético' (brinquedos, ia): 0 resultados
-❌ Busca 'dispensador gelo automático compacto' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'dispensador gelo automático compacto' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🔎 'dispensador gelo automático compacto' (lar, ia): 0 resultados
-❌ Busca 'rolo massagem gelo' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'rolo massagem gelo' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'rolo massagem gelo' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'rolo massagem gelo' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'rolo massagem gelo' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'rolo massagem gelo' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'rolo massagem gelo' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'rolo massagem gelo' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🔎 'rolo massagem gelo' (beleza, ia): 350 resultados
+❌ Busca 'porta chaveiro acrílico' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'porta chaveiro acrílico' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'porta chaveiro acrílico' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'porta chaveiro acrílico' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'porta chaveiro acrílico' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'porta chaveiro acrílico' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'porta chaveiro acrílico' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'porta chaveiro acrílico' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🔎 'porta chaveiro acrílico' (casa_fofa, ia): 449 resultados
    📈 1 preços no histórico
-   🅰️ AliExpress: 100 resultados com entrega rápida
-❌ Busca 'luminária projeção aurora' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminária projeção aurora' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminária projeção aurora' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminária projeção aurora' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminária projeção aurora' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminária projeção aurora' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminária projeção aurora' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminária projeção aurora' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminária projeção aurora' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminária projeção aurora' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminária projeção aurora' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminária projeção aurora' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminária projeção aurora' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminária projeção aurora' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'luminária projeção aurora' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🔎 'luminária projeção aurora' (casa_fofa, ia): 0 resultados
-❌ Busca 'difusor ar quente' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'difusor ar quente' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'difusor ar quente' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'difusor ar quente' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'difusor ar quente' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'difusor ar quente' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'difusor ar quente' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'difusor ar quente' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'difusor ar quente' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🔎 'difusor ar quente' (cabelo, ia): 200 resultados
-   📈 2 preços no histórico
-   🅰️ AliExpress: 55 resultados com entrega rápida
-❌ Busca 'organizador painel traseiro' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'organizador painel traseiro' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'organizador painel traseiro' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'organizador painel traseiro' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'organizador painel traseiro' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'organizador painel traseiro' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'organizador painel traseiro' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'organizador painel traseiro' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🔎 'organizador painel traseiro' (automotivo, ia): 0 resultados
-❌ Busca 'bebedouro anti-derramar' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'bebedouro anti-derramar' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'bebedouro anti-derramar' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'bebedouro anti-derramar' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'bebedouro anti-derramar' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'bebedouro anti-derramar' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'bebedouro anti-derramar' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🔎 'bebedouro anti-derramar' (pet, ia): 0 resultados
-❌ Busca 'canivete multifuncional dobrável' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'canivete multifuncional dobrável' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'canivete multifuncional dobrável' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'canivete multifuncional dobrável' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'canivete multifuncional dobrável' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'canivete multifuncional dobrável' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'canivete multifuncional dobrável' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'canivete multifuncional dobrável' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'canivete multifuncional dobrável' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'canivete multifuncional dobrável' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'canivete multifuncional dobrável' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🔎 'canivete multifuncional dobrável' (masculino, ia): 100 resultados
-❌ Busca 'mini scanner portátil' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini scanner portátil' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini scanner portátil' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini scanner portátil' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini scanner portátil' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini scanner portátil' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini scanner portátil' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini scanner portátil' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini scanner portátil' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'mini scanner portátil' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🔎 'mini scanner portátil' (eletronicos, ia): 342 resultados
-   📈 2 preços no histórico
-   🅰️ AliExpress: 39 resultados com entrega rápida
-❌ Busca 'camiseta masculina' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'camiseta masculina' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'camiseta masculina' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'camiseta masculina' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'camiseta masculina' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'camiseta masculina' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'camiseta masculina' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'camiseta masculina' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'camiseta masculina' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'camiseta masculina' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'camiseta masculina' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'camiseta masculina' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'camiseta masculina' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🔎 'camiseta masculina' (masculino): 350 resultados
-   📈 168 preços no histórico
+   🅰️ AliExpress: 99 resultados com entrega rápida
+❌ Busca 'bolsa saco dobrável' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bolsa saco dobrável' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bolsa saco dobrável' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bolsa saco dobrável' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bolsa saco dobrável' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bolsa saco dobrável' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bolsa saco dobrável' (pág. 10, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bolsa saco dobrável' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bolsa saco dobrável' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bolsa saco dobrável' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bolsa saco dobrável' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bolsa saco dobrável' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bolsa saco dobrável' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bolsa saco dobrável' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'bolsa saco dobrável' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🔎 'bolsa saco dobrável' (moda, ia): 250 resultados
+   🅰️ AliExpress: 98 resultados com entrega rápida
+❌ Busca 'luz led traseira rgb' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'luz led traseira rgb' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'luz led traseira rgb' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'luz led traseira rgb' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'luz led traseira rgb' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🔎 'luz led traseira rgb' (automotivo, ia): 28 resultados
+❌ Busca 'esponja facial silicone' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'esponja facial silicone' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'esponja facial silicone' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'esponja facial silicone' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'esponja facial silicone' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'esponja facial silicone' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'esponja facial silicone' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'esponja facial silicone' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'esponja facial silicone' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'esponja facial silicone' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🔎 'esponja facial silicone' (beleza, ia): 379 resultados
+   🅰️ AliExpress: 23 resultados com entrega rápida
+❌ Busca 'cinto porta ferramentas' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'cinto porta ferramentas' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'cinto porta ferramentas' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'cinto porta ferramentas' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'cinto porta ferramentas' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'cinto porta ferramentas' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'cinto porta ferramentas' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'cinto porta ferramentas' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'cinto porta ferramentas' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'cinto porta ferramentas' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'cinto porta ferramentas' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🔎 'cinto porta ferramentas' (masculino, ia): 450 resultados
+   🅰️ AliExpress: 69 resultados com entrega rápida
+❌ Busca 'difusor aromático portátil' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'difusor aromático portátil' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'difusor aromático portátil' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🔎 'difusor aromático portátil' (autocuidado, ia): 13 resultados
+❌ Busca 'cama aquecida cachorro' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'cama aquecida cachorro' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'cama aquecida cachorro' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'cama aquecida cachorro' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'cama aquecida cachorro' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🔎 'cama aquecida cachorro' (pet, ia): 6 resultados
+   🅰️ AliExpress: 11 resultados com entrega rápida
+❌ Busca 'porta guardanapo magnético' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'porta guardanapo magnético' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'porta guardanapo magnético' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'porta guardanapo magnético' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'porta guardanapo magnético' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'porta guardanapo magnético' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'porta guardanapo magnético' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'porta guardanapo magnético' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'porta guardanapo magnético' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🔎 'porta guardanapo magnético' (lar, ia): 0 resultados
+❌ Busca 'espelho inteligente led' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'espelho inteligente led' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'espelho inteligente led' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'espelho inteligente led' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'espelho inteligente led' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'espelho inteligente led' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'espelho inteligente led' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🔎 'espelho inteligente led' (eletronicos, ia): 270 resultados
+❌ Busca 'capa protetora calor secador' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'capa protetora calor secador' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'capa protetora calor secador' (pág. 3, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'capa protetora calor secador' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'capa protetora calor secador' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🔎 'capa protetora calor secador' (cabelo, ia): 0 resultados
+❌ Busca 'fone bluetooth' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'fone bluetooth' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'fone bluetooth' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'fone bluetooth' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'fone bluetooth' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'fone bluetooth' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'fone bluetooth' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'fone bluetooth' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'fone bluetooth' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'fone bluetooth' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'fone bluetooth' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🔎 'fone bluetooth' (eletronicos): 450 resultados
+   📈 128 preços no histórico
+   🅰️ AliExpress: 48 resultados com entrega rápida
+❌ Busca 'boné masculino' (pág. 1, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'boné masculino' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'boné masculino' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'boné masculino' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'boné masculino' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'boné masculino' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'boné masculino' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'boné masculino' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca 'boné masculino' (pág. 2, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🔎 'boné masculino' (masculino): 550 resultados
+   📈 18 preços no histórico
    🅰️ AliExpress: 50 resultados com entrega rápida
-❌ Busca 'babyliss automático' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'babyliss automático' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'babyliss automático' (pág. 1, ordem 5): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'babyliss automático' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca 'babyliss automático' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🔎 'babyliss automático' (cabelo): 13 resultados
-   📈 1 preços no histórico
-❌ Loja Florence Espelhos: Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🏪 Loja 'Florence Espelhos': 0 produtos (0 do nosso nicho)
-❌ Loja XQW - ELETRÔNICOS E VARIEDADES: Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🏪 Loja 'XQW - ELETRÔNICOS E VARIEDADES': 100 produtos (74 do nosso nicho)
-❌ Loja Mais Barato Brinquedos: Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🏪 Loja 'Mais Barato Brinquedos': 0 produtos (0 do nosso nicho)
-❌ Loja Shantou Ecommerce: Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🏪 Loja 'Shantou Ecommerce': 50 produtos (45 do nosso nicho)
-🔥 Em alta na Shopee: 500 produtos (362 do nosso nicho)
-❌ Busca '101304' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101304' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101304' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101304' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101304' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101304' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101304' (pág. 10, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101304' (pág. 14, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101304' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🗂️  Categoria 101304 (masculino): 450 produtos
-❌ Busca '101119' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101119' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101119' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101119' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101119' (pág. 10, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101119' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101119' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101119' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101119' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101119' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101119' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🗂️  Categoria 101119 (eletronicos): 350 produtos
-❌ Busca '101061' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101061' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101061' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101061' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101061' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101061' (pág. 14, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101061' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101061' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101061' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🗂️  Categoria 101061 (masculino): 450 produtos
-❌ Busca '100195' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '100195' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '100195' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '100195' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '100195' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '100195' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '100195' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '100195' (pág. 13, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '100195' (pág. 14, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '100195' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '100195' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🗂️  Categoria 100195 (lar): 350 produtos
-❌ Busca '101407' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101407' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101407' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101407' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101407' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101407' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101407' (pág. 13, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101407' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101407' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101407' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🗂️  Categoria 101407 (brinquedos): 400 produtos
-❌ Busca '101007' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101007' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101007' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101007' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101007' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101007' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101007' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101007' (pág. 10, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101007' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101007' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101007' (pág. 13, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101007' (pág. 14, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101007' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101007' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101007' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-❌ Busca '101007' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
-🗂️  Categoria 101007 (brinquedos): 100 produtos
-📊 Passaram nos números: 747 {'linha': 252, 'memoria': 131, 'ia': 4, 'fixa': 63, 'loja': 16, 'em_alta': 47, 'categoria': 234} | Recusados: {'poucas vendas': 4971, 'comissão baixa': 2054, 'nota baixa': 2295, 'palavra proibida': 22, 'vendedor pouco avaliado': 7, 'já está na Ana': 2, 'preço fora da faixa': 1}
-🔁 Sem repetidos/parecidos: 593 de 747
-⏳ Groq/openai/gpt-oss-120b: limite por minuto — esperando 17s
-⏳ Groq/openai/gpt-oss-120b: limite por minuto — esperando 5s
-⏳ Groq/openai/gpt-oss-120b: limite por minuto — esperando 24s
+🏪 Loja 'Mecolour loja oficial': 128 produtos (120 do nosso nicho)
+🏪 Loja 'A casa iluminada': 117 produtos (4 do nosso nicho)
+❌ Loja WE MIRROR: Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🏪 Loja 'WE MIRROR': 0 produtos (0 do nosso nicho)
+❌ Loja MEDOOSI-1: Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🏪 Loja 'MEDOOSI-1': 0 produtos (0 do nosso nicho)
+🔥 Em alta na Shopee: 499 produtos (363 do nosso nicho)
+❌ Busca '101348' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '101348' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '101348' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '101348' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '101348' (pág. 13, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '101348' (pág. 14, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '101348' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '101348' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🗂️  Categoria 101348 (eletronicos): 500 produtos
+❌ Busca '100927' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100927' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100927' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100927' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100927' (pág. 10, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100927' (pág. 13, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100927' (pág. 14, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100927' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100927' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100927' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100927' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100927' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🗂️  Categoria 100927 (pet): 300 produtos
+❌ Busca '100185' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100185' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100185' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100185' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100185' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100185' (pág. 10, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100185' (pág. 14, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100185' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🗂️  Categoria 100185 (eletronicos): 500 produtos
+❌ Busca '101259' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '101259' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '101259' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '101259' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '101259' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '101259' (pág. 10, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '101259' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '101259' (pág. 13, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '101259' (pág. 14, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '101259' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '101259' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '101259' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🗂️  Categoria 101259 (lar): 300 produtos
+❌ Busca '100920' (pág. 2, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100920' (pág. 3, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100920' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100920' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100920' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100920' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100920' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100920' (pág. 10, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100920' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100920' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100920' (pág. 14, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100920' (pág. 1, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100920' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100920' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🗂️  Categoria 100920 (pet): 200 produtos
+❌ Busca '100867' (pág. 4, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100867' (pág. 5, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100867' (pág. 6, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100867' (pág. 7, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100867' (pág. 8, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100867' (pág. 9, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100867' (pág. 10, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100867' (pág. 11, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100867' (pág. 12, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100867' (pág. 13, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100867' (pág. 14, ordem 2): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100867' (pág. 1, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100867' (pág. 2, ordem 1): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100867' (pág. 2, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+❌ Busca '100867' (pág. 3, ordem 2, ams): Shopee retornou erro: [{'message': 'error [10000]: System Error', 'path': ['productOfferV2'], 'extensions': {'code': 10000, 'message': 'System Error'}}]
+🗂️  Categoria 100867 (beleza): 150 produtos
+📊 Passaram nos números: 586 {'linha': 140, 'memoria': 153, 'ia': 8, 'fixa': 136, 'loja': 9, 'em_alta': 46, 'categoria': 94} | Recusados: {'comissão baixa': 2194, 'poucas vendas': 4716, 'nota baixa': 2919, 'palavra proibida': 27, 'vendedor pouco avaliado': 11, 'já está na Ana': 1, 'preço fora da faixa': 6}
+🔁 Sem repetidos/parecidos: 466 de 586
 ⏳ Groq/openai/gpt-oss-120b: limite por minuto — esperando 20s
+⏳ Groq/openai/gpt-oss-120b: limite por minuto — esperando 20s
+⏳ Groq/openai/gpt-oss-120b: limite por minuto — esperando 23s
+   📷 foto fraca (4) → só Telegram: Impressora Portátil de Jato de Tinta DCODE DC15, Máquina de 
+   📷 foto forte (8) → sobe para o Instagram: Blocos Magnéticos 200 Peças + 7 Bonecos Brinquedo Educativo 
+   📷 foto forte (9) → sobe para o Instagram: Kit 56/80/120 Trem Magnético Peças Cube Track Brinquedo Educ
+   📷 foto forte (8) → sobe para o Instagram: Luminária de mesa moderna em forma de cogumelo LED laranja c
+   📷 foto forte (9) → sobe para o Instagram: Lâmpada de cabeceira portátil com 13 cores mudando, com cont
+   📷 foto forte (8) → sobe para o Instagram: Árvore de Natal Montessori em Feltro, 32 Enfeites com Pisca 
+📷 Fotos avaliadas: 15 de 15 | barradas: 1 | subiram pela foto: 5
+🧭 Ouro/Achado por origem da busca: {'linha': 3, 'memoria': 7}
+📏 Ouro/Achado por página dos mais vendidos: 1-8 = 2 | 9+ = 0
+🏅 Ouro: 4 | 💎 Achado escondido: 6 | 🥈 Prata: 26 | descartados pela curadoria: 185
+🏆 Buscas que mais renderam nesta rodada: mini impressora portatil (4), brinquedo educativo (3), mini impressora termica (2), mesa de cabeceira (1)
+Awin: acrescentando 2 feed(s) de marca que não estavam no AWIN_FEED_URL.
+🏬 Marcas (Awin): 1369 produtos válidos no feed {'Shark Ninja': 18, 'Arno': 88, 'VX Case': 768, 'Lego': 168, 'Lauri Esporte': 327} | recusados: {'acessório ou reposição': 1542, 'sem nome': 7, 'licença (franquia)': 260, 'acima de R$ 1000': 96} | versões de voltagem repetidas: 1804
+⏳ Groq/openai/gpt-oss-120b: limite por minuto — esperando 15s
 ⏳ Groq/openai/gpt-oss-120b: limite por minuto — esperando 8s
 ⏳ Groq/openai/gpt-oss-120b: limite por minuto — esperando 5s
-⚠️  Groq/openai/gpt-oss-120b respondeu HTTP 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kgsd8c9wfyp8bzvj0rjxeeg4` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4187, Req
-   📷 foto forte (9) → sobe para o Instagram: Impressora de fotos portátil Bluetooth para desktop FI202, 6
-   📷 foto forte (8) → sobe para o Instagram: Niimbot d11 nova versão impressora de etiquetas mini portáti
-   📷 foto forte (8) → sobe para o Instagram: Impressora Mini Sem Fio - Kit de Impressão Térmica Portátil,
-   📷 foto forte (9) → sobe para o Instagram: 2026 Novo Estilo tênis infantis meninos estudantes casuais s
-   📷 foto forte (9) → sobe para o Instagram: Super Carrinho de Controle Remoto Solta Fumaça Corrida 2.4Gh
-   📷 foto forte (8) → sobe para o Instagram: Filamento PETG 1kg 1.75mm Para Impressora 3D Alta Resistênci
-   📷 foto forte (8) → sobe para o Instagram: Fita Métrica a Laser Profissional HILDA com Nível a Laser Ve
-📷 Fotos avaliadas: 23 de 23 | barradas: 0 | subiram pela foto: 7
-🧭 Ouro/Achado por origem da busca: {'memoria': 6, 'categoria': 3, 'linha': 1}
-📏 Ouro/Achado por página dos mais vendidos: 1-8 = 1 | 9+ = 0
-🏅 Ouro: 9 | 💎 Achado escondido: 1 | 🥈 Prata: 71 | descartados pela curadoria: 166
-🏆 Buscas que mais renderam nesta rodada: mini impressora portátil (3), luminaria decorativa (3), categoria 101407 (2), categoria 101061 (1), nível a laser (1)
-Awin: acrescentando 2 feed(s) de marca que não estavam no AWIN_FEED_URL.
-🏬 Marcas (Awin): 1369 produtos válidos no feed {'Shark Ninja': 18, 'Arno': 88, 'VX Case': 768, 'Lego': 168, 'Lauri Esporte': 327} | recusados: {'acessório ou reposição': 1542, 'sem nome': 7, 'licença (franquia)': 261, 'acima de R$ 1000': 96} | versões de voltagem repetidas: 1804
-⏳ Groq/openai/gpt-oss-20b: limite por minuto — esperando 6s
-📷 Fotos avaliadas: 9 de 9 | barradas: 0 | subiram pela foto: 0
+📷 Fotos avaliadas: 8 de 8 | barradas: 0 | subiram pela foto: 0
 🏬 Marcas: 1 produtos comuns ficaram de fora (ex.: Tênis Adidas Adizero Drive RC Mascu)
-🏬 Marcas para o perfil garimpo: 149 disponíveis, entram na rodada: {'Lego': 3, 'Lauri Esporte': 3, 'Shark Ninja': 2, 'VX Case': 3, 'Arno': 1}.
-   ↪️  ouro fora da fila (loja Stone's Store cheia na fila): Fita Métrica a Laser Profissional HILDA com Nível a Laser Ve
-🗂️  Linha FERRAMENTAS, CARRO: 1 na frente da fila
-   ↪️  ouro fora da fila (família impressora já tem 1 na fila): Impressora de fotos portátil Bluetooth para desktop FI202, 6
-   ↪️  ouro fora da fila (família impressora já tem 1 na fila): Niimbot d11 nova versão impressora de etiquetas mini portáti
-   ↪️  ouro fora da fila (família impressora já tem 1 na fila): Impressora Mini Sem Fio - Kit de Impressão Térmica Portátil,
-   ↪️  ouro fora da fila (família luminaria já tem 1 na fila): Luz de projeção com efeito de ondulação na água, luminária n
-   ↪️  achado fora da fila (família luminaria já tem 1 na fila): 2026 Hayao Miyazaki Sonhando com as Estrelas Caixa Surpresa 
-   ↪️  ouro fora da fila (família luminaria já tem 1 na fila): Lâmpada de Parede LED Programável com Efeito de Rolagem, Luz
-   ↪️  ouro fora da fila (loja Stone's Store cheia na fila): Fita Métrica a Laser Profissional HILDA com Nível a Laser Ve
-   ↪️  ouro fora da fila (mesma palavra): 1:16 Carrinho Controle Remoto Carro De Escalada De Liga Pres
+🏬 Marcas para o perfil garimpo: 149 disponíveis, entram na rodada: {'Lego': 3, 'VX Case': 3, 'Lauri Esporte': 3, 'Shark Ninja': 3, 'Arno': 1}.
+   ↪️  ouro fora da fila (família blocos de montar já tem 1 na fila): Blocos Magnéticos 200 Peças + 7 Bonecos Brinquedo Educativo 
+   ↪️  ouro fora da fila (família blocos de montar já tem 1 na fila): Kit 56/80/120 Trem Magnético Peças Cube Track Brinquedo Educ
    ↪️  ouro fora da fila (família blocos de montar já tem 1 na fila): LEGO Creator 3 em 1 - Navio pirata icônico
    ↪️  ouro fora da fila (família blocos de montar já tem 1 na fila): LEGO City - Trem a vapor vintage
    ↪️  ouro fora da fila (família blocos de montar já tem 1 na fila): LEGO Friends - Passeio de montanha-russa da sereia
-🏷️  Conhecidos: 1 entram na fila (de 31 candidatos)
+🗂️  Linha PET, BEBÊ E CRIANÇA: 2 na frente da fila
+   ↪️  ouro fora da fila (mesma palavra): Blocos Magnéticos 200 Peças + 7 Bonecos Brinquedo Educativo 
+   ↪️  ouro fora da fila (mesma palavra): Kit 56/80/120 Trem Magnético Peças Cube Track Brinquedo Educ
+   ↪️  ouro fora da fila (família blocos de montar já tem 1 na fila): LEGO Creator 3 em 1 - Navio pirata icônico
+   ↪️  ouro fora da fila (família blocos de montar já tem 1 na fila): LEGO City - Trem a vapor vintage
+   ↪️  ouro fora da fila (família blocos de montar já tem 1 na fila): LEGO Friends - Passeio de montanha-russa da sereia
+   ↪️  ouro fora da fila (mesma palavra): Luminária de mesa moderna em forma de cogumelo LED laranja c
+   ↪️  ouro fora da fila (mesmo tipo (impressora)): Impressora de fotos portátil Bluetooth para desktop FI202, 6
+   ↪️  achado fora da fila (mesma palavra): Niimbot d110 impressora de etiquetas portátil inteligente mi
+   ↪️  achado fora da fila (mesma palavra): Niimbot d110 mini impressora térmica portátil bolso intelige
+   ↪️  achado fora da fila (mesma palavra): Impressora de Etiquetas Térmicas NIIMBOT D110 Mini Portátil,
+   ↪️  achado fora da fila (mesma família (impressora)): Marklife p15 impressora térmica portátil mini impressora de 
+🏷️  Conhecidos: 2 entram na fila (de 13 candidatos)
 🛒 Mercado Livre: 0 entram na fila (vaga própria)
-🥈 masculino   R$   413,59  comissão R$ 28.95 (7%)  2178 vendas  uau 7  Lavadora 200Bar 6 em 1
-🏅 masculino   R$    49,85  comissão R$ 6.48 (13%)  1385 vendas  uau 8  Tênis Infantil Estilo 2026
-🏅 brinquedos  R$    95,98  comissão R$ 7.68 (8%)  575 vendas  uau 8  Mini Avião Controle Remoto
-⏳ Groq/openai/gpt-oss-20b: limite por minuto — esperando 12s
-🥈 lar         R$   216,02  comissão R$ 19.44 (9%)  569 vendas  uau 5  Mixer 5 em 1 Inox 1000W
+⏳ Groq/openai/gpt-oss-120b: limite por minuto — esperando 8s
+⏳ Groq/openai/gpt-oss-120b: limite por minuto — esperando 8s
+💎 brinquedos  R$   118,00  comissão R$ 10.62 (9%)  148 vendas  uau 8  Árvore de Natal Montessori
+🥈 lar         R$    83,19  comissão R$ 5.82 (7%)  1931 vendas  uau 8  Lâmpada de cabeceira portátil
+⏳ Groq/openai/gpt-oss-120b: limite por minuto — esperando 16s
+🥈 eletronicos R$   898,99  comissão R$ 89.90 (10%)  2518 vendas  uau 7  Climatizador Ventisol Turbo 60
+⏳ Groq/openai/gpt-oss-120b: limite por minuto — esperando 2s
+⏳ Groq/openai/gpt-oss-120b: limite por minuto — esperando 6s
+🥈 autocuidado R$    95,99  comissão R$ 6.72 (7%)  4145 vendas  uau 7  Pistola de Massagem Portátil
+💎 eletronicos R$   293,97  comissão R$ 20.58 (7%)  284 vendas  uau 9  Impressora Portátil DCODE DC15
+⏳ Groq/openai/gpt-oss-120b: limite por minuto — esperando 9s
+⏳ Groq/openai/gpt-oss-120b: limite por minuto — esperando 8s
+🥈 eletronicos R$   848,00  comissão R$ 84.80 (10%)  0 vendas  uau 7  Kit Golden Glow
+🥈 eletronicos R$   198,47  comissão R$ 13.89 (7%)  7537 vendas  uau 5  QCY Crossky C50 CT06
+⏳ Groq/openai/gpt-oss-120b: limite por minuto — esperando 11s
+🥈 masculino   R$ 1.889,10  comissão R$ 207.80 (11%)  0 vendas  uau 6  Jaqueta Columbia Bugaboo III
 
-🏁 4 novas ofertas (4 com legenda da IA). Pendentes na fila: 50.
+🏁 8 novas ofertas (8 com legenda da IA). Pendentes na fila: 53.
