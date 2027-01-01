@@ -10,9 +10,9 @@ on:
         type: string
         required: true
       destino:
-        description: 'Onde sai: instagram (posta), whatsapp (manda no seu Telegram com o botão Compartilhar) ou tiktok (rascunho no app + kit no Telegram)'
+        description: 'Onde sai: instagram (posta), whatsapp (manda no seu Telegram com o botão Compartilhar) ou tiktok (rascunho no app + kit no Telegram); telegram manda só o vídeo (.mp4) ao canal do Telegram'
         type: choice
-        options: [instagram, whatsapp, tiktok]
+        options: [instagram, whatsapp, tiktok, telegram]
         default: instagram
       perfil:
         description: 'Conta do Instagram'

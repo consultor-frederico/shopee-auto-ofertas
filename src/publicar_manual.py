@@ -63,6 +63,24 @@ def enviar_tiktok(nome, p):
     tiktok_kit.enviar([str(arte)], p.get("legenda_tiktok") or p["legenda"])
 
 
+def enviar_telegram_canal(nome, p, url=None):
+    """Vídeo do post no canal do Telegram. 01/01/2027: o upload de 16 MB deu timeout na virada; agora o Telegram
+    baixa o vídeo pelo link do site (até 20 MB) e só se isso falhar o arquivo é enviado daqui."""
+    chat = os.getenv("TELEGRAM_CHAT_ID", "").strip()
+    if not chat:
+        raise RuntimeError("TELEGRAM_CHAT_ID ausente")
+    legenda = (p.get("legenda_telegram") or p["legenda"])[:1000]
+    if url:
+        try:
+            return telegram._api("sendVideo", data={"chat_id": chat, "video": url, "caption": legenda,
+                                                    "supports_streaming": "true"})
+        except Exception as e:
+            print(f"::warning::Telegram pelo link falhou ({e}); enviando o arquivo")
+    with open(RAIZ / "manuais" / f"{nome}.mp4", "rb") as f:
+        return telegram._api("sendVideo", data={"chat_id": chat, "caption": legenda, "supports_streaming": "true"},
+                             files={"video": f})
+
+
 def outros_canais(nome, p, url, ig_id):
     """28/12/2026 (vídeo de Ano Novo, pedido do Fred: "todos os canais"): com "todos_canais": true no posts.json,
     o Reels também vai para o story, a página do Facebook, o canal do Telegram, o TikTok (rascunho) e o seu
@@ -96,10 +114,7 @@ def outros_canais(nome, p, url, ig_id):
                                              "supports_streaming": "true"}, files={"video": f})
 
     def canal_telegram():
-        chat = os.getenv("TELEGRAM_CHAT_ID", "").strip()
-        if not chat:
-            raise RuntimeError("TELEGRAM_CHAT_ID ausente")
-        _video_telegram(chat, p.get("legenda_telegram") or p["legenda"])
+        enviar_telegram_canal(nome, p, url)
 
     def tiktok_():
         from . import tiktok_kit
@@ -129,6 +144,14 @@ def rodar(nome, destino="instagram"):
         return enviar_whatsapp(nome, p)
     if destino == "tiktok":
         return enviar_tiktok(nome, p)
+    if destino == "telegram":   # 01/01/2027: reenviar só o vídeo ao canal do Telegram
+        base = (os.getenv("PAGES_URL") or "").rstrip("/")
+        url = f"{base}/manuais/{nome}.mp4" if base else None
+        if url:
+            postar._esperar_url(url)
+        enviar_telegram_canal(nome, p, url)
+        print(f"✅ {nome} enviado ao canal do Telegram")
+        return
     if p["perfil"] != config.PERFIL:
         raise SystemExit(f"Post {nome} é do perfil {p['perfil']}, mas a rodada é {config.PERFIL}. Nada foi publicado.")
     registro = _ler(REGISTRO, {})
@@ -159,5 +182,5 @@ def rodar(nome, destino="instagram"):
 
 if __name__ == "__main__":
     if len(sys.argv) not in (2, 3):
-        raise SystemExit("Uso: python -m src.publicar_manual <nome> [instagram|whatsapp|tiktok]")
+        raise SystemExit("Uso: python -m src.publicar_manual <nome> [instagram|whatsapp|tiktok|telegram]")
     rodar(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "instagram")
