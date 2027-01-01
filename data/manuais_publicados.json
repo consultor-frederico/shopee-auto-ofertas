@@ -58,5 +58,17 @@
     "media_id": "18102387035130647",
     "perfil": "garimpo",
     "em": "25/12/2026 19:27"
+  },
+  "ze8": {
+    "media_id": "18030589706945871",
+    "perfil": "garimpo",
+    "em": "31/12/2026 21:02",
+    "extras": {
+      "story": "ok",
+      "facebook": "erro: HTTP 400: {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'type': 'OAut",
+      "telegram": "erro: ('Connection aborted.', TimeoutError('The write operation timed out'))",
+      "tiktok": "ok",
+      "whatsapp": "ok"
+    }
   }
 }
