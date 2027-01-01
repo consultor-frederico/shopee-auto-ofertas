@@ -24591,7 +24591,13 @@
       "status": "pendente",
       "criado_em": "2027-01-01 12:03:41",
       "postado_em": "",
-      "id_post": ""
+      "id_post": "",
+      "whatsapp_analise": {
+        "status": "PENDENTE",
+        "justificativa": "Nome insuficiente para determinar se há algum recurso inovador ou diferencial real.",
+        "diferencial": ""
+      },
+      "whatsapp": "pendente_analise"
     },
     "58216030565": {
       "id": "58216030565",
@@ -24631,7 +24637,13 @@
       "status": "pendente",
       "criado_em": "2027-01-01 12:03:42",
       "postado_em": "",
-      "id_post": ""
+      "id_post": "",
+      "whatsapp_analise": {
+        "status": "REPROVADO",
+        "justificativa": "Avião de controle remoto é produto amplamente disponível, sem características únicas ou surpresa significativa.",
+        "diferencial": ""
+      },
+      "whatsapp": "reprovado"
     },
     "47661757596": {
       "id": "47661757596",
@@ -24672,7 +24684,16 @@
       "status": "pendente",
       "criado_em": "2027-01-01 12:03:54",
       "postado_em": "",
-      "id_post": ""
+      "id_post": "",
+      "whatsapp_analise": {
+        "status": "REPROVADO",
+        "justificativa": "É um processador multiuso comum, sem inovação real além de combinar funções já padrão no mercado.",
+        "diferencial": ""
+      },
+      "whatsapp": "ok",
+      "whatsapp_conhecido": true,
+      "preco_conferido_em": "01/01 às 12:04",
+      "whatsapp_em": "2027-01-01 12:04:34"
     }
   },
   "ultimo_garimpo": "2027-01-01 12:03:54"
